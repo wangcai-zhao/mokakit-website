@@ -300,6 +300,56 @@ import RateLimitCalculator from '@/tools/rate-limit-calculator/Tool.tsx';
 import PetAgeCalculator from '@/tools/pet-age-calculator/Tool.tsx';
 import CoffeeRatio from '@/tools/coffee-ratio/Tool.tsx';
 import TimezoneConverter from '@/tools/timezone-converter/Tool.tsx';
+import Print3dCost from '@/tools/3d-print-cost/Tool.tsx';
+import Print3dElectricity from '@/tools/3d-print-electricity/Tool.tsx';
+import Print3dFit from '@/tools/3d-print-fit/Tool.tsx';
+import CssGradientGenerator from '@/tools/css-gradient-generator/Tool.tsx';
+import CssBoxShadowGenerator from '@/tools/css-box-shadow-generator/Tool.tsx';
+import CssBorderRadiusGenerator from '@/tools/css-border-radius-generator/Tool.tsx';
+import CssGridGenerator from '@/tools/css-grid-generator/Tool.tsx';
+import ColorPaletteGenerator from '@/tools/color-palette-generator/Tool.tsx';
+import UlidGenerator from '@/tools/ulid-generator/Tool.tsx';
+import TextToBinary from '@/tools/text-to-binary/Tool.tsx';
+import NumeronymGenerator from '@/tools/numeronym-generator/Tool.tsx';
+import WifiQrcodeGenerator from '@/tools/wifi-qrcode-generator/Tool.tsx';
+import Print3dSpool from '@/tools/3d-print-spool/Tool.tsx';
+import Print3dDrying from '@/tools/3d-print-drying/Tool.tsx';
+// 2026-12-23 3DPrintMetric 复刻批次
+import Print3dTime from '@/tools/3d-print-time/Tool.tsx';
+import FilamentWeightToLength from '@/tools/filament-weight-to-length/Tool.tsx';
+import GramsToVolume from '@/tools/grams-to-volume/Tool.tsx';
+import ShrinkageCalculator from '@/tools/shrinkage-calculator/Tool.tsx';
+import EStepCalculator from '@/tools/e-step-calculator/Tool.tsx';
+import XyzAxisCalibration from '@/tools/xyz-axis-calibration/Tool.tsx';
+import ZAxisMagicNumber from '@/tools/z-axis-magic-number/Tool.tsx';
+import LineWidthCalculator from '@/tools/line-width-calculator/Tool.tsx';
+import AccelerationDistance from '@/tools/acceleration-distance/Tool.tsx';
+import BeltTensionAudio from '@/tools/belt-tension-audio/Tool.tsx';
+import FlowRateCalibrator from '@/tools/flow-rate-calibrator/Tool.tsx';
+import VolumetricFlowCalculator from '@/tools/volumetric-flow-calculator/Tool.tsx';
+import ResinExposureCalculator from '@/tools/resin-exposure-calculator/Tool.tsx';
+import ResinCostCalculator from '@/tools/resin-calculator/Tool.tsx';
+import ArtResinCalculator from '@/tools/art-resin-calculator/Tool.tsx';
+import PowerSupplyRating from '@/tools/power-supply-rating/Tool.tsx';
+import MiniatureRescaler from '@/tools/miniature-rescaler/Tool.tsx';
+import ResinVsFdm from '@/tools/resin-vs-fdm/Tool.tsx';
+import StepperMotorCalculator from '@/tools/stepper-motor-calculator/Tool.tsx';
+import PartStrengthCalculator from '@/tools/part-strength-calculator/Tool.tsx';
+import StlUnitConverter from '@/tools/stl-unit-converter/Tool.tsx';
+import StlChecker from '@/tools/stl-checker/Tool.tsx';
+import ThreeMfToStl from '@/tools/3mf-to-stl/Tool.tsx';
+
+// 2026-12-13 批次：PDF 工具线
+import PdfMerge from '@/tools/pdf-merge/Tool.tsx';
+import PdfSplit from '@/tools/pdf-split/Tool.tsx';
+import PdfRotate from '@/tools/pdf-rotate/Tool.tsx';
+import PdfWatermark from '@/tools/pdf-watermark/Tool.tsx';
+import PdfPageNumber from '@/tools/pdf-page-number/Tool.tsx';
+import PdfDeletePages from '@/tools/pdf-delete-pages/Tool.tsx';
+import PdfExtractPages from '@/tools/pdf-extract-pages/Tool.tsx';
+import ImagesToPdf from '@/tools/images-to-pdf/Tool.tsx';
+import PdfToImages from '@/tools/pdf-to-images/Tool.tsx';
+import PdfInfo from '@/tools/pdf-info/Tool.tsx';
 
 interface Props {
   tool: ToolMeta;
@@ -592,6 +642,53 @@ const isRateLimit = tool.id === 'rate-limit-calculator';
 const isPetAge = tool.id === 'pet-age-calculator';
 const isCoffeeRatio = tool.id === 'coffee-ratio';
 const isTzConv = tool.id === 'timezone-converter';
+const isPrint3dCost = tool.id === '3d-print-cost';
+const isPrint3dElec = tool.id === '3d-print-electricity';
+const isPrint3dFit = tool.id === '3d-print-fit';
+const isPrint3dSpool = tool.id === '3d-print-spool';
+const isPrint3dDrying = tool.id === '3d-print-drying';
+const isPrint3dTime = tool.id === '3d-print-time';
+const isFilamentWeightToLength = tool.id === 'filament-weight-to-length';
+const isGramsToVolume = tool.id === 'grams-to-volume';
+const isShrinkageCalculator = tool.id === 'shrinkage-calculator';
+const isEStepCalculator = tool.id === 'e-step-calculator';
+const isXyzAxisCalibration = tool.id === 'xyz-axis-calibration';
+const isZAxisMagicNumber = tool.id === 'z-axis-magic-number';
+const isLineWidthCalculator = tool.id === 'line-width-calculator';
+const isAccelerationDistance = tool.id === 'acceleration-distance';
+const isBeltTensionAudio = tool.id === 'belt-tension-audio';
+const isFlowRateCalibrator = tool.id === 'flow-rate-calibrator';
+const isVolumetricFlowCalculator = tool.id === 'volumetric-flow-calculator';
+const isResinExposureCalculator = tool.id === 'resin-exposure-calculator';
+const isResinCostCalculator = tool.id === 'resin-calculator';
+const isArtResinCalculator = tool.id === 'art-resin-calculator';
+const isPowerSupplyRating = tool.id === 'power-supply-rating';
+const isMiniatureRescaler = tool.id === 'miniature-rescaler';
+const isResinVsFdm = tool.id === 'resin-vs-fdm';
+const isStepperMotorCalculator = tool.id === 'stepper-motor-calculator';
+const isPartStrengthCalculator = tool.id === 'part-strength-calculator';
+const isStlUnitConverter = tool.id === 'stl-unit-converter';
+const isStlChecker = tool.id === 'stl-checker';
+const isThreeMfToStl = tool.id === '3mf-to-stl';
+const isCssGradient = tool.id === 'css-gradient-generator';
+const isCssBoxShadow = tool.id === 'css-box-shadow-generator';
+const isCssBorderRadius = tool.id === 'css-border-radius-generator';
+const isCssGrid = tool.id === 'css-grid-generator';
+const isColorPalette = tool.id === 'color-palette-generator';
+const isUlid = tool.id === 'ulid-generator';
+const isTextToBin = tool.id === 'text-to-binary';
+const isNumeronym = tool.id === 'numeronym-generator';
+const isWifiQr = tool.id === 'wifi-qrcode-generator';
+const isPdfMerge = tool.id === 'pdf-merge';
+const isPdfSplit = tool.id === 'pdf-split';
+const isPdfRotate = tool.id === 'pdf-rotate';
+const isPdfWatermark = tool.id === 'pdf-watermark';
+const isPdfPageNumber = tool.id === 'pdf-page-number';
+const isPdfDeletePages = tool.id === 'pdf-delete-pages';
+const isPdfExtractPages = tool.id === 'pdf-extract-pages';
+const isImagesToPdf = tool.id === 'images-to-pdf';
+const isPdfToImages = tool.id === 'pdf-to-images';
+const isPdfInfo = tool.id === 'pdf-info';
 const known =
   isPG || isUC || isTS || isJF || isCC || isBC || isHC ||
   isUE || isB64 || isUUID || isTC || isColor ||
@@ -632,7 +729,36 @@ const known =
   isVehPurchaseTax || isLaborTax || isSecondHandTax || isShipFee || isDownloadTime ||
   isWordFreq || isMorse || isRemoveAccents || isNato || isAngleConv || isDataRate || isSpeedConv || isFreqConv ||
   isCagr || isRule72 || isDeprec || isAnnuity || isCrc32 || isBase32 || isRot13 || isPbkdf2 ||
-  isCsvJson || isRateLimit || isPetAge || isCoffeeRatio || isTzConv;
+  isCsvJson || isRateLimit || isPetAge || isCoffeeRatio || isTzConv ||
+  isPrint3dCost || isPrint3dElec || isPrint3dFit || isPrint3dSpool || isPrint3dDrying ||
+  isCssGradient || isCssBoxShadow || isCssBorderRadius || isCssGrid || isColorPalette ||
+  isUlid || isTextToBin || isNumeronym || isWifiQr ||
+  isPdfMerge || isPdfSplit || isPdfRotate ||
+  isPdfWatermark || isPdfPageNumber || isPdfDeletePages || isPdfExtractPages ||
+  isImagesToPdf || isPdfToImages || isPdfInfo ||
+  isPrint3dTime ||
+  isFilamentWeightToLength ||
+  isGramsToVolume ||
+  isShrinkageCalculator ||
+  isEStepCalculator ||
+  isXyzAxisCalibration ||
+  isZAxisMagicNumber ||
+  isLineWidthCalculator ||
+  isAccelerationDistance ||
+  isBeltTensionAudio ||
+  isFlowRateCalibrator ||
+  isVolumetricFlowCalculator ||
+  isResinExposureCalculator ||
+  isResinCostCalculator ||
+  isArtResinCalculator ||
+  isPowerSupplyRating ||
+  isMiniatureRescaler ||
+  isResinVsFdm ||
+  isStepperMotorCalculator ||
+  isPartStrengthCalculator ||
+  isStlUnitConverter ||
+  isStlChecker ||
+  isThreeMfToStl;
 ---
 
 <!-- 密码生成器 -->
@@ -1981,6 +2107,238 @@ const known =
 {isTzConv && mode === 'load' && <TimezoneConverter client:load {...widgetProps} />}
 {isTzConv && mode === 'idle' && <TimezoneConverter client:idle {...widgetProps} />}
 {isTzConv && mode === 'visible' && <TimezoneConverter client:visible {...widgetProps} />}
+
+<!-- 3D 打印成本计算器 -->
+{isPrint3dCost && mode === 'load' && <Print3dCost client:load {...widgetProps} />}
+{isPrint3dCost && mode === 'idle' && <Print3dCost client:idle {...widgetProps} />}
+{isPrint3dCost && mode === 'visible' && <Print3dCost client:visible {...widgetProps} />}
+
+<!-- 3D 打印电费计算器 -->
+{isPrint3dElec && mode === 'load' && <Print3dElectricity client:load {...widgetProps} />}
+{isPrint3dElec && mode === 'idle' && <Print3dElectricity client:idle {...widgetProps} />}
+{isPrint3dElec && mode === 'visible' && <Print3dElectricity client:visible {...widgetProps} />}
+
+<!-- 3D 打印公差配合 -->
+{isPrint3dFit && mode === 'load' && <Print3dFit client:load {...widgetProps} />}
+{isPrint3dFit && mode === 'idle' && <Print3dFit client:idle {...widgetProps} />}
+{isPrint3dFit && mode === 'visible' && <Print3dFit client:visible {...widgetProps} />}
+
+<!-- 3D 打印线材余量 -->
+{isPrint3dSpool && mode === 'load' && <Print3dSpool client:load {...widgetProps} />}
+{isPrint3dSpool && mode === 'idle' && <Print3dSpool client:idle {...widgetProps} />}
+{isPrint3dSpool && mode === 'visible' && <Print3dSpool client:visible {...widgetProps} />}
+
+<!-- 3D 打印耗材烘干 -->
+{isPrint3dDrying && mode === 'load' && <Print3dDrying client:load {...widgetProps} />}
+{isPrint3dDrying && mode === 'idle' && <Print3dDrying client:idle {...widgetProps} />}
+{isPrint3dDrying && mode === 'visible' && <Print3dDrying client:visible {...widgetProps} />}
+
+<!-- CSS 渐变生成器 -->
+{isCssGradient && mode === 'load' && <CssGradientGenerator client:load {...widgetProps} />}
+{isCssGradient && mode === 'idle' && <CssGradientGenerator client:idle {...widgetProps} />}
+{isCssGradient && mode === 'visible' && <CssGradientGenerator client:visible {...widgetProps} />}
+
+<!-- CSS 阴影生成器 -->
+{isCssBoxShadow && mode === 'load' && <CssBoxShadowGenerator client:load {...widgetProps} />}
+{isCssBoxShadow && mode === 'idle' && <CssBoxShadowGenerator client:idle {...widgetProps} />}
+{isCssBoxShadow && mode === 'visible' && <CssBoxShadowGenerator client:visible {...widgetProps} />}
+
+<!-- CSS 圆角生成器 -->
+{isCssBorderRadius && mode === 'load' && <CssBorderRadiusGenerator client:load {...widgetProps} />}
+{isCssBorderRadius && mode === 'idle' && <CssBorderRadiusGenerator client:idle {...widgetProps} />}
+{isCssBorderRadius && mode === 'visible' && <CssBorderRadiusGenerator client:visible {...widgetProps} />}
+
+<!-- CSS 网格生成器 -->
+{isCssGrid && mode === 'load' && <CssGridGenerator client:load {...widgetProps} />}
+{isCssGrid && mode === 'idle' && <CssGridGenerator client:idle {...widgetProps} />}
+{isCssGrid && mode === 'visible' && <CssGridGenerator client:visible {...widgetProps} />}
+
+<!-- 配色方案生成器 -->
+{isColorPalette && mode === 'load' && <ColorPaletteGenerator client:load {...widgetProps} />}
+{isColorPalette && mode === 'idle' && <ColorPaletteGenerator client:idle {...widgetProps} />}
+{isColorPalette && mode === 'visible' && <ColorPaletteGenerator client:visible {...widgetProps} />}
+
+<!-- ULID 生成器 -->
+{isUlid && mode === 'load' && <UlidGenerator client:load {...widgetProps} />}
+{isUlid && mode === 'idle' && <UlidGenerator client:idle {...widgetProps} />}
+{isUlid && mode === 'visible' && <UlidGenerator client:visible {...widgetProps} />}
+
+<!-- PDF 合并 -->
+{isPdfMerge && mode === 'load' && <PdfMerge client:load {...widgetProps} />}
+{isPdfMerge && mode === 'idle' && <PdfMerge client:idle {...widgetProps} />}
+{isPdfMerge && mode === 'visible' && <PdfMerge client:visible {...widgetProps} />}
+
+<!-- PDF 拆分 -->
+{isPdfSplit && mode === 'load' && <PdfSplit client:load {...widgetProps} />}
+{isPdfSplit && mode === 'idle' && <PdfSplit client:idle {...widgetProps} />}
+{isPdfSplit && mode === 'visible' && <PdfSplit client:visible {...widgetProps} />}
+
+<!-- PDF 旋转 -->
+{isPdfRotate && mode === 'load' && <PdfRotate client:load {...widgetProps} />}
+{isPdfRotate && mode === 'idle' && <PdfRotate client:idle {...widgetProps} />}
+{isPdfRotate && mode === 'visible' && <PdfRotate client:visible {...widgetProps} />}
+
+<!-- PDF 加水印 -->
+{isPdfWatermark && mode === 'load' && <PdfWatermark client:load {...widgetProps} />}
+{isPdfWatermark && mode === 'idle' && <PdfWatermark client:idle {...widgetProps} />}
+{isPdfWatermark && mode === 'visible' && <PdfWatermark client:visible {...widgetProps} />}
+
+<!-- PDF 加页码 -->
+{isPdfPageNumber && mode === 'load' && <PdfPageNumber client:load {...widgetProps} />}
+{isPdfPageNumber && mode === 'idle' && <PdfPageNumber client:idle {...widgetProps} />}
+{isPdfPageNumber && mode === 'visible' && <PdfPageNumber client:visible {...widgetProps} />}
+
+<!-- PDF 删除页面 -->
+{isPdfDeletePages && mode === 'load' && <PdfDeletePages client:load {...widgetProps} />}
+{isPdfDeletePages && mode === 'idle' && <PdfDeletePages client:idle {...widgetProps} />}
+{isPdfDeletePages && mode === 'visible' && <PdfDeletePages client:visible {...widgetProps} />}
+
+<!-- PDF 提取页面 -->
+{isPdfExtractPages && mode === 'load' && <PdfExtractPages client:load {...widgetProps} />}
+{isPdfExtractPages && mode === 'idle' && <PdfExtractPages client:idle {...widgetProps} />}
+{isPdfExtractPages && mode === 'visible' && <PdfExtractPages client:visible {...widgetProps} />}
+
+<!-- 图片转 PDF -->
+{isImagesToPdf && mode === 'load' && <ImagesToPdf client:load {...widgetProps} />}
+{isImagesToPdf && mode === 'idle' && <ImagesToPdf client:idle {...widgetProps} />}
+{isImagesToPdf && mode === 'visible' && <ImagesToPdf client:visible {...widgetProps} />}
+
+<!-- PDF 转图片 -->
+{isPdfToImages && mode === 'load' && <PdfToImages client:load {...widgetProps} />}
+{isPdfToImages && mode === 'idle' && <PdfToImages client:idle {...widgetProps} />}
+{isPdfToImages && mode === 'visible' && <PdfToImages client:visible {...widgetProps} />}
+
+<!-- PDF 信息查看 -->
+{isPdfInfo && mode === 'load' && <PdfInfo client:load {...widgetProps} />}
+{isPdfInfo && mode === 'idle' && <PdfInfo client:idle {...widgetProps} />}
+{isPdfInfo && mode === 'visible' && <PdfInfo client:visible {...widgetProps} />}
+
+<!-- 文本转二进制 -->
+{isTextToBin && mode === 'load' && <TextToBinary client:load {...widgetProps} />}
+{isTextToBin && mode === 'idle' && <TextToBinary client:idle {...widgetProps} />}
+{isTextToBin && mode === 'visible' && <TextToBinary client:visible {...widgetProps} />}
+
+<!-- 缩写词生成器 -->
+{isNumeronym && mode === 'load' && <NumeronymGenerator client:load {...widgetProps} />}
+{isNumeronym && mode === 'idle' && <NumeronymGenerator client:idle {...widgetProps} />}
+{isNumeronym && mode === 'visible' && <NumeronymGenerator client:visible {...widgetProps} />}
+
+<!-- WiFi 二维码生成器 -->
+{isWifiQr && mode === 'load' && <WifiQrcodeGenerator client:load {...widgetProps} />}
+{isWifiQr && mode === 'idle' && <WifiQrcodeGenerator client:idle {...widgetProps} />}
+{isWifiQr && mode === 'visible' && <WifiQrcodeGenerator client:visible {...widgetProps} />}
+
+<!-- 2026-12-23 3DPrintMetric 复刻批次 -->
+<!-- 3D 打印时间计算器 -->
+{isPrint3dTime && mode === 'load' && <Print3dTime client:load {...widgetProps} />}
+{isPrint3dTime && mode === 'idle' && <Print3dTime client:idle {...widgetProps} />}
+{isPrint3dTime && mode === 'visible' && <Print3dTime client:visible {...widgetProps} />}
+
+<!-- 耗材重量与长度换算器 -->
+{isFilamentWeightToLength && mode === 'load' && <FilamentWeightToLength client:load {...widgetProps} />}
+{isFilamentWeightToLength && mode === 'idle' && <FilamentWeightToLength client:idle {...widgetProps} />}
+{isFilamentWeightToLength && mode === 'visible' && <FilamentWeightToLength client:visible {...widgetProps} />}
+
+<!-- 打印件克数转体积计算器 -->
+{isGramsToVolume && mode === 'load' && <GramsToVolume client:load {...widgetProps} />}
+{isGramsToVolume && mode === 'idle' && <GramsToVolume client:idle {...widgetProps} />}
+{isGramsToVolume && mode === 'visible' && <GramsToVolume client:visible {...widgetProps} />}
+
+<!-- 材料收缩率与缩放补偿计算器 -->
+{isShrinkageCalculator && mode === 'load' && <ShrinkageCalculator client:load {...widgetProps} />}
+{isShrinkageCalculator && mode === 'idle' && <ShrinkageCalculator client:idle {...widgetProps} />}
+{isShrinkageCalculator && mode === 'visible' && <ShrinkageCalculator client:visible {...widgetProps} />}
+
+<!-- 挤出机 E 步校准计算器 -->
+{isEStepCalculator && mode === 'load' && <EStepCalculator client:load {...widgetProps} />}
+{isEStepCalculator && mode === 'idle' && <EStepCalculator client:idle {...widgetProps} />}
+{isEStepCalculator && mode === 'visible' && <EStepCalculator client:visible {...widgetProps} />}
+
+<!-- XYZ 轴步进校准计算器 -->
+{isXyzAxisCalibration && mode === 'load' && <XyzAxisCalibration client:load {...widgetProps} />}
+{isXyzAxisCalibration && mode === 'idle' && <XyzAxisCalibration client:idle {...widgetProps} />}
+{isXyzAxisCalibration && mode === 'visible' && <XyzAxisCalibration client:visible {...widgetProps} />}
+
+<!-- Z 轴魔法数字与最佳层高计算器 -->
+{isZAxisMagicNumber && mode === 'load' && <ZAxisMagicNumber client:load {...widgetProps} />}
+{isZAxisMagicNumber && mode === 'idle' && <ZAxisMagicNumber client:idle {...widgetProps} />}
+{isZAxisMagicNumber && mode === 'visible' && <ZAxisMagicNumber client:visible {...widgetProps} />}
+
+<!-- 线宽与挤出宽度计算器 -->
+{isLineWidthCalculator && mode === 'load' && <LineWidthCalculator client:load {...widgetProps} />}
+{isLineWidthCalculator && mode === 'idle' && <LineWidthCalculator client:idle {...widgetProps} />}
+{isLineWidthCalculator && mode === 'visible' && <LineWidthCalculator client:visible {...widgetProps} />}
+
+<!-- 加速度与速度距离计算器 -->
+{isAccelerationDistance && mode === 'load' && <AccelerationDistance client:load {...widgetProps} />}
+{isAccelerationDistance && mode === 'idle' && <AccelerationDistance client:idle {...widgetProps} />}
+{isAccelerationDistance && mode === 'visible' && <AccelerationDistance client:visible {...widgetProps} />}
+
+<!-- 皮带张力音频调校计算器 -->
+{isBeltTensionAudio && mode === 'load' && <BeltTensionAudio client:load {...widgetProps} />}
+{isBeltTensionAudio && mode === 'idle' && <BeltTensionAudio client:idle {...widgetProps} />}
+{isBeltTensionAudio && mode === 'visible' && <BeltTensionAudio client:visible {...widgetProps} />}
+
+<!-- 切片软件流量校准器 -->
+{isFlowRateCalibrator && mode === 'load' && <FlowRateCalibrator client:load {...widgetProps} />}
+{isFlowRateCalibrator && mode === 'idle' && <FlowRateCalibrator client:idle {...widgetProps} />}
+{isFlowRateCalibrator && mode === 'visible' && <FlowRateCalibrator client:visible {...widgetProps} />}
+
+<!-- 体积流量与挤出头上限计算器 -->
+{isVolumetricFlowCalculator && mode === 'load' && <VolumetricFlowCalculator client:load {...widgetProps} />}
+{isVolumetricFlowCalculator && mode === 'idle' && <VolumetricFlowCalculator client:idle {...widgetProps} />}
+{isVolumetricFlowCalculator && mode === 'visible' && <VolumetricFlowCalculator client:visible {...widgetProps} />}
+
+<!-- 树脂曝光时间计算器 -->
+{isResinExposureCalculator && mode === 'load' && <ResinExposureCalculator client:load {...widgetProps} />}
+{isResinExposureCalculator && mode === 'idle' && <ResinExposureCalculator client:idle {...widgetProps} />}
+{isResinExposureCalculator && mode === 'visible' && <ResinExposureCalculator client:visible {...widgetProps} />}
+
+<!-- 光敏树脂打印成本计算器 -->
+{isResinCostCalculator && mode === 'load' && <ResinCostCalculator client:load {...widgetProps} />}
+{isResinCostCalculator && mode === 'idle' && <ResinCostCalculator client:idle {...widgetProps} />}
+{isResinCostCalculator && mode === 'visible' && <ResinCostCalculator client:visible {...widgetProps} />}
+
+<!-- 环氧艺术树脂配比计算器 -->
+{isArtResinCalculator && mode === 'load' && <ArtResinCalculator client:load {...widgetProps} />}
+{isArtResinCalculator && mode === 'idle' && <ArtResinCalculator client:idle {...widgetProps} />}
+{isArtResinCalculator && mode === 'visible' && <ArtResinCalculator client:visible {...widgetProps} />}
+
+<!-- 3D 打印机电源 PSU 额定功率计算器 -->
+{isPowerSupplyRating && mode === 'load' && <PowerSupplyRating client:load {...widgetProps} />}
+{isPowerSupplyRating && mode === 'idle' && <PowerSupplyRating client:idle {...widgetProps} />}
+{isPowerSupplyRating && mode === 'visible' && <PowerSupplyRating client:visible {...widgetProps} />}
+
+<!-- 微缩模型比例缩放计算器 -->
+{isMiniatureRescaler && mode === 'load' && <MiniatureRescaler client:load {...widgetProps} />}
+{isMiniatureRescaler && mode === 'idle' && <MiniatureRescaler client:idle {...widgetProps} />}
+{isMiniatureRescaler && mode === 'visible' && <MiniatureRescaler client:visible {...widgetProps} />}
+
+<!-- 树脂与 FDM 材料成本对比计算器 -->
+{isResinVsFdm && mode === 'load' && <ResinVsFdm client:load {...widgetProps} />}
+{isResinVsFdm && mode === 'idle' && <ResinVsFdm client:idle {...widgetProps} />}
+{isResinVsFdm && mode === 'visible' && <ResinVsFdm client:visible {...widgetProps} />}
+
+<!-- 步进电机每毫米步数计算器 -->
+{isStepperMotorCalculator && mode === 'load' && <StepperMotorCalculator client:load {...widgetProps} />}
+{isStepperMotorCalculator && mode === 'idle' && <StepperMotorCalculator client:idle {...widgetProps} />}
+{isStepperMotorCalculator && mode === 'visible' && <StepperMotorCalculator client:visible {...widgetProps} />}
+
+<!-- 3D 打印零件强度与承载力估算器 -->
+{isPartStrengthCalculator && mode === 'load' && <PartStrengthCalculator client:load {...widgetProps} />}
+{isPartStrengthCalculator && mode === 'idle' && <PartStrengthCalculator client:idle {...widgetProps} />}
+{isPartStrengthCalculator && mode === 'visible' && <PartStrengthCalculator client:visible {...widgetProps} />}
+
+<!-- STL 三件套：单位缩放、水密检查、3MF 提取 -->
+{isStlUnitConverter && mode === 'load' && <StlUnitConverter client:load {...widgetProps} />}
+{isStlUnitConverter && mode === 'idle' && <StlUnitConverter client:idle {...widgetProps} />}
+{isStlUnitConverter && mode === 'visible' && <StlUnitConverter client:visible {...widgetProps} />}
+{isStlChecker && mode === 'load' && <StlChecker client:load {...widgetProps} />}
+{isStlChecker && mode === 'idle' && <StlChecker client:idle {...widgetProps} />}
+{isStlChecker && mode === 'visible' && <StlChecker client:visible {...widgetProps} />}
+{isThreeMfToStl && mode === 'load' && <ThreeMfToStl client:load {...widgetProps} />}
+{isThreeMfToStl && mode === 'idle' && <ThreeMfToStl client:idle {...widgetProps} />}
+{isThreeMfToStl && mode === 'visible' && <ThreeMfToStl client:visible {...widgetProps} />}
 
 <!-- 未接入水合岛屿的工具 -->
 {
