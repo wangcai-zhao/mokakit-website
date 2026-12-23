@@ -25,7 +25,11 @@ const roundup = TOOLKIT_ROUNDUP.map((entry) => {
 
 // 更新日志板块的数据：取最近一批新增工具做摘要，完整内容在 /changelog/
 const { releaseCount, toolCount } = getChangelogTotals();
-const latest = RELEASES_DESC[0];
+/**
+ * 摘要区取「最近一批真正新增了工具」的批次。
+ * 纯内容 / 体验更新的批次 groups 为空，硬取第 0 条会渲染出一块空卡片。
+ */
+const latest = RELEASES_DESC.find((r) => r.groups.some((g) => g.tools.length > 0)) ?? RELEASES_DESC[0];
 const latestTools = latest.groups
   .flatMap((g) => g.tools)
   .map((t) => {
@@ -50,7 +54,7 @@ const restCount = latestTools.length - shownTools.length;
 
 <BaseLayout
   title="博客 - 摩卡工具箱 MokaKit"
-  description="MokaKit 摩卡工具箱的博客：10 个被低估的免费在线工具评测盘点、AI 时代工具箱的定位与方法论、MCP Server 接入指南、中国本土计算器（个税、五险一金、房贷、契税）使用手册，以及每次新增工具的更新日志与幕后复盘。"
+  description="MokaKit 摩卡工具箱的博客：10 个被低估的免费在线工具评测盘点、AI 时代工具箱的定位与方法论、MCP Server 接入指南、跨时区换算与文档脱敏踩坑实录、中国本土计算器（个税、五险一金、房贷、契税）使用手册，以及每次新增工具的更新日志与幕后复盘。"
   path="/blog/"
   keywords={['免费在线工具推荐', '在线工具评测', '实用工具箱', 'MokaKit 博客', 'MCP 接入']}
   jsonLd={itemListLd(
@@ -185,7 +189,7 @@ const restCount = latestTools.length - shownTools.length;
 
       <p class="text-sm opacity-70 leading-relaxed mb-3">
         每上线一批新工具都会记一笔：名称、用途、核心功能。目前累计
-        <strong class="text-primary">{toolCount}</strong> 个新增工具，最近一批是
+        <strong class="text-primary">{toolCount}</strong> 个新增工具，最近一批工具更新是
         {latest.date} —— {latest.title}。
       </p>
 
@@ -243,7 +247,7 @@ const restCount = latestTools.length - shownTools.length;
         )
       }
       {
-        posts.map((post) => (
+        posts.map((post, i) => (
           <a
             href={`/blog/${post.id}/`}
             class="group block rounded-2xl border border-base-300 bg-base-100 p-5 transition-all duration-200 hover:border-primary/50 hover:shadow-md"
@@ -257,6 +261,9 @@ const restCount = latestTools.length - shownTools.length;
                   day: 'numeric',
                 })}
               </time>
+              {
+                i === 0 && <span class="badge badge-primary badge-sm">最新</span>
+              }
               {
                 post.data.tags.length > 0 && (
                   <span class="flex items-center gap-1.5 ml-2">

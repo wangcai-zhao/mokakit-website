@@ -120,6 +120,15 @@ export const CATEGORIES = [
     icon: 'clock',
     order: 11,
   },
+  {
+    id: 'pdf',
+    slug: 'pdf',
+    name: 'PDF 工具',
+    desc: '合并、拆分、旋转、加水印、转图片，全部在浏览器本地完成，文件不上传服务器',
+    seoTitle: '在线 PDF 工具',
+    icon: 'file-text',
+    order: 12,
+  },
 ] as const satisfies readonly Category[];
 
 export type CategoryId = (typeof CATEGORIES)[number]['id'];

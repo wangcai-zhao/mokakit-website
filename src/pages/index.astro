@@ -4,6 +4,7 @@ import ToolCard from '@/components/ToolCard.astro';
 import Icon from '@/components/Icon.astro';
 import AdSlot from '@/components/AdSlot.astro';
 import { SITE } from '@/config/site';
+import { CATEGORY_MAP } from '@/config/categories';
 import { getToolsByCategory, INDEXABLE_TOOLS, getTool } from '@/tools/registry';
 import { itemListLd } from '@/utils/jsonld';
 import TipCard from '@/components/TipCard.astro';
@@ -14,8 +15,54 @@ import { faviconOf } from '@/utils/favicon';
 const groups = getToolsByCategory();
 const total = INDEXABLE_TOOLS.length;
 
-// 首页「今日推荐」：重点推荐数字时钟（动态取 meta，保持同步）
-const featuredTool = getTool('digital-clock');
+/**
+ * 首页「今日推荐」轮播。
+ * 只写 id + 一句补充文案，名称 / 图标 / 分类一律从 registry 动态取，
+ * 工具改名或改图标时首页自动跟着变，不会出现「卡片和工具页对不上」。
+ * 第 1 项仍是数字时钟（带实时走秒），其余 5 项覆盖不同分类与近期重点能力。
+ */
+const FEATURED_PICKS = [
+  {
+    id: 'digital-clock',
+    note: '全屏大字、多时区、10 套主题，一键沉浸显示当前时间，本地运行不上传数据。',
+    badge: '实时走秒',
+  },
+  {
+    id: 'timezone-converter',
+    note: '给定日期与两地时区，夏令时按 IANA 规则自动判定，跨日与时差同屏给出。',
+    badge: '夏令时自动判定',
+  },
+  {
+    id: 'doc-desensitize',
+    note: '自动识别常见敏感信息并打码，全文在浏览器本地处理，不上传服务器。',
+    badge: '敏感信息不出设备',
+  },
+  {
+    id: 'ai-model-selector',
+    note: '按 18 类场景 × 11 维能力算匹配度，给出 Top 5 排名、权重构成与省钱替代。',
+    badge: '18 类场景选型',
+  },
+  {
+    id: 'deed-tax',
+    note: '按 140㎡ 新政面积分界算首套 / 二套契税，附计税依据与完整算例。',
+    badge: '140㎡ 新政口径',
+  },
+  {
+    id: 'image-compress',
+    note: '压体积、转 WebP、定尺寸三步做完再发布，浏览器本地处理，图片不上传。',
+    badge: '发布前压图',
+  },
+];
+
+const featuredSlides = FEATURED_PICKS.map((item, i) => {
+  const tool = getTool(item.id);
+  return {
+    ...item,
+    index: i + 1,
+    tool,
+    categoryName: CATEGORY_MAP.get(tool.category)?.name ?? '',
+  };
+});
 
 // 中国本土计算器（护城河）：搜索量高、竞品盲区，首页突出展示
 const CN_CALC_IDS = [
@@ -35,8 +82,9 @@ const featured = SITE_GROUPS.slice(0, 4)
  * 一篇都没标记 featured 时整个区块不渲染 —— 栏目刚起步、还没有拿得出手的文章时，
  * 宁可不占位，也不要让首页出现空卡片。
  */
-const featuredTips = (await getCollection('tips'))
-  .filter((t) => !t.data.draft && t.data.featured)
+const publishedTips = (await getCollection('tips')).filter((t) => !t.data.draft);
+const featuredTips = publishedTips
+  .filter((t) => t.data.featured)
   .sort((a, b) => {
     const ao = a.data.order ?? 0;
     const bo = b.data.order ?? 0;
@@ -105,45 +153,112 @@ const jsonLd = itemListLd(
     </div>
   </section>
 
-  <!-- 首页「今日推荐」：数字时钟 -->
-  <section class="mx-auto max-w-6xl px-4 mt-8">
-    <a
-      href={`/tools/${featuredTool.id}/`}
-      class="group relative block overflow-hidden rounded-3xl border border-base-300 bg-gradient-to-br from-base-100 via-base-100 to-primary/10 p-6 sm:p-8 transition-all duration-200 hover:border-primary/50 hover:shadow-lg"
-    >
-      <div class="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-primary/10 blur-3xl"></div>
-      <div class="relative flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
-        <div class="flex items-start gap-4">
-          <span class="grid place-items-center w-14 h-14 shrink-0 rounded-2xl bg-primary/10 text-primary">
-            <Icon name={featuredTool.icon} size={28} />
-          </span>
-          <div class="min-w-0">
-            <p class="flex items-center gap-1 text-xs font-medium text-primary/80">
-              <Icon name="sparkles" size={12} /> 今日推荐
-            </p>
-            <h2 class="mt-1 text-xl sm:text-2xl font-bold">{featuredTool.name}</h2>
-            <p class="mt-1 text-sm opacity-70 leading-relaxed max-w-md">
-              {featuredTool.tagline} · 全屏大字、多时区、10 套主题，一键沉浸显示当前时间，本地运行不上传数据。
-            </p>
-          </div>
-        </div>
-        <div class="flex items-center gap-4 sm:gap-5">
-          <div class="text-left sm:text-right">
-            <div
-              id="home-rec-clock"
-              class="font-mono text-2xl sm:text-3xl font-bold tabular-nums tracking-tight leading-none"
-            >
-              --:--:--
+  <!-- 首页「今日推荐」轮播：6 项统一卡片样式 + 统一切换交互 -->
+  <section
+    id="home-featured"
+    class="mx-auto max-w-6xl px-4 mt-8"
+    aria-label="今日推荐"
+    aria-roledescription="轮播"
+  >
+    <div class="featured-track">
+      {
+        featuredSlides.map((s, i) => (
+          <a
+            href={`/tools/${s.tool.id}/`}
+            class:list={[
+              'featured-slide group relative block overflow-hidden rounded-3xl border border-base-300 bg-gradient-to-br from-base-100 via-base-100 to-primary/10 p-6 sm:p-8 transition-all duration-200 hover:border-primary/50 hover:shadow-lg',
+              i === 0 && 'is-active',
+            ]}
+            data-featured-slide
+            aria-hidden={i === 0 ? 'false' : 'true'}
+            tabindex={i === 0 ? 0 : -1}
+          >
+            <div class="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-primary/10 blur-3xl"></div>
+            <div class="relative flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+              <div class="flex items-start gap-4">
+                <span class="grid place-items-center w-14 h-14 shrink-0 rounded-2xl bg-primary/10 text-primary">
+                  <Icon name={s.tool.icon} size={28} />
+                </span>
+                <div class="min-w-0">
+                  <p class="flex items-center gap-1 text-xs font-medium text-primary/80">
+                    <Icon name="sparkles" size={12} /> 今日推荐
+                    <span class="opacity-60 font-mono ml-1">
+                      {String(s.index).padStart(2, '0')} / {String(featuredSlides.length).padStart(2, '0')}
+                    </span>
+                  </p>
+                  <h2 class="mt-1 text-xl sm:text-2xl font-bold">{s.tool.name}</h2>
+                  <p class="mt-1 text-sm opacity-70 leading-relaxed max-w-md">
+                    {s.tool.tagline} · {s.note}
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-center gap-4 sm:gap-5">
+                <div class="text-left sm:text-right min-w-0">
+                  {s.index === 1 ? (
+                    <>
+                      <div
+                        id="home-rec-clock"
+                        class="font-mono text-2xl sm:text-3xl font-bold tabular-nums tracking-tight leading-none"
+                      >
+                        --:--:--
+                      </div>
+                      <div id="home-rec-date" class="mt-1 text-xs opacity-60"></div>
+                    </>
+                  ) : (
+                    <>
+                      <div class="text-sm sm:text-base font-semibold leading-tight">{s.badge}</div>
+                      <div class="mt-1 text-xs opacity-60">{s.categoryName} · 本地运行</div>
+                    </>
+                  )}
+                </div>
+                <span class="btn btn-primary shrink-0 group-hover:scale-105 transition-transform">
+                  打开
+                  <Icon name="arrowRight" size={16} />
+                </span>
+              </div>
             </div>
-            <div id="home-rec-date" class="mt-1 text-xs opacity-60"></div>
-          </div>
-          <span class="btn btn-primary shrink-0 group-hover:scale-105 transition-transform">
-            打开
-            <Icon name="arrowRight" size={16} />
-          </span>
-        </div>
+          </a>
+        ))
+      }
+    </div>
+
+    <!-- 轮播控制：左右切换 / 圆点直达 / 计数，所有项共用同一套交互 -->
+    <div class="mt-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-2">
+        <button
+          id="featured-prev"
+          type="button"
+          class="btn btn-ghost btn-sm btn-square"
+          aria-label="上一项推荐"
+        >
+          <Icon name="chevronRight" size={16} class="rotate-180" />
+        </button>
+        <button
+          id="featured-next"
+          type="button"
+          class="btn btn-ghost btn-sm btn-square"
+          aria-label="下一项推荐"
+        >
+          <Icon name="chevronRight" size={16} />
+        </button>
+        <span id="featured-count" class="text-xs opacity-60 font-mono tabular-nums">
+          01 / {String(featuredSlides.length).padStart(2, '0')}
+        </span>
       </div>
-    </a>
+      <div class="flex items-center gap-1.5 text-primary" aria-label="推荐项导航">
+        {
+          featuredSlides.map((s, i) => (
+            <button
+              type="button"
+              data-featured-dot={i}
+              aria-label={`切换到第 ${i + 1} 项：${s.tool.name}`}
+              aria-current={i === 0 ? 'true' : 'false'}
+              class="featured-dot h-2 w-2 rounded-full cursor-pointer"
+            ></button>
+          ))
+        }
+      </div>
+    </div>
   </section>
 
   <!-- 中国本土计算器（护城河专区）：搜索量高、竞品盲区 -->
@@ -180,7 +295,8 @@ const jsonLd = itemListLd(
             <span class="grid place-items-center w-7 h-7 rounded-lg bg-primary/10 text-primary">
               <Icon name="sparkles" size={16} />
             </span>
-            WorkBuddy 使用技巧
+            使用技巧
+            <span class="text-xs font-normal opacity-50">共 {publishedTips.length} 篇</span>
           </h2>
           <a
             href="/tips/"
@@ -191,7 +307,7 @@ const jsonLd = itemListLd(
           </a>
         </div>
         <p class="text-sm opacity-60 mb-3">
-          真实场景里怎么用 AI 干活：怎么配、卡在哪、怎么绕过去，每篇都附能直接用的工具。
+          不讲概念，只讲跑通的用法：工具哪一步最容易填错、几步怎么串成一条流程，以及 WorkBuddy 的 MCP 配置、SKILL.md 与定时任务踩坑实录。
         </p>
         <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {featuredTips.map((tip) => <TipCard tip={tip} />)}
@@ -210,36 +326,64 @@ const jsonLd = itemListLd(
     }
 
     {
-      groups.map((g, idx) => (
-        <>
-          <section class="mb-9" aria-labelledby={`cat-${g.category.id}`}>
-            <div class="flex items-center justify-between mb-3">
-              <h2
-                id={`cat-${g.category.id}`}
-                class="flex items-center gap-2 text-lg font-bold"
-              >
-                <span class="grid place-items-center w-7 h-7 rounded-lg bg-primary/10 text-primary">
-                  <Icon name={g.category.icon} size={16} />
-                </span>
-                {g.category.name}
-              </h2>
-              <a
-                href={`/tools/c/${g.category.slug}/`}
-                class="text-sm opacity-60 hover:opacity-100 hover:text-primary transition-all flex items-center gap-0.5"
-              >
-                查看全部
-                <Icon name="chevronRight" size={14} />
-              </a>
-            </div>
-            <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              {g.tools.slice(0, 6).map((t) => (
-                <ToolCard tool={t} />
-              ))}
-            </div>
-          </section>
-          {idx === 0 && <AdSlot slot="home-mid" format="banner" class="mb-9" />}
-        </>
-      ))
+      groups.map((g, idx) => {
+        const shown = g.tools.slice(0, 6);
+        // 分类不足 6 个工具时，3 列网格末位会留空格；补一张同款「查看全部」卡把它填满。
+        const fillSlot = shown.length < 6;
+        return (
+          <>
+            <section class="mb-9" aria-labelledby={`cat-${g.category.id}`}>
+              <div class="flex items-center justify-between mb-3">
+                <h2
+                  id={`cat-${g.category.id}`}
+                  class="flex items-center gap-2 text-lg font-bold"
+                >
+                  <span class="grid place-items-center w-7 h-7 rounded-lg bg-primary/10 text-primary">
+                    <Icon name={g.category.icon} size={16} />
+                  </span>
+                  {g.category.name}
+                </h2>
+                <a
+                  href={`/tools/c/${g.category.slug}/`}
+                  class="text-sm opacity-60 hover:opacity-100 hover:text-primary transition-all flex items-center gap-0.5"
+                >
+                  查看全部
+                  <Icon name="chevronRight" size={14} />
+                </a>
+              </div>
+              <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                {shown.map((t) => (
+                  <ToolCard tool={t} />
+                ))}
+                {fillSlot && (
+                  <a
+                    href={`/tools/c/${g.category.slug}/`}
+                    class="group relative flex items-start gap-3 p-4 rounded-2xl bg-base-100 border border-dashed border-base-300 hover:border-primary/50 hover:shadow-md transition-all duration-200"
+                  >
+                    <span class="grid place-items-center w-10 h-10 shrink-0 rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-primary-content transition-colors">
+                      <Icon name="grid" size={20} />
+                    </span>
+                    <span class="min-w-0 flex-1">
+                      <span class="flex items-center gap-1.5">
+                        <span class="font-semibold truncate">查看全部{g.category.name}工具</span>
+                      </span>
+                      <span class="block text-sm opacity-65 mt-0.5 line-clamp-2 leading-snug">
+                        共 {g.tools.length} 个 · 按分类浏览，打开即用
+                      </span>
+                    </span>
+                    <Icon
+                      name="arrowRight"
+                      size={16}
+                      class="shrink-0 mt-1 opacity-0 -translate-x-1 group-hover:opacity-60 group-hover:translate-x-0 transition-all"
+                    />
+                  </a>
+                )}
+              </div>
+            </section>
+            {idx === 0 && <AdSlot slot="home-mid" format="banner" class="mb-9" />}
+          </>
+        );
+      })
     }
   </div>
 
@@ -285,6 +429,44 @@ const jsonLd = itemListLd(
   </section>
 </BaseLayout>
 
+<style>
+  /* 所有轮播项叠在同一 grid 单元：容器高度取最高一项，切换时不会跳版 */
+  .featured-track {
+    display: grid;
+  }
+  .featured-slide {
+    grid-area: 1 / 1;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(6px);
+    transition: opacity 0.35s ease, transform 0.35s ease, visibility 0.35s;
+  }
+  .featured-slide.is-active {
+    position: relative;
+    z-index: 1;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: none;
+  }
+  .featured-dot {
+    background: currentColor;
+    opacity: 0.22;
+    transition: opacity 0.2s ease, width 0.2s ease;
+  }
+  .featured-dot[aria-current='true'] {
+    opacity: 1;
+    width: 1.25rem;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .featured-slide,
+    .featured-dot {
+      transition: none;
+    }
+  }
+</style>
+
 <script>
   (function () {
     var t = document.getElementById('home-rec-clock');
@@ -304,5 +486,88 @@ const jsonLd = itemListLd(
     }
     tick();
     setInterval(tick, 1000);
+
+    // 「今日推荐」轮播：左右按钮 / 圆点 / 自动播放 / 键盘 / 触摸，6 项共用同一套交互
+    const root = document.getElementById('home-featured');
+    if (!root) return;
+    var slides = Array.prototype.slice.call(root.querySelectorAll('[data-featured-slide]'));
+    var dots = Array.prototype.slice.call(root.querySelectorAll('[data-featured-dot]'));
+    var count = document.getElementById('featured-count');
+    var prev = document.getElementById('featured-prev');
+    var next = document.getElementById('featured-next');
+    var total = slides.length;
+    if (total === 0) return;
+
+    var current = 0;
+    var timer: ReturnType<typeof setInterval> | null = null;
+    var DELAY = 6500;
+
+    function show(i: number) {
+      current = ((i % total) + total) % total;
+      slides.forEach(function (el, k) {
+        var on = k === current;
+        el.classList.toggle('is-active', on);
+        el.setAttribute('aria-hidden', on ? 'false' : 'true');
+        el.setAttribute('tabindex', on ? '0' : '-1');
+        if (dots[k]) dots[k].setAttribute('aria-current', on ? 'true' : 'false');
+      });
+      if (count) count.textContent = pad(current + 1) + ' / ' + pad(total);
+    }
+
+    function stop() {
+      if (timer) {
+        clearInterval(timer);
+        timer = null;
+      }
+    }
+    function start() {
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      stop();
+      timer = setInterval(function () {
+        show(current + 1);
+      }, DELAY);
+    }
+    function go(i: number) {
+      show(i);
+      start();
+    }
+
+    if (prev) prev.addEventListener('click', function () { go(current - 1); });
+    if (next) next.addEventListener('click', function () { go(current + 1); });
+    dots.forEach(function (dot, k) {
+      dot.addEventListener('click', function () { go(k); });
+    });
+
+    root.addEventListener('mouseenter', stop);
+    root.addEventListener('mouseleave', start);
+    root.addEventListener('focusin', stop);
+    root.addEventListener('focusout', function (e) {
+      // 焦点离开整个轮播区才恢复自动播放，内部切换不算
+      var to = e.relatedTarget as Node | null;
+      if (!to || !root.contains(to)) start();
+    });
+    root.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') {
+        go(current - 1);
+        e.preventDefault();
+      } else if (e.key === 'ArrowRight') {
+        go(current + 1);
+        e.preventDefault();
+      }
+    });
+
+    var startX: number | null = null;
+    root.addEventListener('touchstart', function (e) {
+      startX = e.changedTouches[0].clientX;
+    }, { passive: true });
+    root.addEventListener('touchend', function (e) {
+      if (startX === null) return;
+      var dx = e.changedTouches[0].clientX - startX;
+      if (Math.abs(dx) > 40) go(current + (dx < 0 ? 1 : -1));
+      startX = null;
+    }, { passive: true });
+
+    show(0);
+    start();
   })();
 </script>

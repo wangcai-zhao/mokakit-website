@@ -1,7 +1,7 @@
 {
   "name": "toolbox-site",
   "type": "module",
-  "version": "0.10.1",
+  "version": "0.10.2",
   "private": true,
   "scripts": {
     "dev": "astro dev",
@@ -20,6 +20,8 @@
     "check:campaigns": "node --experimental-strip-types --no-warnings --import ./scripts/ts-resolve.mjs scripts/check-campaigns.mjs",
     "check:ads": "node scripts/check-ads.mjs",
     "check:version": "node --experimental-strip-types --no-warnings --import ./scripts/ts-resolve.mjs scripts/check-version.mjs",
+    "test:pdf-engine": "node --experimental-strip-types --no-warnings --import ./scripts/ts-resolve.mjs scripts/test-pdf-engine.mjs",
+    "test:pdf-perf": "node scripts/test-pdf-perf.mjs",
     "release:patch": "node scripts/bump-version.mjs --patch",
     "release:minor": "node scripts/bump-version.mjs --minor",
     "release:major": "node scripts/bump-version.mjs --major",
@@ -42,6 +44,8 @@
     "dompurify": "^3.4.17",
     "gpt-tokenizer": "^4.0.0",
     "marked": "^18.1.0",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438",
     "preact": "^10.29.8",
     "qrcode": "^1.5.4"
   },

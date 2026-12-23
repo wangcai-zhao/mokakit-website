@@ -18,7 +18,7 @@ export default function QrcodeGenerator() {
     }
     import('qrcode')
       .then((mod) => {
-        const QR = (mod as any).default ?? mod;
+        const QR = mod.default ?? mod;
         return QR.toDataURL(text, {
           width: size,
           margin: 2,

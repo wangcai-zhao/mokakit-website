@@ -1,0 +1,326 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Icon from '@/components/Icon.astro';
+---
+
+<BaseLayout
+  title="数字凑十消除 - 60 秒休闲消除小游戏"
+  description="免费在线数字消除小游戏：点两个相邻的数字，和为 10 即可消除，60 秒内尽量多消，连续消除有连击加成，无解时自动重排。打开即玩，无需注册，分数只存在本地浏览器。"
+  path="/game/match/"
+  keywords={['数字消除游戏', '凑十消除', '休闲小游戏', '免费在线游戏', '解压游戏']}
+  noindex
+>
+  <div class="mx-auto max-w-md px-4 py-10">
+    <div class="flex items-center justify-between gap-2">
+      <h1 class="text-2xl font-bold tracking-tight flex items-center gap-2">
+        <Icon name="grid" size={24} /> 数字凑十消除
+      </h1>
+      <a href="/game/" class="btn btn-ghost btn-sm">全部游戏</a>
+    </div>
+
+    <div class="mt-4 flex items-center justify-between text-sm">
+      <span>得分 <strong id="score" class="text-lg">0</strong></span>
+      <span>连击 ×<span id="combo">0</span></span>
+      <span>剩余 <strong id="time" class="text-lg">60</strong> 秒</span>
+    </div>
+    <progress id="time-bar" class="progress progress-primary w-full mt-2" value="60" max="60"></progress>
+
+    <div class="mt-4 relative">
+      <canvas
+        id="board"
+        class="w-full rounded-box border border-base-300 bg-base-100 touch-none select-none"
+        aria-label="数字凑十消除棋盘：点击两个相邻且和为 10 的数字进行消除"
+        role="img"></canvas>
+
+      <div
+        id="overlay"
+        class="absolute inset-0 grid place-items-center rounded-box bg-base-100/90 backdrop-blur-sm"
+      >
+        <div class="text-center px-6">
+          <p id="ov-title" class="text-xl font-bold">数字凑十消除</p>
+          <p id="ov-text" class="mt-2 text-sm opacity-75 leading-relaxed">
+            点两个<strong>相邻</strong>的数字，和为 <strong>10</strong> 就能消除。<br />
+            60 秒内尽量多消，连击有加成。
+          </p>
+          <p id="ov-best" class="mt-2 text-sm opacity-60">最高分：0</p>
+          <button id="btn-start" class="btn btn-primary mt-4">开始游戏</button>
+        </div>
+      </div>
+    </div>
+
+    <p class="mt-4 text-sm opacity-60 leading-relaxed">
+      小技巧：优先消中间的数，边角的数更容易被卡住。找不到可消的组合时棋盘会自动重排。
+    </p>
+  </div>
+</BaseLayout>
+
+<script>
+  const COLS = 6;
+  const ROWS = 8;
+  const DURATION = 60;
+  const BEST_KEY = 'mokakit.match.best';
+
+  type Cell = { v: number; alpha: number; dying: boolean } | null;
+  type Pos = { c: number; r: number };
+
+  const $ = <T extends HTMLElement = HTMLElement>(id: string): T => {
+    const el = document.getElementById(id);
+    if (!el) throw new Error(`缺少页面元素 #${id}`);
+    return el as T;
+  };
+  const canvas = $<HTMLCanvasElement>('board');
+  const ctx = canvas.getContext('2d')!;
+
+  let cell = 0;
+  let cells: Cell[][] = [];
+  let selected: Pos | null = null;
+  let score = 0;
+  let combo = 0;
+  let lastMatchAt = 0;
+  let timeLeft = DURATION;
+  let running = false;
+  let needGravity = false;
+  let lastTs = 0;
+
+  const getBest = () => Number(localStorage.getItem(BEST_KEY) || 0);
+  const setBest = (v: number) => localStorage.setItem(BEST_KEY, String(v));
+  $('ov-best').textContent = `最高分：${getBest()}`;
+
+  // 主题色：读 daisyUI 的 CSS 变量，保证亮暗主题下都可读
+  function cssColor(name: string, fallback: string): string {
+    const probe = document.createElement('span');
+    probe.style.color = `var(${name})`;
+    document.body.appendChild(probe);
+    const v = getComputedStyle(probe).color;
+    probe.remove();
+    return v || fallback;
+  }
+
+  let palette = {
+    cell: '#eee',
+    text: '#333',
+    selBg: '#654',
+    selText: '#fff',
+  };
+
+  function refreshPalette() {
+    palette = {
+      cell: cssColor('--color-base-200', '#eee'),
+      text: cssColor('--color-base-content', '#333'),
+      selBg: cssColor('--color-primary', '#654'),
+      selText: cssColor('--color-primary-content', '#fff'),
+    };
+  }
+
+  const newCell = () => ({ v: 1 + Math.floor(Math.random() * 9), alpha: 1, dying: false });
+
+  function fillAll() {
+    cells = Array.from({ length: COLS }, () => Array.from({ length: ROWS }, newCell));
+  }
+
+  const adjacent = (a: Pos, b: Pos): boolean =>
+    Math.abs(a.c - b.c) <= 1 && Math.abs(a.r - b.r) <= 1 && !(a.c === b.c && a.r === b.r);
+
+  function hasMoves() {
+    for (let c = 0; c < COLS; c++) {
+      for (let r = 0; r < ROWS; r++) {
+        const cur = cells[c][r];
+        if (!cur || cur.dying) continue;
+        for (let dc = -1; dc <= 1; dc++) {
+          for (let dr = -1; dr <= 1; dr++) {
+            const nc = c + dc;
+            const nr = r + dr;
+            if (nc < 0 || nc >= COLS || nr < 0 || nr >= ROWS) continue;
+            const other = cells[nc][nr];
+            if (!other || other.dying) continue;
+            if (cur.v + other.v === 10) return true;
+          }
+        }
+      }
+    }
+    return false;
+  }
+
+  function applyGravity() {
+    for (let c = 0; c < COLS; c++) {
+      const survivors = cells[c].filter(Boolean);
+      const missing = ROWS - survivors.length;
+      const fresh = Array.from({ length: missing }, newCell);
+      cells[c] = [...fresh, ...survivors];
+    }
+    needGravity = false;
+    if (!hasMoves()) {
+      fillAll();
+      while (!hasMoves()) fillAll();
+    }
+  }
+
+  function resize() {
+    const w = canvas.clientWidth;
+    cell = Math.floor(w / COLS);
+    const h = cell * ROWS;
+    const dpr = window.devicePixelRatio || 1;
+    canvas.width = Math.round(w * dpr);
+    canvas.height = Math.round(h * dpr);
+    canvas.style.height = `${h}px`;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+
+  function roundRect(x: number, y: number, size: number, radius: number): void {
+    ctx.beginPath();
+    ctx.moveTo(x + radius, y);
+    ctx.arcTo(x + size, y, x + size, y + size, radius);
+    ctx.arcTo(x + size, y + size, x, y + size, radius);
+    ctx.arcTo(x, y + size, x, y, radius);
+    ctx.arcTo(x, y, x + size, y, radius);
+    ctx.closePath();
+  }
+
+  function draw() {
+    const w = canvas.clientWidth;
+    const h = cell * ROWS;
+    ctx.clearRect(0, 0, w, h);
+    const pad = Math.max(2, Math.round(cell * 0.06));
+    const radius = Math.max(4, Math.round(cell * 0.18));
+
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.font = `500 ${Math.round(cell * 0.46)}px system-ui, -apple-system, "Segoe UI", sans-serif`;
+
+    for (let c = 0; c < COLS; c++) {
+      for (let r = 0; r < ROWS; r++) {
+        const item = cells[c][r];
+        if (!item) continue;
+        const x = c * cell + pad;
+        const y = r * cell + pad;
+        const size = cell - pad * 2;
+        const isSel = selected && selected.c === c && selected.r === r;
+
+        ctx.globalAlpha = item.alpha;
+        ctx.fillStyle = isSel ? palette.selBg : palette.cell;
+        roundRect(x, y, size, radius);
+        ctx.fill();
+
+        ctx.fillStyle = isSel ? palette.selText : palette.text;
+        ctx.fillText(String(item.v), c * cell + cell / 2, r * cell + cell / 2);
+      }
+    }
+    ctx.globalAlpha = 1;
+  }
+
+  function hit(evt: PointerEvent): Pos | null {
+    const rect = canvas.getBoundingClientRect();
+    const x = evt.clientX - rect.left;
+    const y = evt.clientY - rect.top;
+    const c = Math.floor(x / cell);
+    const r = Math.floor(y / cell);
+    if (c < 0 || c >= COLS || r < 0 || r >= ROWS) return null;
+    return { c, r };
+  }
+
+  function onPointer(evt: PointerEvent): void {
+    if (!running) return;
+    const pos = hit(evt);
+    if (!pos) return;
+    const item = cells[pos.c][pos.r];
+    if (!item || item.dying) return;
+
+    if (!selected) {
+      selected = pos;
+      return;
+    }
+    if (selected.c === pos.c && selected.r === pos.r) {
+      selected = null;
+      return;
+    }
+
+    const first = cells[selected.c][selected.r];
+    if (first && !first.dying && adjacent(selected, pos) && first.v + item.v === 10) {
+      first.dying = true;
+      item.dying = true;
+      const now = performance.now();
+      combo = now - lastMatchAt < 2000 ? combo + 1 : 1;
+      lastMatchAt = now;
+      score += 10 * combo;
+      $('score').textContent = String(score);
+      $('combo').textContent = String(combo);
+      selected = null;
+      return;
+    }
+
+    selected = pos;
+  }
+
+  function tick(ts: number): void {
+    if (!running) return;
+    const dt = lastTs ? ts - lastTs : 16;
+    lastTs = ts;
+
+    timeLeft -= dt / 1000;
+    if (timeLeft <= 0) {
+      timeLeft = 0;
+      $('time').textContent = '0';
+      $<HTMLProgressElement>('time-bar').value = 0;
+      end();
+      return;
+    }
+    $('time').textContent = String(Math.ceil(timeLeft));
+    $<HTMLProgressElement>('time-bar').value = timeLeft;
+
+    for (let c = 0; c < COLS; c++) {
+      for (let r = 0; r < ROWS; r++) {
+        const item = cells[c][r];
+        if (item && item.dying) {
+          item.alpha -= dt / 160;
+          if (item.alpha <= 0) {
+            cells[c][r] = null;
+            needGravity = true;
+          }
+        }
+      }
+    }
+    if (needGravity) applyGravity();
+
+    draw();
+    requestAnimationFrame(tick);
+  }
+
+  function start() {
+    refreshPalette();
+    resize();
+    fillAll();
+    while (!hasMoves()) fillAll();
+    selected = null;
+    score = 0;
+    combo = 0;
+    lastMatchAt = 0;
+    timeLeft = DURATION;
+    lastTs = 0;
+    $('score').textContent = '0';
+    $('combo').textContent = '0';
+    $('overlay').classList.add('hidden');
+    running = true;
+    requestAnimationFrame(tick);
+  }
+
+  function end() {
+    running = false;
+    const prev = getBest();
+    const isBest = score > prev;
+    if (isBest) setBest(score);
+    $('ov-title').textContent = `得分 ${score}`;
+    $('ov-text').textContent = isBest ? '新纪录！' : `历史最高：${prev}`;
+    $('ov-best').textContent = `最高分：${isBest ? score : prev}`;
+    $('btn-start').textContent = '再来一局';
+    $('overlay').classList.remove('hidden');
+    draw();
+  }
+
+  canvas.addEventListener('pointerdown', onPointer);
+  $('btn-start').addEventListener('click', start);
+  window.addEventListener('resize', () => {
+    if (!running) return;
+    resize();
+    draw();
+  });
+</script>

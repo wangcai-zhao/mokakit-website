@@ -3,11 +3,20 @@
 > 目录 `D:\WorkBuddy\website`；git master → github.com/wangcai-zhao/mokakit-website.git。
 > **详细规范在 `.workbuddy/memory/KNOWLEDGE_BASE.md`**（目录结构 / 新增工具四件套 / 部署节点 / 避雷清单），改动或部署前先读它。续干顺序：KB → 本文件 → 当日日志 → conversation_search。
 
-## 线上状态（2026-11-04 部署后实测）
-- `www.mokakit.com` = **v0.10.1**；677 page 构建 / 676 index.html / sitemap 674 条；**282 个工具 / 11 分类**（calc 92 / dev 57 / barcode 3）。
-- 银行卡号校验已补法律风险边界说明（2026-11-04 部署，`f1c476b`）：页面底部边界区块 + mdx 长版 + 2 条 FAQ。
-- 时区转换器（第 282 个）已上线、astro-island=1；`/blog/`、`/tips/` 盘点双页已上线；教师普惠已下线、邀请卡保留；离线脱敏版可下载；HTTPS 证书 2027-01-20 到期；旧版留 `/var/www/mokakit.old` 可回滚。
-- ✅ **Git 两端 SHA 已对齐**（2026-11-04 07:50 复核）：曾因 `github.com:443` 阻断走 `scripts/push-via-api.mjs` 产生分叉，现已摊平并对齐，HEAD=`f1c476b` 与远端一致。下次若再见「领先 N 个提交」先 `git ls-remote --heads origin master` 比 SHA，别盲目 push。
+## 线上状态（2026-12-17 全量审计实测，取代旧口径）
+- **最新线上（2026-12-23 14:11 部署实测，取代 12-17 审计口径）**：`www.mokakit.com` = **v0.10.2**，729 个 index.html、sitemap **727 条**、顶级工具页 **329 个**（含 3DPrintMetric 复刻 23 个）；23 个新页公网 HTTPS 全部 200 且水合岛屿 ≥1；IndexNow 727 URL 推送成功；MCP `/opt/mokakit-mcp` 已同步 catalog（329 tools / 407 检索文档）并重启；旧版留 `/var/www/mokakit.old`、MCP 旧版留 `*.bak-20261223` 可回滚。HTTPS 证书 2027-01-20 到期。
+- 🔴 **git HEAD 329 工具 = 线上 329 工具**（`6f1b5a8` 已推送且已部署）；但**工作区仍有 PDF 10 / CSS 5 / 3D 打印 5 / 轻量 4 等历史未提交文件未进 GitHub**，仅线上 `/var/www/mokakit` 有最新副本，**备份双份缺失风险仍在**。
+- （历史基线 2026-12-17：线上 sitemap 704 条 / 306 工具，以下源码审计数字多为该时点口径，未全量复测。）
+- 规模（源码实测）：306 工具 / **12 分类**（新增 pdf 类）；dist 710 HTML（706 index）/ 47.2MB；工具代码 46,292 行；mdx 正文 230,013 字；FAQ 1002 条。
+- 分类分布：calc 98 / dev 63 / convert 34 / text 24 / ai 20 / life 20 / security 13 / image 10 / pdf 10 / clock 5 / fun 5 / barcode 4（HHI 0.1766，均匀度 0.821，前二占 52.6%）。
+- **seoTitle 覆盖仅 80/306 = 26.1%**（226 个走回退链，与自测「首词命中 CTR 2.5 倍」矛盾）；description 80–120 字合规仅 54.9%，11 个短于 80 字。
+- **内容厚度短板**：mdx 正文 <1000 字的有 252 个 = 82.4%，中位 663 字；六段式结构达标 83.3% →「有骨架没肉」；image/pdf/clock/fun/barcode 五类薄内容率 100%。
+- 子页 291 个，**213 个（73%）来自 unit-convert**；34 个子页无 seoTitle。
+- 陈旧度：**69.9%（214 个）超 90 天未更新**，最陈旧全是 2026-08-04 首日建站核心工具（json-formatter / regex-tester / text-counter）；超 180 天为 0。
+- 性能：工具页 gzip 中位 18.2KB / 最大 29.1KB，**零页面超 100KB**；JS 6.18MB / 356 chunk 全懒加载，PDF 库首屏引用 0。
+- 类型错误 163 / warning 203 / 25 文件：其中 **103 个来自未入库的 game/match 54 + game/quiz 49**，存量工具仅 56（vat-calc 17 / bonus-tax-cn 11 / ratio 5 / timestamp 4）。
+- git：83 次提交，**12 月 0 提交**；工作区 59 项未提交（17 跟踪修改 + 42 未跟踪，+2546/-104）。
+- 分析报告：`scripts/_analytics-audit.mjs`（只读审计）→ `.workbuddy/analytics/report.json` → `scripts/_build-report.mjs` → `.workbuddy/analytics/mokakit-data-report-2026-12-17.html`（详见 `2026-12-17.md`）。
 
 ## 架构与真源
 - Astro 7 + Preact 10 + daisyUI 5 + Tailwind v4，纯静态。

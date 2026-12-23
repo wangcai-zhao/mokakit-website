@@ -1,0 +1,371 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Icon from '@/components/Icon.astro';
+---
+
+<BaseLayout
+  title="政策快问快答 - 财税社保常识限时答题小游戏"
+  description="免费在线财税社保知识答题小游戏：限时 15 秒回答契税、个税、社保、房贷等常识题，答对连击加分，结束后告诉你哪道错了并引导到对应计算器。无需注册，打开即玩。"
+  path="/game/quiz/"
+  keywords={['财税答题游戏', '个税知识', '社保知识', '房贷知识', '在线答题']}
+  noindex
+>
+  <div class="mx-auto max-w-2xl px-4 py-10">
+    <div class="flex items-center justify-between gap-2">
+      <h1 class="text-2xl font-bold tracking-tight flex items-center gap-2">
+        <Icon name="book" size={24} /> 政策快问快答
+      </h1>
+      <a href="/game/" class="btn btn-ghost btn-sm">全部游戏</a>
+    </div>
+
+    <!-- 开始界面 -->
+    <div id="screen-start" class="mt-6 card bg-base-100 border border-base-300 p-6">
+      <p class="text-base leading-relaxed">
+        每局随机抽 <strong>10 道题</strong>，每题限时 <strong>15 秒</strong>。答对越快分越高，连续答对有连击加成。
+      </p>
+      <ul class="mt-4 space-y-1.5 text-sm opacity-75">
+        <li>· 答错不扣分，但连击会断</li>
+        <li>· 结束后会列出你答错的题，并给到对应的计算器</li>
+        <li>· 题目考的是常识口径，具体数字请以最新政策和工具测算为准</li>
+      </ul>
+      <div class="mt-6 flex items-center gap-3">
+        <button id="btn-start" class="btn btn-primary">开始答题</button>
+        <span class="text-sm opacity-60">最高分：<span id="best-start">0</span></span>
+      </div>
+    </div>
+
+    <!-- 答题界面 -->
+    <div id="screen-play" class="mt-6 hidden">
+      <div class="flex items-center justify-between text-sm">
+        <span class="opacity-70">第 <span id="q-index">1</span> / 10 题</span>
+        <span class="font-semibold">得分 <span id="score">0</span></span>
+        <span class="opacity-70">连击 ×<span id="combo">0</span></span>
+      </div>
+      <progress id="timer-bar" class="progress progress-primary w-full mt-2" value="15" max="15"></progress>
+
+      <div class="mt-4 card bg-base-100 border border-base-300 p-6">
+        <p id="q-text" class="text-lg font-medium leading-relaxed"></p>
+        <div id="q-options" class="mt-5 grid gap-3"></div>
+      </div>
+
+      <p id="q-feedback" class="mt-3 min-h-6 text-sm"></p>
+    </div>
+
+    <!-- 结算界面 -->
+    <div id="screen-result" class="mt-6 hidden">
+      <div class="card bg-base-100 border border-base-300 p-6">
+        <p class="text-sm opacity-70">本局得分</p>
+        <p id="final-score" class="mt-1 text-4xl font-bold">0</p>
+        <p id="final-stat" class="mt-2 text-sm opacity-75"></p>
+        <p id="final-best" class="mt-1 text-sm"></p>
+        <div class="mt-5 flex flex-wrap gap-3">
+          <button id="btn-again" class="btn btn-primary">再来一局</button>
+          <a href="/game/match/" class="btn btn-ghost">玩数字消除</a>
+        </div>
+      </div>
+
+      <div id="wrong-box" class="mt-4 hidden">
+        <h2 class="text-base font-semibold">答错的题</h2>
+        <div id="wrong-list" class="mt-3 grid gap-3"></div>
+      </div>
+    </div>
+  </div>
+</BaseLayout>
+
+<script>
+  // 题库：只考稳定常识，不考每年会变的税率数字；精确数字交给工具算。
+  const BANK = [
+    {
+      q: '个人所得税的「基本减除费用」（俗称起征点）目前是每月多少？',
+      opts: ['3500 元', '5000 元', '8000 元', '10000 元'],
+      ans: 1,
+      tool: 'income-tax-cn',
+      toolName: '个税计算器',
+    },
+    {
+      q: '社保「五险」不包含下面哪一项？',
+      opts: ['养老保险', '失业保险', '住房公积金', '生育保险'],
+      ans: 2,
+      tool: 'social-security-cn',
+      toolName: '社保计算器',
+    },
+    {
+      q: '提前还房贷想省更多利息，应该优先选哪种方式？',
+      opts: ['缩短年限、月供不变', '减少月供、年限不变', '两者省息一样', '改成等额本金'],
+      ans: 0,
+      tool: 'mortgage-early-repayment',
+      toolName: '提前还贷计算器',
+    },
+    {
+      q: '等额本金和等额本息两种还款方式，哪个总利息更少？',
+      opts: ['等额本息', '等额本金', '完全一样', '取决于银行'],
+      ans: 1,
+      tool: 'loan-calculator',
+      toolName: '贷款计算器',
+    },
+    {
+      q: '车辆购置税的法定税率是多少？',
+      opts: ['5%', '10%', '13%', '17%'],
+      ans: 1,
+      tool: 'vehicle-purchase-tax',
+      toolName: '车辆购置税计算器',
+    },
+    {
+      q: '公积金贷款利率和商业贷款利率相比，一般是？',
+      opts: ['公积金更高', '公积金更低', '完全一样', '看银行心情'],
+      ans: 1,
+      tool: 'fund-loan-calc',
+      toolName: '公积金贷款计算器',
+    },
+    {
+      q: '年终奖的个人所得税可以怎么处理？',
+      opts: ['只能单独计税', '只能并入综合所得', '两种都可以，要比较哪个更省', '不用交税'],
+      ans: 2,
+      tool: 'bonus-tax-cn',
+      toolName: '年终奖个税计算器',
+    },
+    {
+      q: '契税的计税依据通常是房屋的什么价格？',
+      opts: ['银行评估价', '成交价（不含增值税）', '当初买入价', '市场挂牌价'],
+      ans: 1,
+      tool: 'deed-tax',
+      toolName: '契税计算器',
+    },
+    {
+      q: '二手房交易里，卖方通常需要承担哪些税？',
+      opts: ['只有契税', '增值税、个人所得税等', '印花税和土地增值税', '什么都不用交'],
+      ans: 1,
+      tool: 'second-hand-house-tax',
+      toolName: '二手房税费计算器',
+    },
+    {
+      q: '下面哪一项不属于个人所得税的专项附加扣除？',
+      opts: ['子女教育', '住房贷款利息', '购车贷款利息', '赡养老人'],
+      ans: 2,
+      tool: 'income-tax-cn',
+      toolName: '个税计算器',
+    },
+    {
+      q: '个人住房贷款的最长年限一般是多少年？',
+      opts: ['20 年', '25 年', '30 年', '40 年'],
+      ans: 2,
+      tool: 'loan-calculator',
+      toolName: '贷款计算器',
+    },
+    {
+      q: '房贷里常说的 LPR 指的是什么？',
+      opts: ['贷款市场报价利率', '银行基准利率', '存款准备金率', '汇率中间价'],
+      ans: 0,
+      tool: 'loan-calculator',
+      toolName: '贷款计算器',
+    },
+    {
+      q: '「税后工资」通常指什么？',
+      opts: ['扣除个税后的工资', '扣除五险一金和个税后的实发金额', '扣除社保后的工资', '税前工资'],
+      ans: 1,
+      tool: 'after-tax-salary',
+      toolName: '税后工资计算器',
+    },
+    {
+      q: '劳务报酬所得属于综合所得的范畴吗？',
+      opts: ['属于', '不属于', '只有部分属于', '看金额'],
+      ans: 0,
+      tool: 'labor-income-tax',
+      toolName: '劳务报酬个税计算器',
+    },
+    {
+      q: '首套房和二套房的契税税率通常是什么关系？',
+      opts: ['完全相同', '二套更高', '首套更高', '看城市，与套数无关'],
+      ans: 1,
+      tool: 'deed-tax',
+      toolName: '契税计算器',
+    },
+    {
+      q: '个人所得税年度汇算清缴一般在什么时候办理？',
+      opts: ['当年 12 月', '次年 3 月至 6 月', '次年 1 月', '随时都可以'],
+      ans: 1,
+      tool: 'annual-tax-settlement',
+      toolName: '年度汇算计算器',
+    },
+  ];
+
+  const ROUND = 10;
+  const LIMIT = 15;
+  const BEST_KEY = 'mokakit.quiz.best';
+
+  type Question = (typeof BANK)[number];
+
+  const $ = <T extends HTMLElement = HTMLElement>(id: string): T => {
+    const el = document.getElementById(id);
+    if (!el) throw new Error(`缺少页面元素 #${id}`);
+    return el as T;
+  };
+  const screens = {
+    start: $('screen-start'),
+    play: $('screen-play'),
+    result: $('screen-result'),
+  };
+  const show = (name: keyof typeof screens) => {
+    Object.keys(screens).forEach((k) => {
+      screens[k as keyof typeof screens].classList.toggle('hidden', k !== name);
+    });
+  };
+
+  let queue: Question[] = [];
+  let idx = 0;
+  let score = 0;
+  let combo = 0;
+  let correctCount = 0;
+  let wrong: Question[] = [];
+  let remain = LIMIT;
+  let timer: ReturnType<typeof setInterval> | undefined;
+  let locked = false;
+
+  const getBest = () => Number(localStorage.getItem(BEST_KEY) || 0);
+  const setBest = (v: number) => localStorage.setItem(BEST_KEY, String(v));
+  $('best-start').textContent = String(getBest());
+
+  function shuffle<T>(arr: T[]): T[] {
+    const a = arr.slice();
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  function start() {
+    queue = shuffle(BANK).slice(0, ROUND);
+    idx = 0;
+    score = 0;
+    combo = 0;
+    correctCount = 0;
+    wrong = [];
+    show('play');
+    render();
+  }
+
+  function render() {
+    const item = queue[idx];
+    locked = false;
+    $('q-index').textContent = String(idx + 1);
+    $('score').textContent = String(score);
+    $('combo').textContent = String(combo);
+    $('q-text').textContent = item.q;
+    $('q-feedback').textContent = '';
+    $('q-feedback').className = 'mt-3 min-h-6 text-sm';
+
+    const box = $('q-options');
+    box.innerHTML = '';
+    item.opts.forEach((label, i) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'btn btn-outline justify-start text-left h-auto py-3';
+      btn.textContent = label;
+      btn.addEventListener('click', () => pick(i, btn));
+      box.appendChild(btn);
+    });
+
+    startTimer();
+  }
+
+  function startTimer() {
+    clearInterval(timer);
+    remain = LIMIT;
+    $<HTMLProgressElement>('timer-bar').value = LIMIT;
+    timer = setInterval(() => {
+      remain -= 0.1;
+      $<HTMLProgressElement>('timer-bar').value = Math.max(0, remain);
+      if (remain <= 0) {
+        clearInterval(timer);
+        if (!locked) pick(-1, null);
+      }
+    }, 100);
+  }
+
+  function pick(choice: number, btn: HTMLButtonElement | null): void {
+    if (locked) return;
+    locked = true;
+    clearInterval(timer);
+
+    const item = queue[idx];
+    const buttons = Array.from($('q-options').children) as HTMLElement[];
+    const fb = $('q-feedback');
+
+    if (choice === item.ans) {
+      combo += 1;
+      correctCount += 1;
+      score += 100 + Math.round(Math.max(0, remain) * 10) + (combo - 1) * 20;
+      if (btn) {
+        btn.classList.remove('btn-outline');
+        btn.classList.add('btn-success');
+      }
+      fb.textContent = combo > 1 ? `答对了！连击 ×${combo}` : '答对了！';
+      fb.className = 'mt-3 min-h-6 text-sm text-success';
+    } else {
+      combo = 0;
+      const right = buttons[item.ans];
+      if (right) {
+        right.classList.remove('btn-outline');
+        right.classList.add('btn-success');
+      }
+      if (btn) {
+        btn.classList.remove('btn-outline');
+        btn.classList.add('btn-error');
+      }
+      wrong.push(item);
+      fb.textContent = choice === -1 ? `超时了。正确答案：${item.opts[item.ans]}` : `答错了。正确答案：${item.opts[item.ans]}`;
+      fb.className = 'mt-3 min-h-6 text-sm text-error';
+    }
+
+    $('score').textContent = String(score);
+    $('combo').textContent = String(combo);
+
+    setTimeout(() => {
+      idx += 1;
+      if (idx >= queue.length) finish();
+      else render();
+    }, 1100);
+  }
+
+  function finish() {
+    clearInterval(timer);
+    const prev = getBest();
+    const isBest = score > prev;
+    if (isBest) setBest(score);
+
+    $('final-score').textContent = String(score);
+    $('final-stat').textContent = `答对 ${correctCount} / ${queue.length} 题`;
+    $('final-best').textContent = isBest ? '新纪录！' : `历史最高：${prev}`;
+    $('final-best').className = isBest ? 'mt-1 text-sm text-success font-semibold' : 'mt-1 text-sm opacity-60';
+
+    const box = $('wrong-list');
+    box.innerHTML = '';
+    if (wrong.length) {
+      $('wrong-box').classList.remove('hidden');
+      wrong.forEach((item) => {
+        const card = document.createElement('div');
+        card.className = 'card bg-base-100 border border-base-300 p-4';
+        const q = document.createElement('p');
+        q.className = 'text-sm font-medium';
+        q.textContent = item.q;
+        const a = document.createElement('p');
+        a.className = 'mt-1 text-sm opacity-75';
+        a.textContent = `正确答案：${item.opts[item.ans]}`;
+        const link = document.createElement('a');
+        link.href = `/tools/${item.tool}/`;
+        link.className = 'link link-primary text-sm mt-2 inline-block';
+        link.textContent = `用${item.toolName}算一下 →`;
+        card.append(q, a, link);
+        box.appendChild(card);
+      });
+    } else {
+      $('wrong-box').classList.add('hidden');
+    }
+
+    show('result');
+  }
+
+  $('btn-start').addEventListener('click', start);
+  $('btn-again').addEventListener('click', start);
+</script>

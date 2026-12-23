@@ -28,7 +28,7 @@
 ---
 
 ## 0. 一句话定位
-MokaKit = "AI 时代的工具箱"，**纯静态站点**，**282 个**免费在线工具 / 11 分类。战略核心是 **MCP Server**——让外部 LLM（Claude / GPT 等）能直接调用这些工具的能力。（数量以 §1 元信息表为准，本节不重复维护。）
+MokaKit = "AI 时代的工具箱"，**纯静态站点**，**287 个**免费在线工具 / 11 分类。战略核心是 **MCP Server**——让外部 LLM（Claude / GPT 等）能直接调用这些工具的能力。（数量以 §1 元信息表为准，本节不重复维护。）
 
 ---
 
@@ -42,14 +42,14 @@ MokaKit = "AI 时代的工具箱"，**纯静态站点**，**282 个**免费在�
 | AdSense | `ca-pub-0218164655974877`（`site.ts` 预留 `ads.enabled` 开关，默认 false） |
 | 服务器 | 腾讯云 `58.87.68.151`（root） |
 | 技术栈 | Astro 7 + Preact 10 + daisyUI 5 + Tailwind v4（纯静态；MCP 是唯一的 Node 运行时） |
-| 当前规模 | **282 工具 / 11 分类**（A：2026-11-04 实测，`check:widgets` 报 282/282 已注册；动态值以 `src/tools/*/meta.ts` 为准） |
-| 构建产物 | **675** 个 `index.html`；sitemap **673** 条（A：`find dist -name index.html`、`grep -c '<loc>' dist/sitemap-0.xml`） |
-| 站内检索 | **360 条**（282 工具 + 78 浅层子页），索引 **56.5KB**，单次 **0.17ms**，77 项断言（B：`check:search`） |
-| 工程版本 | **0.10.0**（A：`package.json`；页脚自动派生 `v0.10.0`，规则见 `docs/VERSIONING.md`） |
+| 当前规模 | **287 工具 / 11 分类**（A：2026-12-04 实测，`check:widgets` 报 287/287 已注册；动态值以 `src/tools/*/meta.ts` 为准） |
+| 构建产物 | **683** 个 `index.html`；sitemap **681** 条（A：2026-12-04 build 实测） |
+| 站内检索 | **365 条**（287 工具 + 78 浅层子页），索引 **57.3KB**，单次 **0.47ms**，77 项断言（B：`check:search`） |
+| 工程版本 | **0.10.2**（A：`package.json`；页脚自动派生 `v0.10.2`，规则见 `docs/VERSIONING.md`）。2026-11-11 升版并部署上线，线上 `www.mokakit.com` 页脚实测 v0.10.2，已对齐 |
 | MCP 工具面 | **20 个** = 19 个专用计算工具 + `mokakit_search`（A：`mcp/server.mjs`） |
 
 > ⚠️ 上表是**唯一数量真源**。其他章节提到"N 个工具 / N 页"时一律引用本节，不另写数字。
-> 分类分布（A 级实测）：calc 92 / dev 57 / convert 34 / text 22 / ai 20 / life 20 / security 13 / image 10 / fun 5 / clock 5 / barcode 3。
+> 分类分布（A 级实测，2026-12-04）：calc 97 / dev 57 / convert 34 / text 22 / ai 20 / life 20 / security 13 / image 10 / fun 5 / clock 5 / barcode 3。
 
 ---
 
@@ -82,7 +82,7 @@ package.json        scripts 与依赖版本基线
 scripts/            optimize-sprite / gen-sitemap / check-widgets / check-icons / changelog-check / indexnow / test-*.mjs
 deploy/            deploy.sh（build+上传+reload+indexnow）、server-setup.sh、nginx conf、systemd service
 mcp/               build.mjs（esbuild → deploy/mcp/server.mjs + catalog.json）
-dist/              构建产物（675 个 index.html，可重建，勿手改）
+dist/              构建产物（683 个 index.html，可重建，勿手改）
 ```
 
 ---
@@ -138,7 +138,7 @@ dist/              构建产物（675 个 index.html，可重建，勿手改）
 - **长尾子页进索引（2026-11-03）**：`search-build.ts` 的 `subpageSources(owner, categoryName)` 把 `ToolMeta.subpages()` 展开成检索源，**`registry.buildSearchData()` 与 `mcp/build.mjs` 必须同调它**，否则「网站搜得到、MCP 搜不到」口径分裂。两条硬规则：
   - **只收浅层子页**（slug 不含 `/`）。全站 230 个子页里 213 个是单位换算深路径（`cm-to-km`），全收会把「厘米」冲成一片 cm-to-xxx；深路径由母页覆盖。
   - 子页的 `keywords` **只放母页名**，不放场景词/分类词（子页 name 已是完整问句，塞无关单字会放大单字噪音，并破掉「单字只命中名字含该字工具」断言）；`priority` 降 2 级，同分母页优先。
-  - 现状：282 工具 + 78 浅层子页 = **360 条**，索引 56.5KB，单次检索 0.17ms。
+  - 现状：287 工具 + 78 浅层子页 = **365 条**，索引 57.3KB，单次检索 0.47ms。
 
 ---
 
@@ -147,7 +147,7 @@ dist/              构建产物（675 个 index.html，可重建，勿手改）
 |---|---|---|
 | Web 静态 | 服务器 `/var/www/mokakit` | nginx 托管；发布是**原子切换**（新内容先传 `.new`，校验后整体 `mv`，旧版留 `/var/www/mokakit.old` 可秒回滚） |
 | MCP 服务 | 服务器 `/opt/mokakit-mcp` | systemd 服务 `mokakit-mcp`，监听 `127.0.0.1:18700`，由 nginx 反代对外；含 `server.mjs` + `catalog.json` + `.env` |
-| 构建产物 | 本地 `dist/`（675 页） | 可重建，勿手改；sitemap 独立生成 |
+| 构建产物 | 本地 `dist/`（683 页） | 可重建，勿手改；sitemap 独立生成 |
 | 部署脚本 | `deploy/deploy.sh` | `build → 上传 → nginx reload → IndexNow`；`--setup` 初始化、`--live` 切正式配置 |
 | MCP 构建 | `npm run mcp:build` | esbuild 打包 `mcp/build.mjs` → `deploy/mcp/{server.mjs,catalog.json}`，再 scp 到 `/opt/mokakit-mcp` 并 `systemctl restart mokakit-mcp` |
 | 域名 | `www.mokakit.com` | DNS → 58.87.68.151；HTTPS 由 nginx + Certbot 管理 |
@@ -180,6 +180,8 @@ dist/              构建产物（675 个 index.html，可重建，勿手改）
 - **2026-11-03** 场景选模型助手长出 18 个长尾子页并上线：`seo.ts`（每场景 slug/seoTitle/description/intro/faq）+ `meta.ts subpages()` 自动进 sitemap + `AiModelTaskContent.astro` 服务端渲染（Top5 排名表/权重表/首选理由/替代建议），`[...sub].astro` 透传 `initialTask` 让子页直达推荐结果。URL 规则 `/tools/ai-model-selector/<slug>/`。校验双保险：`npm run verify:subpages`（查 dist）、`scripts/verify-live-subpages.mjs`（查线上）。**`deploy.sh` 的 node/npm 路径已改为通配自动探测**（版本目录 `22.22.2` → `22.22.2-6` 曾导致失效）；🔴 **deploy.sh 必须前台 + dangerouslyDisableSandbox 跑，沙箱内 SSH 自检会因出站 22 被封而误报"无法连接"**。
 - **2026-11-03（续）子页接入检索单源**：`subpageSources()` 成为子页入索引的唯一实现，`registry` 与 `mcp/build.mjs` 共用；索引 281→359 条、39.8→56.3KB、`check:search` 77 项全绿；网页与 MCP 均实测「搜『客服机器人』首条即 `customer-service` 子页」。同时修复 `scripts/ts-resolve.mjs` **不认 `@/` 别名**的老问题（原来只能解析相对路径，导致 Node 侧无法 import 带 `@/tools/types` 的 meta），现 `mcp:build` 与各 test:* 都要带 `--import ./scripts/ts-resolve.mjs`。MCP 产物替换后须 `systemctl restart mokakit-mcp`；旧版备份 `*.bak-<date>`；公网 401 是应用层鉴权（token 在 `/opt/mokakit-mcp/.env`）不是故障。
 - **2026-11-03（三）治理三件套 → v0.10.0**：① 活动生命周期机制：新增 `src/config/campaigns.ts`（`startAt`/`endAt`/`active` + `resolveCampaign()`），构建期判定、到期自动下线，教师普惠（09-30 结束）按机制自动下线；`scripts/check-campaigns.mjs` 进闸门对过期/临期报警。② 广告版位治理：`SITE.ads.slots` 版位级开关（未登记=不投放）、`maxPerPage=2`、中文「广告」标识；`scripts/check-ads.mjs` 校验。③ 版本号规范：`docs/VERSIONING.md` + `bump-version.mjs` + `check-version.mjs`，changelog 新增 `pkgVersion` 字段建立"日期批次 ↔ 工程版本"映射。`check:all` 由 4 项扩为 7 项。
+- **2026-12-03** 按 shingx.com/tools 复刻两个 3D 打印场景工具：`3d-print-cost`（11 项参数 / 三档售价 / 参数写 URL / 导出 1080×1350 报价单 PNG）与 `3d-print-electricity`（4 项参数 / 机型功率预设 / 单次·月·年·每百小时电费）。未动既有的通用 `electricity-cost`（家电场景，字段与结果口径不同），两者并存。check:all 七项全绿，build 681 页 / sitemap 678 条，MCP catalog 同步至 284 工具 / 362 检索文档；工程版本沿用 0.10.2 未升版。
+- **2026-12-04** 从 GitHub 开源项目复刻三个互补的 3D 打印工具：`3d-print-fit`（六种配合 × 喷嘴/层高/材料/机器偏移 → 建模孔径或轴径、单侧间隙与补偿明细）、`3d-print-spool`（整轴称重 → 剩余克数/米数 + 下次打印够不够）、`3d-print-drying`（材料吸湿性 × 湿度 × 暴露时长 × 症状 → 烘干温度/时间，附 Prusa 与 Bambu Lab 参数表）。来源 KenevecLabs/maker-tools（MIT，公式与预设已完整提取）；yaqwsx/printer-calculator 的树脂收缩依赖 BFGS + 卡方分位数，本轮未做。check:all 七项全绿，build 684 页 / 683 index.html / sitemap 681 条，三个新页各 1 个 astro-island；类型检查仍是 61 个存量错误、新工具零错误；MCP catalog 同步至 287 工具 / 365 检索文档；工程版本沿用 0.10.2 未升版。
 - 更细的逐日记录见 `.workbuddy/memory/YYYY-MM-DD.md`；结构化 Release 见 `src/data/changelog.ts`。
 
 ---
@@ -284,7 +286,7 @@ MCP 服务跑在服务器 Node **v18**，没有 `--experimental-strip-types`，�
 3. **P-03 大页渲染**：changelog 页约 465KB、tools 索引约 412KB 全量渲染（C 级，2026-11-03 **未复测**）。方案：分页 / 虚拟列表 / 分片 JSON。
 4. **P-04 垃圾目录别提交**：`_cprof` / `dist_partial_*` / `_genui_apps` / `_genui_dl` / `outputs` / `_kms_src` 是被 git 跟踪或工作区遗留的临时产物；提交务必显式路径避开（§7 避雷 + §8.6）。
 5. **P-05 百度 GenUI 小工具提交路径**：`.workbuddy/skills/genui-app-builder/` 已就位（含 3 个试验产物在 `_genui_apps/`，**未提交**），但 MokaKit 工具大量用 localStorage / CDN / clipboard，与 GenUI「纯本地不联网、状态不持久」硬约束冲突，移植需逐个改造。发布还需旺财 `genui login` 百度账号。动这条线前必问旺财。
-6. **P-06 分类失衡**：calc 92 / dev 57（合计 53%），barcode 仅 3（A：§1 分类分布）。后续加工具优先补 barcode / image / fun / clock。
+6. **P-06 分类失衡**：calc 97 / dev 57（合计 54%），barcode 仅 3（A：§1 分类分布）。后续加工具优先补 barcode / image / fun / clock。
 7. **P-07 GSC / MCP token 仍人工**：GSC 后台人工提交 sitemap-index.xml；MCP token 仍人工 mailto 审批（`/developers/mcp-token-apply/` 已有申请页，但是否自动化未定）。
 8. **P-08 备份异地化**：只有本地两份 + 服务器本地目录，无异地、无定时（见 §9）。用哪家存储、频率、是否加密待定。
 9. **P-09 推广投放执行**：方案见 `docs/PROMOTION-PLAN.md`；腾讯云推广联盟开户、百度联盟申请、付费预算均需旺财本人操作与决策。

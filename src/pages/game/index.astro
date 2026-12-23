@@ -1,0 +1,62 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Icon from '@/components/Icon.astro';
+
+const games = [
+  {
+    href: '/game/quiz/',
+    icon: 'book',
+    title: '政策快问快答',
+    desc: '限时 15 秒答一道财税社保常识题，答对连击加分。答完告诉你哪道错了，并直接跳到对应的计算器。',
+    tag: '答题 · 导流',
+  },
+  {
+    href: '/game/match/',
+    icon: 'grid',
+    title: '数字凑十消除',
+    desc: '点两个相邻的数字，和为 10 就能消除。60 秒内尽量多消，连击有加成，无解自动重排。',
+    tag: '消除 · 手速',
+  },
+];
+---
+
+<BaseLayout
+  title="摩卡工具箱小游戏 - 财税知识答题与数字消除"
+  description="摩卡工具箱出品的两个免费在线小游戏：政策快问快答用限时答题的方式帮你记住契税、个税、社保、房贷等常识；数字凑十消除是一款解压的休闲消除游戏。打开即玩，无需注册。"
+  path="/game/"
+  keywords={['在线小游戏', '财税答题', '数字消除', '免费小游戏', '无需下载']}
+  noindex
+>
+  <div class="mx-auto max-w-3xl px-4 py-12">
+    <h1 class="text-3xl font-bold tracking-tight flex items-center gap-2">
+      <Icon name="dice" size={28} /> 摩卡小游戏
+    </h1>
+    <p class="mt-4 text-base opacity-70 leading-relaxed">
+      摸鱼两分钟的小玩意儿。不用注册、不用下载、分数只存在你自己的浏览器里。
+    </p>
+
+    <div class="mt-8 grid gap-4 sm:grid-cols-2">
+      {
+        games.map((g) => (
+          <a
+            href={g.href}
+            class="card bg-base-100 border border-base-300 p-5 transition hover:border-primary"
+          >
+            <div class="flex items-center gap-2 font-semibold">
+              <span class="grid place-items-center w-8 h-8 rounded-lg bg-primary/10 text-primary">
+                <Icon name={g.icon} size={18} />
+              </span>
+              {g.title}
+            </div>
+            <p class="mt-3 text-sm opacity-70 leading-relaxed">{g.desc}</p>
+            <span class="mt-3 badge badge-sm badge-ghost">{g.tag}</span>
+          </a>
+        ))
+      }
+    </div>
+
+    <p class="mt-8 text-sm opacity-60">
+      想算点正事？<a href="/tools/" class="link link-primary">回到 282 个工具</a>。
+    </p>
+  </div>
+</BaseLayout>

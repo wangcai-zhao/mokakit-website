@@ -1,0 +1,5862 @@
+{
+  "generatedAt": "2026-12-17T15:01:28.746Z",
+  "root": "D:\\WorkBuddy\\website\\",
+  "tools": {
+    "total": 306,
+    "dirCount": 306,
+    "loadErrors": [],
+    "idMismatch": [],
+    "noindex": [],
+    "status": {
+      "stable": 306,
+      "beta": 0,
+      "other": []
+    },
+    "hydrate": {
+      "idle": 295,
+      "load": 11
+    },
+    "priority": {
+      "min": 4,
+      "p25": 6,
+      "median": 7,
+      "p75": 7,
+      "p90": 8,
+      "max": 10,
+      "mean": 6.9
+    },
+    "priorityDist": {
+      "4": 6,
+      "5": 20,
+      "6": 74,
+      "7": 139,
+      "8": 46,
+      "9": 19,
+      "10": 2
+    }
+  },
+  "categories": {
+    "count": 12,
+    "dist": [
+      {
+        "id": "calc",
+        "count": 98,
+        "pct": 32
+      },
+      {
+        "id": "dev",
+        "count": 63,
+        "pct": 20.6
+      },
+      {
+        "id": "convert",
+        "count": 34,
+        "pct": 11.1
+      },
+      {
+        "id": "text",
+        "count": 24,
+        "pct": 7.8
+      },
+      {
+        "id": "ai",
+        "count": 20,
+        "pct": 6.5
+      },
+      {
+        "id": "life",
+        "count": 20,
+        "pct": 6.5
+      },
+      {
+        "id": "security",
+        "count": 13,
+        "pct": 4.2
+      },
+      {
+        "id": "image",
+        "count": 10,
+        "pct": 3.3
+      },
+      {
+        "id": "pdf",
+        "count": 10,
+        "pct": 3.3
+      },
+      {
+        "id": "clock",
+        "count": 5,
+        "pct": 1.6
+      },
+      {
+        "id": "fun",
+        "count": 5,
+        "pct": 1.6
+      },
+      {
+        "id": "barcode",
+        "count": 4,
+        "pct": 1.3
+      }
+    ],
+    "hhi": 0.1766,
+    "entropyBits": 2.942,
+    "maxEntropy": 3.585,
+    "evenness": 0.821,
+    "top2Share": 52.6,
+    "empty": []
+  },
+  "seo": {
+    "seoTitle": {
+      "have": 80,
+      "missing": [
+        "90-day",
+        "aes-encrypt",
+        "after-tax-salary",
+        "age-calculator",
+        "agent-eval-generator",
+        "agent-name-generator",
+        "agent-role-designer",
+        "agent-workflow-generator",
+        "angular-velocity",
+        "annual-leave",
+        "annual-tax-settlement",
+        "annualized-return",
+        "api-key-gen",
+        "baking",
+        "base58",
+        "bill-split",
+        "bmi-calculator",
+        "bmr-calculator",
+        "body-fat",
+        "bonus-tax-cn",
+        "bra-size",
+        "break-even-calculator",
+        "build-your-own-x",
+        "calendar-quarter",
+        "calorie-burn",
+        "capacitance",
+        "car-loan",
+        "card-installment",
+        "changelog-gen",
+        "child-height",
+        "chinese-number",
+        "chmod-calculator",
+        "cidr-calculator",
+        "color-converter",
+        "combo-loan-calc",
+        "commit-gen",
+        "compound-interest",
+        "context-window-calculator",
+        "countdown-timer",
+        "cron-parser",
+        "csv-to-markdown",
+        "curl-converter",
+        "currency-convert",
+        "date-calculator",
+        "days-between",
+        "decision-wheel",
+        "deed-tax",
+        "deposit-interest",
+        "dev-roadmap",
+        "dice-roller",
+        "discount-calculator",
+        "doc-desensitize",
+        "dockerfile-gen",
+        "download-time-calculator",
+        "due-date",
+        "electricity-cost",
+        "emoji-search",
+        "env-parser",
+        "extract-links",
+        "factorial",
+        "favicon-generator",
+        "fine-tune-dataset-generator",
+        "fortnight-to-hours",
+        "fraction-calculator",
+        "fuel-cost",
+        "fuel-efficiency",
+        "function-calling-generator",
+        "fund-dca-calc",
+        "fund-loan-calc",
+        "fund-yield-convert",
+        "gcd-lcm",
+        "git-command-gen",
+        "github-stars",
+        "gitignore-gen",
+        "gold-weight-convert",
+        "gov-shutdown-countdown",
+        "gpa-calculator",
+        "hash-identify",
+        "hat-size",
+        "hmac-gen",
+        "hms-add",
+        "hms-to-units",
+        "hourly-wage",
+        "hours-from-now",
+        "html-escape",
+        "html-to-markdown",
+        "http-status",
+        "ideal-weight",
+        "illuminance",
+        "image-base64",
+        "image-compress",
+        "image-convert",
+        "image-crop",
+        "image-filter",
+        "image-info",
+        "image-resize",
+        "image-watermark",
+        "images-to-pdf",
+        "income-tax-cn",
+        "inflation-calculator",
+        "installment-apr",
+        "isbn-validator",
+        "json-diff",
+        "json-flatten",
+        "json-formatter",
+        "json-to-csv",
+        "json-to-typescript",
+        "jsonpath",
+        "jwt-decoder",
+        "jwt-generator",
+        "labor-income-tax",
+        "license-gen",
+        "line-sort",
+        "loan-calculator",
+        "loc-counter",
+        "log-calculator",
+        "lorem-ipsum",
+        "lottery-draw",
+        "markdown-table-gen",
+        "markdown-toc",
+        "maternity-benefit",
+        "mcp-server-directory",
+        "mcp-tool-generator",
+        "medical-insurance",
+        "menstrual-cycle",
+        "meta-tags-generator",
+        "min-age-birth",
+        "mortgage-early-repayment",
+        "nginx-config-gen",
+        "ode-solver",
+        "overtime-pay",
+        "password-strength",
+        "pdf-delete-pages",
+        "pdf-extract-pages",
+        "pdf-info",
+        "pdf-merge",
+        "pdf-page-number",
+        "pdf-rotate",
+        "pdf-split",
+        "pdf-to-images",
+        "pdf-watermark",
+        "pension-estimate",
+        "percentage-calculator",
+        "placeholder-image",
+        "pomodoro-timer",
+        "power-root",
+        "pressure-convert",
+        "prime-factor",
+        "profit-margin",
+        "prompt-injection-detector",
+        "prompt-library",
+        "prompt-optimizer",
+        "prompt-template",
+        "provident-fund-calc",
+        "public-apis",
+        "punycode",
+        "qrcode-generator",
+        "query-params",
+        "rag-prompt-builder",
+        "random-number",
+        "regex-tester",
+        "rental-yield",
+        "retirement-age",
+        "ring-size",
+        "rock-paper-scissors",
+        "roi-calculator",
+        "roman-numeral",
+        "rounding-calculator",
+        "rsa-keygen",
+        "running-pace",
+        "savings-goal-calculator",
+        "second-hand-house-tax",
+        "seconds-to-time",
+        "security-headers",
+        "semver-compare",
+        "severance-calc",
+        "shipping-fee-calculator",
+        "shoe-size",
+        "skill-generator",
+        "sleep-cycle",
+        "slug-generator",
+        "social-security-cn",
+        "sql-formatter",
+        "stamp-duty",
+        "stock-fee-calc",
+        "stopwatch",
+        "system-design",
+        "system-prompt-generator",
+        "temperature-convert",
+        "text-counter",
+        "text-dedup",
+        "text-diff",
+        "text-extract",
+        "text-pad",
+        "text-replace",
+        "text-reverse",
+        "text-similarity",
+        "text-split-join",
+        "text-whitespace",
+        "timestamp-converter",
+        "tip-calculator",
+        "today-info",
+        "totp-generator",
+        "typography",
+        "udi-decoder",
+        "udi-generator",
+        "unicode-escape",
+        "unit-convert",
+        "url-encoder",
+        "url-parser",
+        "user-agent-parse",
+        "utc-to-edt",
+        "utc-to-est",
+        "utc-to-pst",
+        "uuid-generator",
+        "variance-std",
+        "vat-calc",
+        "vehicle-purchase-tax",
+        "water-intake",
+        "wcag-contrast",
+        "weather",
+        "weekly-hours",
+        "weeks-pregnant",
+        "world-clock",
+        "xml-json",
+        "yaml-json"
+      ],
+      "pct": 26.1,
+      "lenStats": {
+        "min": 18,
+        "p25": 23,
+        "median": 26,
+        "p75": 30,
+        "p90": 34,
+        "max": 45,
+        "mean": 26.8
+      },
+      "tooShort": [],
+      "tooLong": [
+        {
+          "id": "case-converter",
+          "len": 45
+        },
+        {
+          "id": "mcp-config-generator",
+          "len": 44
+        }
+      ]
+    },
+    "description": {
+      "lenStats": {
+        "min": 65,
+        "p25": 107,
+        "median": 116,
+        "p75": 130,
+        "p90": 142,
+        "max": 201,
+        "mean": 118.1
+      },
+      "under80": [
+        {
+          "id": "angle-convert",
+          "len": 65
+        },
+        {
+          "id": "cagr-calculator",
+          "len": 79
+        },
+        {
+          "id": "coffee-ratio",
+          "len": 72
+        },
+        {
+          "id": "crc32-checksum",
+          "len": 77
+        },
+        {
+          "id": "frequency-convert",
+          "len": 66
+        },
+        {
+          "id": "morse-code",
+          "len": 71
+        },
+        {
+          "id": "pet-age-calculator",
+          "len": 74
+        },
+        {
+          "id": "rate-limit-calculator",
+          "len": 67
+        },
+        {
+          "id": "rot13-cipher",
+          "len": 76
+        },
+        {
+          "id": "rule-of-72",
+          "len": 73
+        },
+        {
+          "id": "speed-convert",
+          "len": 72
+        }
+      ],
+      "over120": 127,
+      "inSpec": 168,
+      "inSpecPct": 54.9
+    },
+    "tagline": {
+      "lenStats": {
+        "min": 5,
+        "p25": 10,
+        "median": 12,
+        "p75": 16,
+        "p90": 23,
+        "max": 36,
+        "mean": 13.7
+      },
+      "over20": [
+        {
+          "id": "90-day",
+          "len": 25
+        },
+        {
+          "id": "acceleration",
+          "len": 27
+        },
+        {
+          "id": "angular-velocity",
+          "len": 28
+        },
+        {
+          "id": "api-key-gen",
+          "len": 23
+        },
+        {
+          "id": "baking",
+          "len": 21
+        },
+        {
+          "id": "base58",
+          "len": 22
+        },
+        {
+          "id": "capacitance",
+          "len": 23
+        },
+        {
+          "id": "changelog-gen",
+          "len": 30
+        },
+        {
+          "id": "csv-to-markdown",
+          "len": 24
+        },
+        {
+          "id": "data-binary",
+          "len": 36
+        },
+        {
+          "id": "data-rate-convert",
+          "len": 21
+        },
+        {
+          "id": "density",
+          "len": 28
+        },
+        {
+          "id": "extract-links",
+          "len": 21
+        },
+        {
+          "id": "flow-rate",
+          "len": 32
+        },
+        {
+          "id": "fuel-efficiency",
+          "len": 28
+        },
+        {
+          "id": "hash-identify",
+          "len": 26
+        },
+        {
+          "id": "hmac-gen",
+          "len": 25
+        },
+        {
+          "id": "html-to-markdown",
+          "len": 23
+        },
+        {
+          "id": "illuminance",
+          "len": 31
+        },
+        {
+          "id": "jsonpath",
+          "len": 24
+        },
+        {
+          "id": "jwt-decoder",
+          "len": 28
+        },
+        {
+          "id": "jwt-generator",
+          "len": 35
+        },
+        {
+          "id": "magnetic",
+          "len": 23
+        },
+        {
+          "id": "numeronym-generator",
+          "len": 27
+        },
+        {
+          "id": "overtime-pay",
+          "len": 27
+        },
+        {
+          "id": "paper-size",
+          "len": 31
+        },
+        {
+          "id": "permutation-combination",
+          "len": 22
+        },
+        {
+          "id": "port-lookup",
+          "len": 21
+        },
+        {
+          "id": "pressure-convert",
+          "len": 29
+        },
+        {
+          "id": "resistance",
+          "len": 23
+        },
+        {
+          "id": "ring-size",
+          "len": 22
+        },
+        {
+          "id": "slug-generator",
+          "len": 21
+        },
+        {
+          "id": "token-counter",
+          "len": 27
+        },
+        {
+          "id": "typography",
+          "len": 23
+        },
+        {
+          "id": "udi-decoder",
+          "len": 23
+        },
+        {
+          "id": "viscosity",
+          "len": 25
+        },
+        {
+          "id": "voltage",
+          "len": 23
+        },
+        {
+          "id": "wcag-contrast",
+          "len": 22
+        },
+        {
+          "id": "xml-json",
+          "len": 25
+        },
+        {
+          "id": "yaml-json",
+          "len": 28
+        }
+      ]
+    },
+    "faq": {
+      "have": 306,
+      "pct": 100,
+      "none": [],
+      "countStats": {
+        "min": 2,
+        "p25": 3,
+        "median": 3,
+        "p75": 4,
+        "p90": 4,
+        "max": 9,
+        "mean": 3.3
+      },
+      "totalItems": 1002
+    },
+    "keywords": {
+      "countStats": {
+        "min": 4,
+        "p25": 5,
+        "median": 5,
+        "p75": 5,
+        "p90": 5,
+        "max": 9,
+        "mean": 5.1
+      },
+      "under3": [],
+      "over5": [
+        "90-day",
+        "acceleration",
+        "ai-price-compare",
+        "angular-velocity",
+        "baking",
+        "changelog-gen",
+        "data-binary",
+        "flow-rate",
+        "fuel-efficiency",
+        "fullscreen-clock",
+        "hash-calculator",
+        "illuminance",
+        "license-gen",
+        "lunar-converter",
+        "magnetic",
+        "mcp-config-generator",
+        "paper-size",
+        "power-root",
+        "pressure-convert",
+        "prompt-library",
+        "prompt-template",
+        "ring-size",
+        "shoe-size",
+        "skill-generator",
+        "token-counter",
+        "typography",
+        "udi-decoder",
+        "udi-generator",
+        "unit-convert"
+      ]
+    },
+    "tags": {
+      "countStats": {
+        "min": 2,
+        "p25": 3,
+        "median": 3,
+        "p75": 4,
+        "p90": 5,
+        "max": 6,
+        "mean": 3.5
+      },
+      "under3": [
+        "acceleration",
+        "age-calculator",
+        "analog-clock",
+        "countdown-timer",
+        "density",
+        "digital-clock",
+        "flip-clock",
+        "flow-rate",
+        "line-sort",
+        "lottery-draw",
+        "magnetic",
+        "percentage-calculator",
+        "random-number",
+        "temperature-convert",
+        "text-dedup",
+        "text-reverse",
+        "today-info",
+        "world-clock"
+      ]
+    },
+    "related": {
+      "manual": 250,
+      "pct": 81.7,
+      "dangling": []
+    },
+    "subpages": {
+      "toolsWith": 12,
+      "total": 291,
+      "noindexCount": 0,
+      "top": [
+        {
+          "id": "unit-convert",
+          "count": 213
+        },
+        {
+          "id": "github-stars",
+          "count": 28
+        },
+        {
+          "id": "ai-model-selector",
+          "count": 18
+        },
+        {
+          "id": "ai-price-compare",
+          "count": 7
+        },
+        {
+          "id": "base-converter",
+          "count": 7
+        },
+        {
+          "id": "ode-solver",
+          "count": 6
+        },
+        {
+          "id": "base64",
+          "count": 5
+        },
+        {
+          "id": "case-converter",
+          "count": 2
+        },
+        {
+          "id": "hash-calculator",
+          "count": 2
+        },
+        {
+          "id": "age-calculator",
+          "count": 1
+        },
+        {
+          "id": "jian-fan-convert",
+          "count": 1
+        },
+        {
+          "id": "udi-decoder",
+          "count": 1
+        }
+      ],
+      "withoutSeoTitle": 34
+    }
+  },
+  "content": {
+    "mdx": {
+      "present": 306,
+      "missing": [],
+      "charStats": {
+        "min": 298,
+        "p25": 525,
+        "median": 663,
+        "p75": 893,
+        "p90": 1155,
+        "max": 3062,
+        "mean": 751.7
+      },
+      "under600": [
+        {
+          "id": "agent-eval-generator",
+          "chars": 329
+        },
+        {
+          "id": "agent-name-generator",
+          "chars": 326
+        },
+        {
+          "id": "agent-role-designer",
+          "chars": 380
+        },
+        {
+          "id": "agent-workflow-generator",
+          "chars": 365
+        },
+        {
+          "id": "angle-convert",
+          "chars": 346
+        },
+        {
+          "id": "annualized-return",
+          "chars": 573
+        },
+        {
+          "id": "annuity-calculator",
+          "chars": 325
+        },
+        {
+          "id": "average-calculator",
+          "chars": 572
+        },
+        {
+          "id": "base32-encoder",
+          "chars": 349
+        },
+        {
+          "id": "cagr-calculator",
+          "chars": 349
+        },
+        {
+          "id": "calendar-quarter",
+          "chars": 488
+        },
+        {
+          "id": "calorie-burn",
+          "chars": 552
+        },
+        {
+          "id": "car-loan",
+          "chars": 572
+        },
+        {
+          "id": "child-height",
+          "chars": 591
+        },
+        {
+          "id": "chinese-number",
+          "chars": 521
+        },
+        {
+          "id": "chmod-calculator",
+          "chars": 488
+        },
+        {
+          "id": "coffee-ratio",
+          "chars": 319
+        },
+        {
+          "id": "color-converter",
+          "chars": 508
+        },
+        {
+          "id": "compound-interest",
+          "chars": 573
+        },
+        {
+          "id": "context-window-calculator",
+          "chars": 415
+        },
+        {
+          "id": "countdown-timer",
+          "chars": 532
+        },
+        {
+          "id": "crc32-checksum",
+          "chars": 365
+        },
+        {
+          "id": "cron-parser",
+          "chars": 393
+        },
+        {
+          "id": "csv-to-json",
+          "chars": 360
+        },
+        {
+          "id": "csv-to-markdown",
+          "chars": 552
+        },
+        {
+          "id": "curl-converter",
+          "chars": 558
+        },
+        {
+          "id": "currency-convert",
+          "chars": 422
+        },
+        {
+          "id": "data-rate-convert",
+          "chars": 412
+        },
+        {
+          "id": "decision-wheel",
+          "chars": 583
+        },
+        {
+          "id": "depreciation-calculator",
+          "chars": 298
+        },
+        {
+          "id": "dockerfile-gen",
+          "chars": 560
+        },
+        {
+          "id": "factorial",
+          "chars": 587
+        },
+        {
+          "id": "favicon-generator",
+          "chars": 562
+        },
+        {
+          "id": "fine-tune-dataset-generator",
+          "chars": 407
+        },
+        {
+          "id": "fortnight-to-hours",
+          "chars": 525
+        },
+        {
+          "id": "fraction-calculator",
+          "chars": 596
+        },
+        {
+          "id": "frequency-convert",
+          "chars": 361
+        },
+        {
+          "id": "function-calling-generator",
+          "chars": 478
+        },
+        {
+          "id": "gcd-lcm",
+          "chars": 567
+        },
+        {
+          "id": "git-command-gen",
+          "chars": 558
+        },
+        {
+          "id": "hourly-wage",
+          "chars": 545
+        },
+        {
+          "id": "html-escape",
+          "chars": 587
+        },
+        {
+          "id": "http-status",
+          "chars": 466
+        },
+        {
+          "id": "ideal-weight",
+          "chars": 587
+        },
+        {
+          "id": "image-convert",
+          "chars": 516
+        },
+        {
+          "id": "image-crop",
+          "chars": 490
+        },
+        {
+          "id": "image-filter",
+          "chars": 469
+        },
+        {
+          "id": "image-info",
+          "chars": 493
+        },
+        {
+          "id": "image-resize",
+          "chars": 538
+        },
+        {
+          "id": "image-watermark",
+          "chars": 511
+        },
+        {
+          "id": "inflation-calculator",
+          "chars": 574
+        },
+        {
+          "id": "json-diff",
+          "chars": 469
+        },
+        {
+          "id": "json-flatten",
+          "chars": 462
+        },
+        {
+          "id": "json-formatter",
+          "chars": 523
+        },
+        {
+          "id": "json-to-csv",
+          "chars": 558
+        },
+        {
+          "id": "json-to-typescript",
+          "chars": 538
+        },
+        {
+          "id": "jwt-decoder",
+          "chars": 498
+        },
+        {
+          "id": "line-sort",
+          "chars": 503
+        },
+        {
+          "id": "loc-counter",
+          "chars": 572
+        },
+        {
+          "id": "log-calculator",
+          "chars": 503
+        },
+        {
+          "id": "lorem-ipsum",
+          "chars": 476
+        },
+        {
+          "id": "lottery-draw",
+          "chars": 494
+        },
+        {
+          "id": "markdown-table-gen",
+          "chars": 449
+        },
+        {
+          "id": "markdown-toc",
+          "chars": 476
+        },
+        {
+          "id": "mcp-server-directory",
+          "chars": 422
+        },
+        {
+          "id": "mcp-tool-generator",
+          "chars": 425
+        },
+        {
+          "id": "menstrual-cycle",
+          "chars": 557
+        },
+        {
+          "id": "morse-code",
+          "chars": 305
+        },
+        {
+          "id": "nato-phonetic",
+          "chars": 350
+        },
+        {
+          "id": "password-strength",
+          "chars": 466
+        },
+        {
+          "id": "pbkdf2-generator",
+          "chars": 385
+        },
+        {
+          "id": "permutation-combination",
+          "chars": 558
+        },
+        {
+          "id": "pet-age-calculator",
+          "chars": 298
+        },
+        {
+          "id": "placeholder-image",
+          "chars": 495
+        },
+        {
+          "id": "power-root",
+          "chars": 477
+        },
+        {
+          "id": "prime-factor",
+          "chars": 507
+        },
+        {
+          "id": "prompt-injection-detector",
+          "chars": 397
+        },
+        {
+          "id": "prompt-optimizer",
+          "chars": 411
+        },
+        {
+          "id": "prompt-template",
+          "chars": 442
+        },
+        {
+          "id": "qrcode-generator",
+          "chars": 512
+        },
+        {
+          "id": "rag-prompt-builder",
+          "chars": 442
+        },
+        {
+          "id": "random-number",
+          "chars": 558
+        },
+        {
+          "id": "rate-limit-calculator",
+          "chars": 335
+        },
+        {
+          "id": "ratio-calculator",
+          "chars": 537
+        },
+        {
+          "id": "regex-tester",
+          "chars": 432
+        },
+        {
+          "id": "remove-accents",
+          "chars": 367
+        },
+        {
+          "id": "rental-yield",
+          "chars": 558
+        },
+        {
+          "id": "rock-paper-scissors",
+          "chars": 548
+        },
+        {
+          "id": "rot13-cipher",
+          "chars": 315
+        },
+        {
+          "id": "rsa-keygen",
+          "chars": 504
+        },
+        {
+          "id": "rule-of-72",
+          "chars": 302
+        },
+        {
+          "id": "shoe-size",
+          "chars": 505
+        },
+        {
+          "id": "speed-convert",
+          "chars": 358
+        },
+        {
+          "id": "sql-formatter",
+          "chars": 570
+        },
+        {
+          "id": "system-prompt-generator",
+          "chars": 496
+        },
+        {
+          "id": "temperature-convert",
+          "chars": 542
+        },
+        {
+          "id": "text-counter",
+          "chars": 460
+        },
+        {
+          "id": "text-dedup",
+          "chars": 509
+        },
+        {
+          "id": "text-diff",
+          "chars": 375
+        },
+        {
+          "id": "text-extract",
+          "chars": 498
+        },
+        {
+          "id": "text-pad",
+          "chars": 407
+        },
+        {
+          "id": "text-replace",
+          "chars": 416
+        },
+        {
+          "id": "text-reverse",
+          "chars": 509
+        },
+        {
+          "id": "text-similarity",
+          "chars": 523
+        },
+        {
+          "id": "text-split-join",
+          "chars": 497
+        },
+        {
+          "id": "text-whitespace",
+          "chars": 483
+        },
+        {
+          "id": "tip-calculator",
+          "chars": 596
+        },
+        {
+          "id": "token-counter",
+          "chars": 458
+        },
+        {
+          "id": "trigonometry",
+          "chars": 527
+        },
+        {
+          "id": "unicode-escape",
+          "chars": 531
+        },
+        {
+          "id": "uuid-generator",
+          "chars": 545
+        },
+        {
+          "id": "water-intake",
+          "chars": 455
+        },
+        {
+          "id": "weekly-hours",
+          "chars": 599
+        },
+        {
+          "id": "word-frequency",
+          "chars": 424
+        }
+      ],
+      "under1000": 252,
+      "totalChars": 230013,
+      "h2Stats": {
+        "min": 4,
+        "p25": 6,
+        "median": 6,
+        "p75": 6,
+        "p90": 6,
+        "max": 8,
+        "mean": 5.8
+      },
+      "sixSection": 255,
+      "sixSectionPct": 83.3,
+      "thinTop": [
+        {
+          "id": "depreciation-calculator",
+          "category": "calc",
+          "mdxChars": 298,
+          "mdxBytes": 906,
+          "mdxH2": 6,
+          "mdxH3": 0,
+          "tsxLines": 141,
+          "tsxBytes": 5129,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        },
+        {
+          "id": "pet-age-calculator",
+          "category": "life",
+          "mdxChars": 298,
+          "mdxBytes": 900,
+          "mdxH2": 6,
+          "mdxH3": 0,
+          "tsxLines": 94,
+          "tsxBytes": 3247,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        },
+        {
+          "id": "rule-of-72",
+          "category": "calc",
+          "mdxChars": 302,
+          "mdxBytes": 873,
+          "mdxH2": 6,
+          "mdxH3": 0,
+          "tsxLines": 84,
+          "tsxBytes": 2667,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        },
+        {
+          "id": "morse-code",
+          "category": "text",
+          "mdxChars": 305,
+          "mdxBytes": 932,
+          "mdxH2": 6,
+          "mdxH3": 0,
+          "tsxLines": 86,
+          "tsxBytes": 2841,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        },
+        {
+          "id": "rot13-cipher",
+          "category": "security",
+          "mdxChars": 315,
+          "mdxBytes": 885,
+          "mdxH2": 6,
+          "mdxH3": 0,
+          "tsxLines": 79,
+          "tsxBytes": 2614,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        },
+        {
+          "id": "coffee-ratio",
+          "category": "life",
+          "mdxChars": 319,
+          "mdxBytes": 914,
+          "mdxH2": 6,
+          "mdxH3": 0,
+          "tsxLines": 135,
+          "tsxBytes": 4664,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        },
+        {
+          "id": "annuity-calculator",
+          "category": "calc",
+          "mdxChars": 325,
+          "mdxBytes": 943,
+          "mdxH2": 6,
+          "mdxH3": 0,
+          "tsxLines": 117,
+          "tsxBytes": 4133,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        },
+        {
+          "id": "agent-name-generator",
+          "category": "ai",
+          "mdxChars": 326,
+          "mdxBytes": 1028,
+          "mdxH2": 4,
+          "mdxH3": 0,
+          "tsxLines": 79,
+          "tsxBytes": 2943,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        },
+        {
+          "id": "agent-eval-generator",
+          "category": "ai",
+          "mdxChars": 329,
+          "mdxBytes": 1031,
+          "mdxH2": 4,
+          "mdxH3": 0,
+          "tsxLines": 69,
+          "tsxBytes": 3431,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        },
+        {
+          "id": "rate-limit-calculator",
+          "category": "dev",
+          "mdxChars": 335,
+          "mdxBytes": 1008,
+          "mdxH2": 6,
+          "mdxH3": 0,
+          "tsxLines": 106,
+          "tsxBytes": 3792,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        },
+        {
+          "id": "angle-convert",
+          "category": "convert",
+          "mdxChars": 346,
+          "mdxBytes": 949,
+          "mdxH2": 6,
+          "mdxH3": 0,
+          "tsxLines": 107,
+          "tsxBytes": 3498,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        },
+        {
+          "id": "base32-encoder",
+          "category": "security",
+          "mdxChars": 349,
+          "mdxBytes": 929,
+          "mdxH2": 6,
+          "mdxH3": 0,
+          "tsxLines": 84,
+          "tsxBytes": 2890,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        }
+      ]
+    },
+    "tsx": {
+      "present": 306,
+      "missing": [],
+      "lineStats": {
+        "min": 6,
+        "p25": 84,
+        "median": 135,
+        "p75": 206,
+        "p90": 274,
+        "max": 855,
+        "mean": 151.3
+      },
+      "totalLines": 46292,
+      "over800": [
+        {
+          "id": "ai-model-selector",
+          "lines": 855
+        }
+      ],
+      "largest": [
+        {
+          "id": "ai-model-selector",
+          "category": "ai",
+          "mdxChars": 3062,
+          "mdxBytes": 7860,
+          "mdxH2": 7,
+          "mdxH3": 0,
+          "tsxLines": 855,
+          "tsxBytes": 34859,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        },
+        {
+          "id": "prompt-library",
+          "category": "ai",
+          "mdxChars": 623,
+          "mdxBytes": 1873,
+          "mdxH2": 6,
+          "mdxH3": 0,
+          "tsxLines": 697,
+          "tsxBytes": 23367,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        },
+        {
+          "id": "doc-desensitize",
+          "category": "security",
+          "mdxChars": 1109,
+          "mdxBytes": 3303,
+          "mdxH2": 7,
+          "mdxH3": 0,
+          "tsxLines": 434,
+          "tsxBytes": 15896,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        },
+        {
+          "id": "mcp-config-generator",
+          "category": "ai",
+          "mdxChars": 1245,
+          "mdxBytes": 2604,
+          "mdxH2": 6,
+          "mdxH3": 0,
+          "tsxLines": 423,
+          "tsxBytes": 13188,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        },
+        {
+          "id": "matrix-calculator",
+          "category": "calc",
+          "mdxChars": 1225,
+          "mdxBytes": 3668,
+          "mdxH2": 6,
+          "mdxH3": 0,
+          "tsxLines": 376,
+          "tsxBytes": 12662,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        },
+        {
+          "id": "3d-print-cost",
+          "category": "calc",
+          "mdxChars": 1068,
+          "mdxBytes": 3019,
+          "mdxH2": 7,
+          "mdxH3": 0,
+          "tsxLines": 375,
+          "tsxBytes": 14534,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        },
+        {
+          "id": "password-generator",
+          "category": "security",
+          "mdxChars": 1915,
+          "mdxBytes": 5645,
+          "mdxH2": 6,
+          "mdxH3": 3,
+          "tsxLines": 361,
+          "tsxBytes": 11642,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        },
+        {
+          "id": "meta-tags-generator",
+          "category": "dev",
+          "mdxChars": 1633,
+          "mdxBytes": 4183,
+          "mdxH2": 6,
+          "mdxH3": 0,
+          "tsxLines": 359,
+          "tsxBytes": 13714,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        },
+        {
+          "id": "pomodoro-timer",
+          "category": "life",
+          "mdxChars": 1184,
+          "mdxBytes": 3540,
+          "mdxH2": 6,
+          "mdxH3": 0,
+          "tsxLines": 359,
+          "tsxBytes": 12147,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        },
+        {
+          "id": "3d-print-fit",
+          "category": "calc",
+          "mdxChars": 1083,
+          "mdxBytes": 3056,
+          "mdxH2": 6,
+          "mdxH3": 0,
+          "tsxLines": 358,
+          "tsxBytes": 15127,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        },
+        {
+          "id": "pdf-watermark",
+          "category": "pdf",
+          "mdxChars": 910,
+          "mdxBytes": 2691,
+          "mdxH2": 5,
+          "mdxH3": 0,
+          "tsxLines": 358,
+          "tsxBytes": 12459,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        },
+        {
+          "id": "images-to-pdf",
+          "category": "pdf",
+          "mdxChars": 840,
+          "mdxBytes": 2477,
+          "mdxH2": 5,
+          "mdxH3": 0,
+          "tsxLines": 351,
+          "tsxBytes": 10954,
+          "tsxDynamicImport": false,
+          "tsxTopPdfImport": false
+        }
+      ],
+      "pdfTopImport": []
+    },
+    "rows": [
+      {
+        "id": "3d-print-cost",
+        "category": "calc",
+        "mdxChars": 1068,
+        "mdxBytes": 3019,
+        "mdxH2": 7,
+        "mdxH3": 0,
+        "tsxLines": 375,
+        "tsxBytes": 14534,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "3d-print-drying",
+        "category": "calc",
+        "mdxChars": 898,
+        "mdxBytes": 2444,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 317,
+        "tsxBytes": 13491,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "3d-print-electricity",
+        "category": "calc",
+        "mdxChars": 1055,
+        "mdxBytes": 2882,
+        "mdxH2": 7,
+        "mdxH3": 0,
+        "tsxLines": 150,
+        "tsxBytes": 5397,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "3d-print-fit",
+        "category": "calc",
+        "mdxChars": 1083,
+        "mdxBytes": 3056,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 358,
+        "tsxBytes": 15127,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "3d-print-spool",
+        "category": "calc",
+        "mdxChars": 845,
+        "mdxBytes": 2316,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 306,
+        "tsxBytes": 12369,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "90-day",
+        "category": "calc",
+        "mdxChars": 1624,
+        "mdxBytes": 4716,
+        "mdxH2": 8,
+        "mdxH3": 0,
+        "tsxLines": 6,
+        "tsxBytes": 96,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "acceleration",
+        "category": "convert",
+        "mdxChars": 778,
+        "mdxBytes": 2113,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 18,
+        "tsxBytes": 746,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "aes-encrypt",
+        "category": "security",
+        "mdxChars": 656,
+        "mdxBytes": 1777,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 233,
+        "tsxBytes": 7697,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "after-tax-salary",
+        "category": "calc",
+        "mdxChars": 995,
+        "mdxBytes": 2938,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 262,
+        "tsxBytes": 11181,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "age-calculator",
+        "category": "calc",
+        "mdxChars": 833,
+        "mdxBytes": 2294,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 233,
+        "tsxBytes": 8396,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "agent-eval-generator",
+        "category": "ai",
+        "mdxChars": 329,
+        "mdxBytes": 1031,
+        "mdxH2": 4,
+        "mdxH3": 0,
+        "tsxLines": 69,
+        "tsxBytes": 3431,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "agent-name-generator",
+        "category": "ai",
+        "mdxChars": 326,
+        "mdxBytes": 1028,
+        "mdxH2": 4,
+        "mdxH3": 0,
+        "tsxLines": 79,
+        "tsxBytes": 2943,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "agent-role-designer",
+        "category": "ai",
+        "mdxChars": 380,
+        "mdxBytes": 1144,
+        "mdxH2": 4,
+        "mdxH3": 0,
+        "tsxLines": 71,
+        "tsxBytes": 3558,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "agent-workflow-generator",
+        "category": "ai",
+        "mdxChars": 365,
+        "mdxBytes": 1087,
+        "mdxH2": 4,
+        "mdxH3": 0,
+        "tsxLines": 90,
+        "tsxBytes": 3676,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "ai-model-selector",
+        "category": "ai",
+        "mdxChars": 3062,
+        "mdxBytes": 7860,
+        "mdxH2": 7,
+        "mdxH3": 0,
+        "tsxLines": 855,
+        "tsxBytes": 34859,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "ai-price-compare",
+        "category": "ai",
+        "mdxChars": 1006,
+        "mdxBytes": 2797,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 300,
+        "tsxBytes": 12000,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "analog-clock",
+        "category": "clock",
+        "mdxChars": 622,
+        "mdxBytes": 1849,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 218,
+        "tsxBytes": 7720,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "angle-convert",
+        "category": "convert",
+        "mdxChars": 346,
+        "mdxBytes": 949,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 107,
+        "tsxBytes": 3498,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "angular-velocity",
+        "category": "convert",
+        "mdxChars": 834,
+        "mdxBytes": 2104,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 18,
+        "tsxBytes": 726,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "annual-leave",
+        "category": "calc",
+        "mdxChars": 721,
+        "mdxBytes": 2141,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 100,
+        "tsxBytes": 4608,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "annual-tax-settlement",
+        "category": "calc",
+        "mdxChars": 1312,
+        "mdxBytes": 3920,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 111,
+        "tsxBytes": 4715,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "annualized-return",
+        "category": "calc",
+        "mdxChars": 573,
+        "mdxBytes": 1898,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 64,
+        "tsxBytes": 2398,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "annuity-calculator",
+        "category": "calc",
+        "mdxChars": 325,
+        "mdxBytes": 943,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 117,
+        "tsxBytes": 4133,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "api-key-gen",
+        "category": "dev",
+        "mdxChars": 739,
+        "mdxBytes": 1862,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 82,
+        "tsxBytes": 2933,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "average-calculator",
+        "category": "calc",
+        "mdxChars": 572,
+        "mdxBytes": 1701,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 138,
+        "tsxBytes": 4692,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "baking",
+        "category": "convert",
+        "mdxChars": 946,
+        "mdxBytes": 2421,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 63,
+        "tsxBytes": 2536,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "bank-card-validator",
+        "category": "security",
+        "mdxChars": 2140,
+        "mdxBytes": 6249,
+        "mdxH2": 7,
+        "mdxH3": 0,
+        "tsxLines": 249,
+        "tsxBytes": 9691,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "base-converter",
+        "category": "convert",
+        "mdxChars": 1073,
+        "mdxBytes": 2813,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 234,
+        "tsxBytes": 8336,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "base32-encoder",
+        "category": "security",
+        "mdxChars": 349,
+        "mdxBytes": 929,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 84,
+        "tsxBytes": 2890,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "base58",
+        "category": "dev",
+        "mdxChars": 823,
+        "mdxBytes": 2124,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 116,
+        "tsxBytes": 3726,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "base64",
+        "category": "dev",
+        "mdxChars": 1063,
+        "mdxBytes": 2755,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 235,
+        "tsxBytes": 8241,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "bill-split",
+        "category": "life",
+        "mdxChars": 615,
+        "mdxBytes": 1793,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 234,
+        "tsxBytes": 8129,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "bmi-calculator",
+        "category": "calc",
+        "mdxChars": 741,
+        "mdxBytes": 1946,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 159,
+        "tsxBytes": 5690,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "bmr-calculator",
+        "category": "life",
+        "mdxChars": 600,
+        "mdxBytes": 1562,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 104,
+        "tsxBytes": 3801,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "body-fat",
+        "category": "life",
+        "mdxChars": 822,
+        "mdxBytes": 2681,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 89,
+        "tsxBytes": 3672,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "bonus-tax-cn",
+        "category": "calc",
+        "mdxChars": 1469,
+        "mdxBytes": 3885,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 180,
+        "tsxBytes": 7660,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "bra-size",
+        "category": "convert",
+        "mdxChars": 827,
+        "mdxBytes": 2186,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 116,
+        "tsxBytes": 4123,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "break-even-calculator",
+        "category": "calc",
+        "mdxChars": 1243,
+        "mdxBytes": 3683,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 251,
+        "tsxBytes": 10111,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "build-your-own-x",
+        "category": "dev",
+        "mdxChars": 718,
+        "mdxBytes": 2005,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 11,
+        "tsxBytes": 312,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "bytes-size-converter",
+        "category": "convert",
+        "mdxChars": 1542,
+        "mdxBytes": 4059,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 208,
+        "tsxBytes": 8277,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "cagr-calculator",
+        "category": "calc",
+        "mdxChars": 349,
+        "mdxBytes": 1000,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 112,
+        "tsxBytes": 3788,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "calendar-quarter",
+        "category": "calc",
+        "mdxChars": 488,
+        "mdxBytes": 1401,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 6,
+        "tsxBytes": 212,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "calorie-burn",
+        "category": "calc",
+        "mdxChars": 552,
+        "mdxBytes": 1670,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 88,
+        "tsxBytes": 3311,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "capacitance",
+        "category": "convert",
+        "mdxChars": 911,
+        "mdxBytes": 2390,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 19,
+        "tsxBytes": 726,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "car-loan",
+        "category": "calc",
+        "mdxChars": 572,
+        "mdxBytes": 1965,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 74,
+        "tsxBytes": 2983,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "card-installment",
+        "category": "calc",
+        "mdxChars": 681,
+        "mdxBytes": 2169,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 83,
+        "tsxBytes": 3287,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "case-converter",
+        "category": "text",
+        "mdxChars": 1018,
+        "mdxBytes": 2240,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 84,
+        "tsxBytes": 3065,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "changelog-gen",
+        "category": "dev",
+        "mdxChars": 810,
+        "mdxBytes": 1993,
+        "mdxH2": 6,
+        "mdxH3": 2,
+        "tsxLines": 152,
+        "tsxBytes": 7778,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "child-height",
+        "category": "calc",
+        "mdxChars": 591,
+        "mdxBytes": 1908,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 72,
+        "tsxBytes": 2757,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "chinese-number",
+        "category": "text",
+        "mdxChars": 521,
+        "mdxBytes": 1605,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 224,
+        "tsxBytes": 7757,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "chmod-calculator",
+        "category": "dev",
+        "mdxChars": 488,
+        "mdxBytes": 1386,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 217,
+        "tsxBytes": 7912,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "cidr-calculator",
+        "category": "dev",
+        "mdxChars": 1494,
+        "mdxBytes": 3897,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 301,
+        "tsxBytes": 10629,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "clothing-size",
+        "category": "calc",
+        "mdxChars": 625,
+        "mdxBytes": 1791,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 76,
+        "tsxBytes": 2737,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "coffee-ratio",
+        "category": "life",
+        "mdxChars": 319,
+        "mdxBytes": 914,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 135,
+        "tsxBytes": 4664,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "color-converter",
+        "category": "convert",
+        "mdxChars": 508,
+        "mdxBytes": 1356,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 143,
+        "tsxBytes": 4950,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "color-palette-generator",
+        "category": "dev",
+        "mdxChars": 1054,
+        "mdxBytes": 3093,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 244,
+        "tsxBytes": 8988,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "combo-loan-calc",
+        "category": "calc",
+        "mdxChars": 966,
+        "mdxBytes": 2896,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 217,
+        "tsxBytes": 8459,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "commit-gen",
+        "category": "dev",
+        "mdxChars": 1096,
+        "mdxBytes": 2553,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 131,
+        "tsxBytes": 4733,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "compound-interest",
+        "category": "calc",
+        "mdxChars": 573,
+        "mdxBytes": 1647,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 119,
+        "tsxBytes": 5403,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "context-window-calculator",
+        "category": "ai",
+        "mdxChars": 415,
+        "mdxBytes": 1229,
+        "mdxH2": 4,
+        "mdxH3": 0,
+        "tsxLines": 93,
+        "tsxBytes": 4177,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "countdown-timer",
+        "category": "life",
+        "mdxChars": 532,
+        "mdxBytes": 1570,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 200,
+        "tsxBytes": 6648,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "crc32-checksum",
+        "category": "security",
+        "mdxChars": 365,
+        "mdxBytes": 1012,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 66,
+        "tsxBytes": 2063,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "cron-parser",
+        "category": "dev",
+        "mdxChars": 393,
+        "mdxBytes": 1198,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 122,
+        "tsxBytes": 3943,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "css-border-radius-generator",
+        "category": "dev",
+        "mdxChars": 976,
+        "mdxBytes": 2787,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 187,
+        "tsxBytes": 6123,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "css-box-shadow-generator",
+        "category": "dev",
+        "mdxChars": 1029,
+        "mdxBytes": 2897,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 225,
+        "tsxBytes": 8168,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "css-gradient-generator",
+        "category": "dev",
+        "mdxChars": 1021,
+        "mdxBytes": 2730,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 256,
+        "tsxBytes": 8711,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "css-grid-generator",
+        "category": "dev",
+        "mdxChars": 1113,
+        "mdxBytes": 2964,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 294,
+        "tsxBytes": 10549,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "csv-to-json",
+        "category": "dev",
+        "mdxChars": 360,
+        "mdxBytes": 1037,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 120,
+        "tsxBytes": 4151,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "csv-to-markdown",
+        "category": "dev",
+        "mdxChars": 552,
+        "mdxBytes": 1612,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 94,
+        "tsxBytes": 2201,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "curl-converter",
+        "category": "dev",
+        "mdxChars": 558,
+        "mdxBytes": 1450,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 248,
+        "tsxBytes": 8714,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "currency-convert",
+        "category": "convert",
+        "mdxChars": 422,
+        "mdxBytes": 1295,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 177,
+        "tsxBytes": 5823,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "current",
+        "category": "convert",
+        "mdxChars": 791,
+        "mdxBytes": 2141,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 18,
+        "tsxBytes": 647,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "data-binary",
+        "category": "convert",
+        "mdxChars": 1167,
+        "mdxBytes": 2733,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 26,
+        "tsxBytes": 1371,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "data-rate-convert",
+        "category": "convert",
+        "mdxChars": 412,
+        "mdxBytes": 1008,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 114,
+        "tsxBytes": 3936,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "date-calculator",
+        "category": "calc",
+        "mdxChars": 715,
+        "mdxBytes": 1977,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 265,
+        "tsxBytes": 9289,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "days-ago",
+        "category": "calc",
+        "mdxChars": 697,
+        "mdxBytes": 2075,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 14,
+        "tsxBytes": 311,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "days-between",
+        "category": "calc",
+        "mdxChars": 660,
+        "mdxBytes": 1976,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 6,
+        "tsxBytes": 187,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "decision-wheel",
+        "category": "fun",
+        "mdxChars": 583,
+        "mdxBytes": 1760,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 144,
+        "tsxBytes": 4478,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "deed-tax",
+        "category": "calc",
+        "mdxChars": 1155,
+        "mdxBytes": 3365,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 181,
+        "tsxBytes": 7707,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "density",
+        "category": "convert",
+        "mdxChars": 807,
+        "mdxBytes": 2091,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 19,
+        "tsxBytes": 839,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "deposit-interest",
+        "category": "calc",
+        "mdxChars": 891,
+        "mdxBytes": 2585,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 202,
+        "tsxBytes": 8101,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "depreciation-calculator",
+        "category": "calc",
+        "mdxChars": 298,
+        "mdxBytes": 906,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 141,
+        "tsxBytes": 5129,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "dev-roadmap",
+        "category": "dev",
+        "mdxChars": 688,
+        "mdxBytes": 1773,
+        "mdxH2": 4,
+        "mdxH3": 0,
+        "tsxLines": 7,
+        "tsxBytes": 265,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "dice-roller",
+        "category": "fun",
+        "mdxChars": 628,
+        "mdxBytes": 1747,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 158,
+        "tsxBytes": 5346,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "digital-clock",
+        "category": "clock",
+        "mdxChars": 639,
+        "mdxBytes": 1903,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 151,
+        "tsxBytes": 5552,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "discount-calculator",
+        "category": "calc",
+        "mdxChars": 608,
+        "mdxBytes": 1749,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 129,
+        "tsxBytes": 5588,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "doc-desensitize",
+        "category": "security",
+        "mdxChars": 1109,
+        "mdxBytes": 3303,
+        "mdxH2": 7,
+        "mdxH3": 0,
+        "tsxLines": 434,
+        "tsxBytes": 15896,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "dockerfile-gen",
+        "category": "dev",
+        "mdxChars": 560,
+        "mdxBytes": 1483,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 305,
+        "tsxBytes": 10173,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "download-time-calculator",
+        "category": "convert",
+        "mdxChars": 931,
+        "mdxBytes": 2536,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 205,
+        "tsxBytes": 8463,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "due-date",
+        "category": "life",
+        "mdxChars": 1009,
+        "mdxBytes": 3022,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 77,
+        "tsxBytes": 3145,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "electricity-cost",
+        "category": "life",
+        "mdxChars": 750,
+        "mdxBytes": 2157,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 120,
+        "tsxBytes": 5398,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "emoji-search",
+        "category": "fun",
+        "mdxChars": 663,
+        "mdxBytes": 1836,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 267,
+        "tsxBytes": 12306,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "env-parser",
+        "category": "dev",
+        "mdxChars": 764,
+        "mdxBytes": 2036,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 67,
+        "tsxBytes": 2052,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "extract-links",
+        "category": "dev",
+        "mdxChars": 714,
+        "mdxBytes": 1892,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 80,
+        "tsxBytes": 2931,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "factorial",
+        "category": "calc",
+        "mdxChars": 587,
+        "mdxBytes": 1864,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 77,
+        "tsxBytes": 2827,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "favicon-generator",
+        "category": "image",
+        "mdxChars": 562,
+        "mdxBytes": 1560,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 165,
+        "tsxBytes": 5902,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "fine-tune-dataset-generator",
+        "category": "ai",
+        "mdxChars": 407,
+        "mdxBytes": 1089,
+        "mdxH2": 4,
+        "mdxH3": 0,
+        "tsxLines": 65,
+        "tsxBytes": 2830,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "flip-clock",
+        "category": "clock",
+        "mdxChars": 637,
+        "mdxBytes": 1890,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 186,
+        "tsxBytes": 9293,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "flow-rate",
+        "category": "convert",
+        "mdxChars": 885,
+        "mdxBytes": 2259,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 20,
+        "tsxBytes": 885,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "fortnight-to-hours",
+        "category": "calc",
+        "mdxChars": 525,
+        "mdxBytes": 1561,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 6,
+        "tsxBytes": 202,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "fraction-calculator",
+        "category": "calc",
+        "mdxChars": 596,
+        "mdxBytes": 1721,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 196,
+        "tsxBytes": 6148,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "frequency-convert",
+        "category": "convert",
+        "mdxChars": 361,
+        "mdxBytes": 913,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 104,
+        "tsxBytes": 3431,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "fuel-cost",
+        "category": "life",
+        "mdxChars": 701,
+        "mdxBytes": 2030,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 113,
+        "tsxBytes": 5002,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "fuel-efficiency",
+        "category": "convert",
+        "mdxChars": 983,
+        "mdxBytes": 2457,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 128,
+        "tsxBytes": 5130,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "fullscreen-clock",
+        "category": "clock",
+        "mdxChars": 998,
+        "mdxBytes": 2963,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 213,
+        "tsxBytes": 6718,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "function-calling-generator",
+        "category": "ai",
+        "mdxChars": 478,
+        "mdxBytes": 1254,
+        "mdxH2": 4,
+        "mdxH3": 0,
+        "tsxLines": 111,
+        "tsxBytes": 4756,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "fund-dca-calc",
+        "category": "calc",
+        "mdxChars": 692,
+        "mdxBytes": 2062,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 121,
+        "tsxBytes": 5202,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "fund-loan-calc",
+        "category": "calc",
+        "mdxChars": 966,
+        "mdxBytes": 2842,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 206,
+        "tsxBytes": 8517,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "fund-yield-convert",
+        "category": "calc",
+        "mdxChars": 711,
+        "mdxBytes": 2136,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 123,
+        "tsxBytes": 4809,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "gcd-lcm",
+        "category": "calc",
+        "mdxChars": 567,
+        "mdxBytes": 1506,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 94,
+        "tsxBytes": 3063,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "git-command-gen",
+        "category": "dev",
+        "mdxChars": 558,
+        "mdxBytes": 1531,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 250,
+        "tsxBytes": 9072,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "github-stars",
+        "category": "dev",
+        "mdxChars": 2153,
+        "mdxBytes": 5059,
+        "mdxH2": 6,
+        "mdxH3": 4,
+        "tsxLines": 285,
+        "tsxBytes": 9901,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "gitignore-gen",
+        "category": "dev",
+        "mdxChars": 1341,
+        "mdxBytes": 3185,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 185,
+        "tsxBytes": 6579,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "gold-weight-convert",
+        "category": "convert",
+        "mdxChars": 774,
+        "mdxBytes": 2150,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 112,
+        "tsxBytes": 4598,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "gov-shutdown-countdown",
+        "category": "calc",
+        "mdxChars": 642,
+        "mdxBytes": 2107,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 12,
+        "tsxBytes": 363,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "gpa-calculator",
+        "category": "calc",
+        "mdxChars": 619,
+        "mdxBytes": 1632,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 178,
+        "tsxBytes": 5650,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "hash-calculator",
+        "category": "security",
+        "mdxChars": 999,
+        "mdxBytes": 2491,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 181,
+        "tsxBytes": 6872,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "hash-identify",
+        "category": "dev",
+        "mdxChars": 793,
+        "mdxBytes": 2042,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 57,
+        "tsxBytes": 2360,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "hat-size",
+        "category": "convert",
+        "mdxChars": 766,
+        "mdxBytes": 2032,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 101,
+        "tsxBytes": 3408,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "hmac-gen",
+        "category": "dev",
+        "mdxChars": 835,
+        "mdxBytes": 1992,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 95,
+        "tsxBytes": 3288,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "hms-add",
+        "category": "calc",
+        "mdxChars": 691,
+        "mdxBytes": 1942,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 11,
+        "tsxBytes": 241,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "hms-to-units",
+        "category": "calc",
+        "mdxChars": 617,
+        "mdxBytes": 1690,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 11,
+        "tsxBytes": 246,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "hourly-wage",
+        "category": "calc",
+        "mdxChars": 545,
+        "mdxBytes": 1584,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 135,
+        "tsxBytes": 4862,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "hours-from-now",
+        "category": "calc",
+        "mdxChars": 740,
+        "mdxBytes": 2061,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 11,
+        "tsxBytes": 252,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "html-escape",
+        "category": "dev",
+        "mdxChars": 587,
+        "mdxBytes": 1504,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 159,
+        "tsxBytes": 5051,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "html-to-markdown",
+        "category": "dev",
+        "mdxChars": 745,
+        "mdxBytes": 1919,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 119,
+        "tsxBytes": 3760,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "http-status",
+        "category": "dev",
+        "mdxChars": 466,
+        "mdxBytes": 1328,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 135,
+        "tsxBytes": 5979,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "id-card-check",
+        "category": "security",
+        "mdxChars": 1335,
+        "mdxBytes": 3799,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 275,
+        "tsxBytes": 9196,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "ideal-weight",
+        "category": "calc",
+        "mdxChars": 587,
+        "mdxBytes": 1924,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 69,
+        "tsxBytes": 2544,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "illuminance",
+        "category": "convert",
+        "mdxChars": 799,
+        "mdxBytes": 2045,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 17,
+        "tsxBytes": 649,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "image-base64",
+        "category": "image",
+        "mdxChars": 606,
+        "mdxBytes": 1660,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 195,
+        "tsxBytes": 7398,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "image-compress",
+        "category": "image",
+        "mdxChars": 618,
+        "mdxBytes": 1749,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 174,
+        "tsxBytes": 5905,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "image-convert",
+        "category": "image",
+        "mdxChars": 516,
+        "mdxBytes": 1399,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 151,
+        "tsxBytes": 5230,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "image-crop",
+        "category": "image",
+        "mdxChars": 490,
+        "mdxBytes": 1405,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 174,
+        "tsxBytes": 6059,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "image-filter",
+        "category": "image",
+        "mdxChars": 469,
+        "mdxBytes": 1425,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 184,
+        "tsxBytes": 6346,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "image-info",
+        "category": "image",
+        "mdxChars": 493,
+        "mdxBytes": 1468,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 140,
+        "tsxBytes": 4949,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "image-resize",
+        "category": "image",
+        "mdxChars": 538,
+        "mdxBytes": 1520,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 180,
+        "tsxBytes": 6411,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "image-watermark",
+        "category": "image",
+        "mdxChars": 511,
+        "mdxBytes": 1579,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 221,
+        "tsxBytes": 8004,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "images-to-pdf",
+        "category": "pdf",
+        "mdxChars": 840,
+        "mdxBytes": 2477,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 351,
+        "tsxBytes": 10954,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "income-tax-cn",
+        "category": "calc",
+        "mdxChars": 1773,
+        "mdxBytes": 4735,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 192,
+        "tsxBytes": 8216,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "inductance",
+        "category": "convert",
+        "mdxChars": 856,
+        "mdxBytes": 2250,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 18,
+        "tsxBytes": 659,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "inflation-calculator",
+        "category": "calc",
+        "mdxChars": 574,
+        "mdxBytes": 1689,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 93,
+        "tsxBytes": 3181,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "installment-apr",
+        "category": "calc",
+        "mdxChars": 809,
+        "mdxBytes": 2229,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 134,
+        "tsxBytes": 5814,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "isbn-validator",
+        "category": "barcode",
+        "mdxChars": 603,
+        "mdxBytes": 1586,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 222,
+        "tsxBytes": 7857,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "jian-fan-convert",
+        "category": "text",
+        "mdxChars": 735,
+        "mdxBytes": 2269,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 97,
+        "tsxBytes": 3438,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "json-diff",
+        "category": "dev",
+        "mdxChars": 469,
+        "mdxBytes": 1406,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 202,
+        "tsxBytes": 7251,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "json-flatten",
+        "category": "dev",
+        "mdxChars": 462,
+        "mdxBytes": 1338,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 201,
+        "tsxBytes": 6776,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "json-formatter",
+        "category": "dev",
+        "mdxChars": 523,
+        "mdxBytes": 1538,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 111,
+        "tsxBytes": 3534,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "json-to-csv",
+        "category": "dev",
+        "mdxChars": 558,
+        "mdxBytes": 1552,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 138,
+        "tsxBytes": 4922,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "json-to-typescript",
+        "category": "dev",
+        "mdxChars": 538,
+        "mdxBytes": 1452,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 190,
+        "tsxBytes": 6733,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "jsonpath",
+        "category": "dev",
+        "mdxChars": 669,
+        "mdxBytes": 1791,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 138,
+        "tsxBytes": 5277,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "jwt-decoder",
+        "category": "dev",
+        "mdxChars": 498,
+        "mdxBytes": 1279,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 179,
+        "tsxBytes": 5958,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "jwt-generator",
+        "category": "dev",
+        "mdxChars": 929,
+        "mdxBytes": 1937,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 80,
+        "tsxBytes": 2769,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "labor-income-tax",
+        "category": "calc",
+        "mdxChars": 1085,
+        "mdxBytes": 3006,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 163,
+        "tsxBytes": 7082,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "license-gen",
+        "category": "dev",
+        "mdxChars": 1586,
+        "mdxBytes": 3846,
+        "mdxH2": 7,
+        "mdxH3": 0,
+        "tsxLines": 175,
+        "tsxBytes": 7887,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "line-sort",
+        "category": "text",
+        "mdxChars": 503,
+        "mdxBytes": 1489,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 193,
+        "tsxBytes": 6450,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "loan-calculator",
+        "category": "calc",
+        "mdxChars": 703,
+        "mdxBytes": 2103,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 172,
+        "tsxBytes": 6941,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "loc-counter",
+        "category": "dev",
+        "mdxChars": 572,
+        "mdxBytes": 1785,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 67,
+        "tsxBytes": 1870,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "log-calculator",
+        "category": "calc",
+        "mdxChars": 503,
+        "mdxBytes": 1379,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 90,
+        "tsxBytes": 3108,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "lorem-ipsum",
+        "category": "text",
+        "mdxChars": 476,
+        "mdxBytes": 1416,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 195,
+        "tsxBytes": 7624,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "lottery-draw",
+        "category": "life",
+        "mdxChars": 494,
+        "mdxBytes": 1502,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 187,
+        "tsxBytes": 6291,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "lunar-converter",
+        "category": "calc",
+        "mdxChars": 1260,
+        "mdxBytes": 3600,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 6,
+        "tsxBytes": 229,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "magnetic",
+        "category": "convert",
+        "mdxChars": 724,
+        "mdxBytes": 1963,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 19,
+        "tsxBytes": 762,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "markdown-preview",
+        "category": "text",
+        "mdxChars": 903,
+        "mdxBytes": 2421,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 207,
+        "tsxBytes": 8152,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "markdown-table-gen",
+        "category": "dev",
+        "mdxChars": 449,
+        "mdxBytes": 1271,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 225,
+        "tsxBytes": 8629,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "markdown-toc",
+        "category": "text",
+        "mdxChars": 476,
+        "mdxBytes": 1425,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 215,
+        "tsxBytes": 7622,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "maternity-benefit",
+        "category": "calc",
+        "mdxChars": 652,
+        "mdxBytes": 2115,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 70,
+        "tsxBytes": 2798,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "matrix-calculator",
+        "category": "calc",
+        "mdxChars": 1225,
+        "mdxBytes": 3668,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 376,
+        "tsxBytes": 12662,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "mcp-config-generator",
+        "category": "ai",
+        "mdxChars": 1245,
+        "mdxBytes": 2604,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 423,
+        "tsxBytes": 13188,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "mcp-server-directory",
+        "category": "ai",
+        "mdxChars": 422,
+        "mdxBytes": 1137,
+        "mdxH2": 4,
+        "mdxH3": 0,
+        "tsxLines": 73,
+        "tsxBytes": 4329,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "mcp-tool-generator",
+        "category": "ai",
+        "mdxChars": 425,
+        "mdxBytes": 1047,
+        "mdxH2": 4,
+        "mdxH3": 0,
+        "tsxLines": 102,
+        "tsxBytes": 4441,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "medical-insurance",
+        "category": "calc",
+        "mdxChars": 659,
+        "mdxBytes": 2302,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 74,
+        "tsxBytes": 3164,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "menstrual-cycle",
+        "category": "life",
+        "mdxChars": 557,
+        "mdxBytes": 1701,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 102,
+        "tsxBytes": 3658,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "meta-tags-generator",
+        "category": "dev",
+        "mdxChars": 1633,
+        "mdxBytes": 4183,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 359,
+        "tsxBytes": 13714,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "min-age-birth",
+        "category": "calc",
+        "mdxChars": 661,
+        "mdxBytes": 1934,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 8,
+        "tsxBytes": 228,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "morse-code",
+        "category": "text",
+        "mdxChars": 305,
+        "mdxBytes": 932,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 86,
+        "tsxBytes": 2841,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "mortgage-early-repayment",
+        "category": "calc",
+        "mdxChars": 1125,
+        "mdxBytes": 3432,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 259,
+        "tsxBytes": 11025,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "name-generator",
+        "category": "fun",
+        "mdxChars": 607,
+        "mdxBytes": 1868,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 206,
+        "tsxBytes": 6976,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "nato-phonetic",
+        "category": "text",
+        "mdxChars": 350,
+        "mdxBytes": 943,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 74,
+        "tsxBytes": 2403,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "nginx-config-gen",
+        "category": "dev",
+        "mdxChars": 611,
+        "mdxBytes": 1429,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 276,
+        "tsxBytes": 10557,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "numeronym-generator",
+        "category": "text",
+        "mdxChars": 831,
+        "mdxBytes": 2265,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 135,
+        "tsxBytes": 4537,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "ode-solver",
+        "category": "calc",
+        "mdxChars": 1487,
+        "mdxBytes": 4180,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 335,
+        "tsxBytes": 11257,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "overtime-pay",
+        "category": "calc",
+        "mdxChars": 1006,
+        "mdxBytes": 2940,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 176,
+        "tsxBytes": 7356,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "paper-size",
+        "category": "convert",
+        "mdxChars": 1086,
+        "mdxBytes": 2499,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 75,
+        "tsxBytes": 3121,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "password-generator",
+        "category": "security",
+        "mdxChars": 1915,
+        "mdxBytes": 5645,
+        "mdxH2": 6,
+        "mdxH3": 3,
+        "tsxLines": 361,
+        "tsxBytes": 11642,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "password-strength",
+        "category": "security",
+        "mdxChars": 466,
+        "mdxBytes": 1363,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 139,
+        "tsxBytes": 5930,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "pbkdf2-generator",
+        "category": "security",
+        "mdxChars": 385,
+        "mdxBytes": 1067,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 172,
+        "tsxBytes": 5660,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "pdf-delete-pages",
+        "category": "pdf",
+        "mdxChars": 847,
+        "mdxBytes": 2582,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 243,
+        "tsxBytes": 8190,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "pdf-extract-pages",
+        "category": "pdf",
+        "mdxChars": 840,
+        "mdxBytes": 2580,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 241,
+        "tsxBytes": 7945,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "pdf-info",
+        "category": "pdf",
+        "mdxChars": 893,
+        "mdxBytes": 2587,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 210,
+        "tsxBytes": 6552,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "pdf-merge",
+        "category": "pdf",
+        "mdxChars": 879,
+        "mdxBytes": 2653,
+        "mdxH2": 4,
+        "mdxH3": 0,
+        "tsxLines": 182,
+        "tsxBytes": 5334,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "pdf-page-number",
+        "category": "pdf",
+        "mdxChars": 898,
+        "mdxBytes": 2692,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 341,
+        "tsxBytes": 11415,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "pdf-rotate",
+        "category": "pdf",
+        "mdxChars": 832,
+        "mdxBytes": 2478,
+        "mdxH2": 4,
+        "mdxH3": 0,
+        "tsxLines": 232,
+        "tsxBytes": 7375,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "pdf-split",
+        "category": "pdf",
+        "mdxChars": 823,
+        "mdxBytes": 2504,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 332,
+        "tsxBytes": 11424,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "pdf-to-images",
+        "category": "pdf",
+        "mdxChars": 910,
+        "mdxBytes": 2687,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 300,
+        "tsxBytes": 10325,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "pdf-watermark",
+        "category": "pdf",
+        "mdxChars": 910,
+        "mdxBytes": 2691,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 358,
+        "tsxBytes": 12459,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "pension-estimate",
+        "category": "calc",
+        "mdxChars": 1069,
+        "mdxBytes": 3047,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 179,
+        "tsxBytes": 7660,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "percentage-calculator",
+        "category": "calc",
+        "mdxChars": 787,
+        "mdxBytes": 2209,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 274,
+        "tsxBytes": 10522,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "permutation-combination",
+        "category": "calc",
+        "mdxChars": 558,
+        "mdxBytes": 1510,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 89,
+        "tsxBytes": 3384,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "pet-age-calculator",
+        "category": "life",
+        "mdxChars": 298,
+        "mdxBytes": 900,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 94,
+        "tsxBytes": 3247,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "placeholder-image",
+        "category": "image",
+        "mdxChars": 495,
+        "mdxBytes": 1457,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 211,
+        "tsxBytes": 7555,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "pomodoro-timer",
+        "category": "life",
+        "mdxChars": 1184,
+        "mdxBytes": 3540,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 359,
+        "tsxBytes": 12147,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "port-lookup",
+        "category": "dev",
+        "mdxChars": 751,
+        "mdxBytes": 1852,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 105,
+        "tsxBytes": 5006,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "power-root",
+        "category": "calc",
+        "mdxChars": 477,
+        "mdxBytes": 1390,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 139,
+        "tsxBytes": 4819,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "pressure-convert",
+        "category": "convert",
+        "mdxChars": 1372,
+        "mdxBytes": 3395,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 107,
+        "tsxBytes": 4074,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "prime-factor",
+        "category": "calc",
+        "mdxChars": 507,
+        "mdxBytes": 1484,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 78,
+        "tsxBytes": 2609,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "profit-margin",
+        "category": "calc",
+        "mdxChars": 909,
+        "mdxBytes": 2737,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 87,
+        "tsxBytes": 3330,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "prompt-injection-detector",
+        "category": "ai",
+        "mdxChars": 397,
+        "mdxBytes": 1239,
+        "mdxH2": 4,
+        "mdxH3": 0,
+        "tsxLines": 72,
+        "tsxBytes": 3105,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "prompt-library",
+        "category": "ai",
+        "mdxChars": 623,
+        "mdxBytes": 1873,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 697,
+        "tsxBytes": 23367,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "prompt-optimizer",
+        "category": "ai",
+        "mdxChars": 411,
+        "mdxBytes": 1235,
+        "mdxH2": 4,
+        "mdxH3": 0,
+        "tsxLines": 97,
+        "tsxBytes": 3852,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "prompt-template",
+        "category": "ai",
+        "mdxChars": 442,
+        "mdxBytes": 1234,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 267,
+        "tsxBytes": 8513,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "provident-fund-calc",
+        "category": "calc",
+        "mdxChars": 640,
+        "mdxBytes": 1895,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 97,
+        "tsxBytes": 3615,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "public-apis",
+        "category": "dev",
+        "mdxChars": 872,
+        "mdxBytes": 2210,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 7,
+        "tsxBytes": 257,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "punycode",
+        "category": "dev",
+        "mdxChars": 807,
+        "mdxBytes": 2090,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 79,
+        "tsxBytes": 2771,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "qrcode-generator",
+        "category": "dev",
+        "mdxChars": 512,
+        "mdxBytes": 1461,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 123,
+        "tsxBytes": 3387,
+        "tsxDynamicImport": true,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "query-params",
+        "category": "dev",
+        "mdxChars": 714,
+        "mdxBytes": 1841,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 81,
+        "tsxBytes": 2951,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "rag-prompt-builder",
+        "category": "ai",
+        "mdxChars": 442,
+        "mdxBytes": 1301,
+        "mdxH2": 4,
+        "mdxH3": 0,
+        "tsxLines": 86,
+        "tsxBytes": 4025,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "random-number",
+        "category": "life",
+        "mdxChars": 558,
+        "mdxBytes": 1614,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 243,
+        "tsxBytes": 7993,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "rate-limit-calculator",
+        "category": "dev",
+        "mdxChars": 335,
+        "mdxBytes": 1008,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 106,
+        "tsxBytes": 3792,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "ratio-calculator",
+        "category": "calc",
+        "mdxChars": 537,
+        "mdxBytes": 1541,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 197,
+        "tsxBytes": 8262,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "regex-tester",
+        "category": "dev",
+        "mdxChars": 432,
+        "mdxBytes": 1241,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 113,
+        "tsxBytes": 4017,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "remove-accents",
+        "category": "text",
+        "mdxChars": 367,
+        "mdxBytes": 1035,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 68,
+        "tsxBytes": 2117,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "rental-yield",
+        "category": "calc",
+        "mdxChars": 558,
+        "mdxBytes": 1973,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 66,
+        "tsxBytes": 2600,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "resistance",
+        "category": "convert",
+        "mdxChars": 983,
+        "mdxBytes": 2705,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 19,
+        "tsxBytes": 727,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "retirement-age",
+        "category": "calc",
+        "mdxChars": 1138,
+        "mdxBytes": 3356,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 182,
+        "tsxBytes": 7384,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "ring-size",
+        "category": "convert",
+        "mdxChars": 809,
+        "mdxBytes": 2217,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 105,
+        "tsxBytes": 3645,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "rock-paper-scissors",
+        "category": "fun",
+        "mdxChars": 548,
+        "mdxBytes": 1628,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 177,
+        "tsxBytes": 5711,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "roi-calculator",
+        "category": "calc",
+        "mdxChars": 1336,
+        "mdxBytes": 3823,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 281,
+        "tsxBytes": 10921,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "roman-numeral",
+        "category": "calc",
+        "mdxChars": 625,
+        "mdxBytes": 1567,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 113,
+        "tsxBytes": 4202,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "rot13-cipher",
+        "category": "security",
+        "mdxChars": 315,
+        "mdxBytes": 885,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 79,
+        "tsxBytes": 2614,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "rounding-calculator",
+        "category": "calc",
+        "mdxChars": 617,
+        "mdxBytes": 1760,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 106,
+        "tsxBytes": 4189,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "rsa-keygen",
+        "category": "security",
+        "mdxChars": 504,
+        "mdxBytes": 1285,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 138,
+        "tsxBytes": 4829,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "rule-of-72",
+        "category": "calc",
+        "mdxChars": 302,
+        "mdxBytes": 873,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 84,
+        "tsxBytes": 2667,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "running-pace",
+        "category": "life",
+        "mdxChars": 694,
+        "mdxBytes": 1966,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 156,
+        "tsxBytes": 6766,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "savings-goal-calculator",
+        "category": "calc",
+        "mdxChars": 1412,
+        "mdxBytes": 4168,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 305,
+        "tsxBytes": 11732,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "scientific-notation",
+        "category": "calc",
+        "mdxChars": 622,
+        "mdxBytes": 1576,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 113,
+        "tsxBytes": 4225,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "second-hand-house-tax",
+        "category": "calc",
+        "mdxChars": 1180,
+        "mdxBytes": 3436,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 223,
+        "tsxBytes": 10079,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "seconds-to-time",
+        "category": "calc",
+        "mdxChars": 645,
+        "mdxBytes": 1812,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 11,
+        "tsxBytes": 249,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "security-headers",
+        "category": "dev",
+        "mdxChars": 660,
+        "mdxBytes": 1606,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 280,
+        "tsxBytes": 9792,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "semver-compare",
+        "category": "dev",
+        "mdxChars": 696,
+        "mdxBytes": 1869,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 98,
+        "tsxBytes": 3016,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "severance-calc",
+        "category": "calc",
+        "mdxChars": 811,
+        "mdxBytes": 2374,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 119,
+        "tsxBytes": 5473,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "shipping-fee-calculator",
+        "category": "life",
+        "mdxChars": 912,
+        "mdxBytes": 2702,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 253,
+        "tsxBytes": 10601,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "shoe-size",
+        "category": "life",
+        "mdxChars": 505,
+        "mdxBytes": 1488,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 116,
+        "tsxBytes": 3820,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "skill-generator",
+        "category": "ai",
+        "mdxChars": 674,
+        "mdxBytes": 1494,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 293,
+        "tsxBytes": 10682,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "sleep-cycle",
+        "category": "life",
+        "mdxChars": 674,
+        "mdxBytes": 1986,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 126,
+        "tsxBytes": 5498,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "slug-generator",
+        "category": "dev",
+        "mdxChars": 751,
+        "mdxBytes": 1970,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 63,
+        "tsxBytes": 2292,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "social-security-cn",
+        "category": "calc",
+        "mdxChars": 1203,
+        "mdxBytes": 3425,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 190,
+        "tsxBytes": 7508,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "speed-convert",
+        "category": "convert",
+        "mdxChars": 358,
+        "mdxBytes": 904,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 104,
+        "tsxBytes": 3423,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "sql-formatter",
+        "category": "dev",
+        "mdxChars": 570,
+        "mdxBytes": 1523,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 142,
+        "tsxBytes": 4218,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "stamp-duty",
+        "category": "calc",
+        "mdxChars": 812,
+        "mdxBytes": 2408,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 112,
+        "tsxBytes": 4416,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "stock-fee-calc",
+        "category": "calc",
+        "mdxChars": 789,
+        "mdxBytes": 2246,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 113,
+        "tsxBytes": 5067,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "stopwatch",
+        "category": "life",
+        "mdxChars": 1087,
+        "mdxBytes": 3106,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 258,
+        "tsxBytes": 9064,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "system-design",
+        "category": "dev",
+        "mdxChars": 621,
+        "mdxBytes": 1744,
+        "mdxH2": 4,
+        "mdxH3": 0,
+        "tsxLines": 7,
+        "tsxBytes": 272,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "system-prompt-generator",
+        "category": "ai",
+        "mdxChars": 496,
+        "mdxBytes": 1483,
+        "mdxH2": 4,
+        "mdxH3": 0,
+        "tsxLines": 102,
+        "tsxBytes": 3758,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "temperature-convert",
+        "category": "convert",
+        "mdxChars": 542,
+        "mdxBytes": 1533,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 154,
+        "tsxBytes": 5291,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "text-counter",
+        "category": "text",
+        "mdxChars": 460,
+        "mdxBytes": 1377,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 56,
+        "tsxBytes": 1888,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "text-dedup",
+        "category": "text",
+        "mdxChars": 509,
+        "mdxBytes": 1513,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 140,
+        "tsxBytes": 4756,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "text-diff",
+        "category": "text",
+        "mdxChars": 375,
+        "mdxBytes": 1159,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 103,
+        "tsxBytes": 3567,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "text-extract",
+        "category": "text",
+        "mdxChars": 498,
+        "mdxBytes": 1530,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 210,
+        "tsxBytes": 7694,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "text-pad",
+        "category": "text",
+        "mdxChars": 407,
+        "mdxBytes": 1264,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 161,
+        "tsxBytes": 5991,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "text-replace",
+        "category": "text",
+        "mdxChars": 416,
+        "mdxBytes": 1273,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 190,
+        "tsxBytes": 6970,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "text-reverse",
+        "category": "text",
+        "mdxChars": 509,
+        "mdxBytes": 1487,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 122,
+        "tsxBytes": 4108,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "text-similarity",
+        "category": "text",
+        "mdxChars": 523,
+        "mdxBytes": 1586,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 160,
+        "tsxBytes": 5443,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "text-split-join",
+        "category": "text",
+        "mdxChars": 497,
+        "mdxBytes": 1488,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 220,
+        "tsxBytes": 8165,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "text-to-binary",
+        "category": "text",
+        "mdxChars": 894,
+        "mdxBytes": 2523,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 204,
+        "tsxBytes": 7285,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "text-whitespace",
+        "category": "text",
+        "mdxChars": 483,
+        "mdxBytes": 1482,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 125,
+        "tsxBytes": 5371,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "time-duration",
+        "category": "calc",
+        "mdxChars": 720,
+        "mdxBytes": 2070,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 6,
+        "tsxBytes": 212,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "timestamp-converter",
+        "category": "dev",
+        "mdxChars": 656,
+        "mdxBytes": 1747,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 188,
+        "tsxBytes": 6709,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "timezone-converter",
+        "category": "calc",
+        "mdxChars": 1228,
+        "mdxBytes": 3621,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 292,
+        "tsxBytes": 10495,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "tip-calculator",
+        "category": "calc",
+        "mdxChars": 596,
+        "mdxBytes": 1777,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 181,
+        "tsxBytes": 6537,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "today-info",
+        "category": "life",
+        "mdxChars": 717,
+        "mdxBytes": 1943,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 234,
+        "tsxBytes": 8166,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "token-counter",
+        "category": "ai",
+        "mdxChars": 458,
+        "mdxBytes": 1256,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 243,
+        "tsxBytes": 9043,
+        "tsxDynamicImport": true,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "totp-generator",
+        "category": "security",
+        "mdxChars": 611,
+        "mdxBytes": 1619,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 200,
+        "tsxBytes": 6693,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "trigonometry",
+        "category": "calc",
+        "mdxChars": 527,
+        "mdxBytes": 1538,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 62,
+        "tsxBytes": 2378,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "typography",
+        "category": "convert",
+        "mdxChars": 853,
+        "mdxBytes": 2161,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 22,
+        "tsxBytes": 984,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "udi-decoder",
+        "category": "barcode",
+        "mdxChars": 881,
+        "mdxBytes": 2077,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 186,
+        "tsxBytes": 6720,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "udi-generator",
+        "category": "barcode",
+        "mdxChars": 904,
+        "mdxBytes": 2293,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 265,
+        "tsxBytes": 9710,
+        "tsxDynamicImport": true,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "ulid-generator",
+        "category": "dev",
+        "mdxChars": 1085,
+        "mdxBytes": 2963,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 187,
+        "tsxBytes": 6197,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "unicode-escape",
+        "category": "text",
+        "mdxChars": 531,
+        "mdxBytes": 1359,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 164,
+        "tsxBytes": 6113,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "unit-convert",
+        "category": "convert",
+        "mdxChars": 1734,
+        "mdxBytes": 4606,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 204,
+        "tsxBytes": 6278,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "url-encoder",
+        "category": "dev",
+        "mdxChars": 600,
+        "mdxBytes": 1517,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 107,
+        "tsxBytes": 3536,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "url-parser",
+        "category": "dev",
+        "mdxChars": 661,
+        "mdxBytes": 1700,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 155,
+        "tsxBytes": 5749,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "user-agent-parse",
+        "category": "dev",
+        "mdxChars": 879,
+        "mdxBytes": 2016,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 67,
+        "tsxBytes": 2152,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "utc-to-cst",
+        "category": "calc",
+        "mdxChars": 651,
+        "mdxBytes": 1687,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 13,
+        "tsxBytes": 342,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "utc-to-edt",
+        "category": "calc",
+        "mdxChars": 625,
+        "mdxBytes": 1604,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 13,
+        "tsxBytes": 327,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "utc-to-est",
+        "category": "calc",
+        "mdxChars": 671,
+        "mdxBytes": 1683,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 13,
+        "tsxBytes": 330,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "utc-to-pst",
+        "category": "calc",
+        "mdxChars": 661,
+        "mdxBytes": 1659,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 13,
+        "tsxBytes": 324,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "uuid-generator",
+        "category": "dev",
+        "mdxChars": 545,
+        "mdxBytes": 1461,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 90,
+        "tsxBytes": 3138,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "variance-std",
+        "category": "calc",
+        "mdxChars": 821,
+        "mdxBytes": 2741,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 85,
+        "tsxBytes": 2839,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "vat-calc",
+        "category": "calc",
+        "mdxChars": 1093,
+        "mdxBytes": 3296,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 271,
+        "tsxBytes": 10998,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "vehicle-purchase-tax",
+        "category": "calc",
+        "mdxChars": 1184,
+        "mdxBytes": 3325,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 184,
+        "tsxBytes": 8153,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "video-speed",
+        "category": "calc",
+        "mdxChars": 671,
+        "mdxBytes": 1871,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 8,
+        "tsxBytes": 215,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "viscosity",
+        "category": "convert",
+        "mdxChars": 791,
+        "mdxBytes": 2114,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 18,
+        "tsxBytes": 711,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "voltage",
+        "category": "convert",
+        "mdxChars": 853,
+        "mdxBytes": 2264,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 19,
+        "tsxBytes": 713,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "volume-weight",
+        "category": "convert",
+        "mdxChars": 791,
+        "mdxBytes": 2231,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 126,
+        "tsxBytes": 5777,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "water-intake",
+        "category": "calc",
+        "mdxChars": 455,
+        "mdxBytes": 1468,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 53,
+        "tsxBytes": 2034,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "wcag-contrast",
+        "category": "dev",
+        "mdxChars": 689,
+        "mdxBytes": 1775,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 120,
+        "tsxBytes": 4543,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "weather",
+        "category": "life",
+        "mdxChars": 1624,
+        "mdxBytes": 4811,
+        "mdxH2": 7,
+        "mdxH3": 0,
+        "tsxLines": 176,
+        "tsxBytes": 6681,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "weekly-hours",
+        "category": "calc",
+        "mdxChars": 599,
+        "mdxBytes": 1940,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 8,
+        "tsxBytes": 221,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "weeks-pregnant",
+        "category": "calc",
+        "mdxChars": 602,
+        "mdxBytes": 1822,
+        "mdxH2": 5,
+        "mdxH3": 0,
+        "tsxLines": 8,
+        "tsxBytes": 238,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "wifi-qrcode-generator",
+        "category": "barcode",
+        "mdxChars": 982,
+        "mdxBytes": 2867,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 220,
+        "tsxBytes": 7065,
+        "tsxDynamicImport": true,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "word-frequency",
+        "category": "text",
+        "mdxChars": 424,
+        "mdxBytes": 1221,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 125,
+        "tsxBytes": 4475,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "workdays-count",
+        "category": "calc",
+        "mdxChars": 601,
+        "mdxBytes": 1908,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 104,
+        "tsxBytes": 3953,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "world-clock",
+        "category": "clock",
+        "mdxChars": 709,
+        "mdxBytes": 2037,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 234,
+        "tsxBytes": 8947,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "xml-json",
+        "category": "dev",
+        "mdxChars": 617,
+        "mdxBytes": 1710,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 104,
+        "tsxBytes": 3655,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      },
+      {
+        "id": "yaml-json",
+        "category": "dev",
+        "mdxChars": 744,
+        "mdxBytes": 1914,
+        "mdxH2": 6,
+        "mdxH3": 0,
+        "tsxLines": 46,
+        "tsxBytes": 1492,
+        "tsxDynamicImport": false,
+        "tsxTopPdfImport": false
+      }
+    ]
+  },
+  "time": {
+    "createdAtRange": [
+      "2026-08-04",
+      "2026-12-13"
+    ],
+    "updatedAtRange": [
+      "2026-08-04",
+      "2026-12-13"
+    ],
+    "updatedAgeStats": {
+      "min": 5,
+      "p25": 70,
+      "median": 106,
+      "p75": 129,
+      "p90": 135,
+      "max": 136,
+      "mean": 95.8
+    },
+    "staleOver90": {
+      "count": 214,
+      "pct": 69.9,
+      "top": [
+        {
+          "id": "color-converter",
+          "updatedAt": "2026-08-04",
+          "age": 136
+        },
+        {
+          "id": "cron-parser",
+          "updatedAt": "2026-08-04",
+          "age": 136
+        },
+        {
+          "id": "currency-convert",
+          "updatedAt": "2026-08-04",
+          "age": 136
+        },
+        {
+          "id": "http-status",
+          "updatedAt": "2026-08-04",
+          "age": 136
+        },
+        {
+          "id": "json-formatter",
+          "updatedAt": "2026-08-04",
+          "age": 136
+        },
+        {
+          "id": "jwt-decoder",
+          "updatedAt": "2026-08-04",
+          "age": 136
+        },
+        {
+          "id": "password-strength",
+          "updatedAt": "2026-08-04",
+          "age": 136
+        },
+        {
+          "id": "prompt-library",
+          "updatedAt": "2026-08-04",
+          "age": 136
+        },
+        {
+          "id": "prompt-template",
+          "updatedAt": "2026-08-04",
+          "age": 136
+        },
+        {
+          "id": "qrcode-generator",
+          "updatedAt": "2026-08-04",
+          "age": 136
+        },
+        {
+          "id": "regex-tester",
+          "updatedAt": "2026-08-04",
+          "age": 136
+        },
+        {
+          "id": "rsa-keygen",
+          "updatedAt": "2026-08-04",
+          "age": 136
+        },
+        {
+          "id": "skill-generator",
+          "updatedAt": "2026-08-04",
+          "age": 136
+        },
+        {
+          "id": "text-counter",
+          "updatedAt": "2026-08-04",
+          "age": 136
+        },
+        {
+          "id": "text-diff",
+          "updatedAt": "2026-08-04",
+          "age": 136
+        }
+      ]
+    },
+    "staleOver180": {
+      "count": 0,
+      "pct": 0
+    },
+    "createdByMonth": [
+      [
+        "2026-08",
+        125
+      ],
+      [
+        "2026-09",
+        115
+      ],
+      [
+        "2026-10",
+        41
+      ],
+      [
+        "2026-11",
+        1
+      ],
+      [
+        "2026-12",
+        24
+      ]
+    ],
+    "updatedByMonth": [
+      [
+        "2026-08",
+        111
+      ],
+      [
+        "2026-09",
+        113
+      ],
+      [
+        "2026-10",
+        51
+      ],
+      [
+        "2026-11",
+        7
+      ],
+      [
+        "2026-12",
+        24
+      ]
+    ],
+    "invalidDates": [],
+    "updatedBeforeCreated": []
+  },
+  "dist": {
+    "exists": true,
+    "builtAt": "2026-12-14T01:22:53.069Z",
+    "htmlFiles": 710,
+    "indexHtml": 706,
+    "totalHtmlBytes": 49489717,
+    "totalHtmlMB": 47.2,
+    "sitemapUrls": 704,
+    "hasSitemapIndex": true,
+    "largestPages": [
+      {
+        "rel": "/changelog/index.html",
+        "bytes": 705183,
+        "mtime": "2026-12-14T01:22:47.639Z"
+      },
+      {
+        "rel": "/tools/index.html",
+        "bytes": 524606,
+        "mtime": "2026-12-14T01:22:49.670Z"
+      },
+      {
+        "rel": "/index.html",
+        "bytes": 260976,
+        "mtime": "2026-12-14T01:22:47.706Z"
+      },
+      {
+        "rel": "/search/index.html",
+        "bytes": 192729,
+        "mtime": "2026-12-14T01:21:58.645Z"
+      },
+      {
+        "rel": "/tools/c/calc/index.html",
+        "bytes": 184053,
+        "mtime": "2026-12-14T01:22:48.612Z"
+      },
+      {
+        "rel": "/sites/index.html",
+        "bytes": 135896,
+        "mtime": "2026-12-14T01:22:47.846Z"
+      },
+      {
+        "rel": "/tools/c/dev/index.html",
+        "bytes": 134817,
+        "mtime": "2026-12-14T01:22:48.630Z"
+      },
+      {
+        "rel": "/tools/github-stars/ai-llm/index.html",
+        "bytes": 129928,
+        "mtime": "2026-12-14T01:22:49.218Z"
+      },
+      {
+        "rel": "/tools/github-stars/web-frontend/index.html",
+        "bytes": 129553,
+        "mtime": "2026-12-14T01:22:49.408Z"
+      },
+      {
+        "rel": "/tools/github-stars/ai-agent/index.html",
+        "bytes": 129311,
+        "mtime": "2026-12-14T01:22:49.203Z"
+      },
+      {
+        "rel": "/tools/github-stars/index.html",
+        "bytes": 129239,
+        "mtime": "2026-12-14T01:22:49.293Z"
+      },
+      {
+        "rel": "/tools/github-stars/self-hosted/index.html",
+        "bytes": 128885,
+        "mtime": "2026-12-14T01:22:49.391Z"
+      }
+    ],
+    "assets": {
+      "count": 358,
+      "totalMB": 7.66,
+      "jsCount": 356,
+      "jsMB": 6.18,
+      "cssCount": 1,
+      "cssKB": 271.9,
+      "largestJs": [
+        {
+          "f": "o200k_base.B33nYXOS.js",
+          "bytes": 2013639,
+          "ext": "js"
+        },
+        {
+          "f": "cl100k_base.Dzs5PSG6.js",
+          "bytes": 951273,
+          "ext": "js"
+        },
+        {
+          "f": "p50k_base.4b0_Dv41.js",
+          "bytes": 474632,
+          "ext": "js"
+        },
+        {
+          "f": "r50k_base.soTLfkCY.js",
+          "bytes": 474235,
+          "ext": "js"
+        },
+        {
+          "f": "pdf.D0yJl-vP.js",
+          "bytes": 444977,
+          "ext": "js"
+        },
+        {
+          "f": "es.DmA2mh29.js",
+          "bytes": 428250,
+          "ext": "js"
+        },
+        {
+          "f": "Tool2.Dsg7gAeq.js",
+          "bytes": 144867,
+          "ext": "js"
+        },
+        {
+          "f": "Tool2.CkMgWlWT.js",
+          "bytes": 80068,
+          "ext": "js"
+        },
+        {
+          "f": "Tool.BizJjXcQ.js",
+          "bytes": 50808,
+          "ext": "js"
+        },
+        {
+          "f": "decimal.DmGkIjE4.js",
+          "bytes": 31932,
+          "ext": "js"
+        },
+        {
+          "f": "Tool.Cr5BMVeE.js",
+          "bytes": 28362,
+          "ext": "js"
+        },
+        {
+          "f": "browser.DuN-FIDa.js",
+          "bytes": 23477,
+          "ext": "js"
+        },
+        {
+          "f": "GptEncoding.B9nesCxD.js",
+          "bytes": 22360,
+          "ext": "js"
+        },
+        {
+          "f": "ClockStage.BR0spuDB.js",
+          "bytes": 21452,
+          "ext": "js"
+        },
+        {
+          "f": "Tool2.Bmm-lpuu.js",
+          "bytes": 17245,
+          "ext": "js"
+        }
+      ],
+      "byExt": {
+        "css": {
+          "count": 1,
+          "bytes": 278461
+        },
+        "js": {
+          "count": 356,
+          "bytes": 6479321
+        },
+        "mjs": {
+          "count": 1,
+          "bytes": 1271915
+        }
+      }
+    },
+    "toolPages": {
+      "total": 306,
+      "missing": [],
+      "deadShells": [],
+      "gzipStats": {
+        "min": 14290,
+        "p25": 17528,
+        "median": 18152,
+        "p75": 18854,
+        "p90": 19973,
+        "max": 29082,
+        "mean": 18378.4
+      },
+      "over100KB": [],
+      "largest": [
+        {
+          "id": "github-stars",
+          "gzipKB": 28.4,
+          "islands": 7
+        },
+        {
+          "id": "favicon-generator",
+          "gzipKB": 25.9,
+          "islands": 7
+        },
+        {
+          "id": "emoji-search",
+          "gzipKB": 22.6,
+          "islands": 7
+        },
+        {
+          "id": "password-generator",
+          "gzipKB": 22,
+          "islands": 7
+        },
+        {
+          "id": "bank-card-validator",
+          "gzipKB": 22,
+          "islands": 7
+        },
+        {
+          "id": "ai-model-selector",
+          "gzipKB": 21.6,
+          "islands": 7
+        },
+        {
+          "id": "ode-solver",
+          "gzipKB": 21.6,
+          "islands": 7
+        },
+        {
+          "id": "unit-convert",
+          "gzipKB": 21.5,
+          "islands": 7
+        },
+        {
+          "id": "license-gen",
+          "gzipKB": 21.3,
+          "islands": 7
+        },
+        {
+          "id": "world-clock",
+          "gzipKB": 21,
+          "islands": 7
+        },
+        {
+          "id": "gitignore-gen",
+          "gzipKB": 20.7,
+          "islands": 7
+        },
+        {
+          "id": "timezone-converter",
+          "gzipKB": 20.7,
+          "islands": 7
+        }
+      ],
+      "noTitle": [],
+      "noDesc": [],
+      "noCanonical": [],
+      "noFaqLd": [],
+      "islandsDist": {
+        "7": 306
+      },
+      "titleLenStats": {
+        "min": 20,
+        "p25": 23,
+        "median": 25,
+        "p75": 30,
+        "p90": 35,
+        "max": 53,
+        "mean": 27.3
+      },
+      "sampleTitles": [
+        {
+          "id": "3d-print-cost",
+          "title": "3D打印成本计算器 - 在线算单件成本与三档建议售价 | 摩卡工具箱"
+        },
+        {
+          "id": "3d-print-drying",
+          "title": "3D打印耗材烘干指南 - 要不要烘、温度与时间一键查 | 摩卡工具箱"
+        },
+        {
+          "id": "3d-print-electricity",
+          "title": "3D打印电费计算器 - 单次/每月/每年电费一键算 | 摩卡工具箱"
+        },
+        {
+          "id": "3d-print-fit",
+          "title": "3D打印公差配合计算器 - 孔轴间隙与建模尺寸一键算 | 摩卡工具箱"
+        },
+        {
+          "id": "3d-print-spool",
+          "title": "3D打印线材余量计算器 - 称重算剩余克数与米数 | 摩卡工具箱"
+        },
+        {
+          "id": "90-day",
+          "title": "90天计算器 · 日期与农历工具箱 - 在线免费工具 | 摩卡工具箱"
+        },
+        {
+          "id": "acceleration",
+          "title": "加速度单位换算器 - m/s²、g、Gal 在线互转 | 摩卡工具箱"
+        },
+        {
+          "id": "aes-encrypt",
+          "title": "AES 加解密 - 在线免费工具 | 摩卡工具箱"
+        }
+      ]
+    }
+  },
+  "git": {
+    "head": "fd3695f3a949c39a7f802e7ea2ca87248869d885",
+    "remoteSha": "fd3695f3a949c39a7f802e7ea2ca87248869d885",
+    "branch": "master",
+    "totalCommits": 3,
+    "firstCommit": {
+      "date": "���������ļ���\r",
+      "subject": ""
+    },
+    "lastCommit": {
+      "date": "__ERR__Command failed: git log --pretty=format:%ad",
+      "author": "%an",
+      "subject": "%s --date=short"
+    },
+    "commitsByMonth": [
+      [
+        "'%an' �",
+        1
+      ],
+      [
+        "__ERR__",
+        1
+      ],
+      [
+        "�������",
+        1
+      ]
+    ],
+    "authors": {
+      "%an": 1,
+      "undefined": 2
+    },
+    "dirty": {
+      "total": 59,
+      "modified": 17,
+      "untracked": 42,
+      "modifiedFiles": [
+        "workbuddy/memory/2026-11-04.md",
+        ".workbuddy/memory/KNOWLEDGE_BASE.md",
+        ".workbuddy/memory/MEMORY.md",
+        ".workbuddy/memory/TODAY.md",
+        "deploy/mcp/catalog.json",
+        "package-lock.json",
+        "package.json",
+        "public/download/mokakit-doc-desensitize.html",
+        "src/components/ChangelogRelease.astro",
+        "src/components/WidgetHost.astro",
+        "src/components/icons.ts",
+        "src/config/categories.ts",
+        "src/config/site.ts",
+        "src/data/changelog.ts",
+        "src/pages/blog/index.astro",
+        "src/pages/index.astro",
+        "src/tools/qrcode-generator/Tool.tsx"
+      ],
+      "untrackedFiles": [
+        ".workbuddy/memory/2026-11-11.md",
+        ".workbuddy/memory/2026-12-03.md",
+        ".workbuddy/memory/2026-12-04.md",
+        ".workbuddy/memory/2026-12-11.md",
+        ".workbuddy/memory/2026-12-13.md",
+        "deploy/dnspod-record.py",
+        "deploy/setup-wangcai-subdomain.sh",
+        "\"docs/PubHub-\\345\\214\\271\\351\\205\\215\\345\\272\\246\\345\\210\\206\\346\\236\\220-2026-11-04.md\"",
+        "scripts/_analytics-audit.mjs",
+        "scripts/test-pdf-engine.mjs",
+        "scripts/test-pdf-perf.mjs",
+        "src/content/blog/timezone-conversion-pitfalls.md",
+        "src/content/tips/sensitive-file-local-desensitize.md",
+        "src/pages/game/",
+        "src/tools/3d-print-cost/",
+        "src/tools/3d-print-drying/",
+        "src/tools/3d-print-electricity/",
+        "src/tools/3d-print-fit/",
+        "src/tools/3d-print-spool/",
+        "src/tools/_shared/PdfDropzone.tsx",
+        "src/tools/_shared/pdf-engine.ts",
+        "src/tools/color-palette-generator/",
+        "src/tools/css-border-radius-generator/",
+        "src/tools/css-box-shadow-generator/",
+        "src/tools/css-gradient-generator/",
+        "src/tools/css-grid-generator/",
+        "src/tools/images-to-pdf/",
+        "src/tools/numeronym-generator/",
+        "src/tools/pdf-delete-pages/",
+        "src/tools/pdf-extract-pages/",
+        "src/tools/pdf-info/",
+        "src/tools/pdf-merge/",
+        "src/tools/pdf-page-number/",
+        "src/tools/pdf-rotate/",
+        "src/tools/pdf-split/",
+        "src/tools/pdf-to-images/",
+        "src/tools/pdf-watermark/",
+        "src/tools/text-to-binary/",
+        "src/tools/ulid-generator/",
+        "src/tools/wifi-qrcode-generator/",
+        "src/types/qrcode.d.ts",
+        "src/types/vite-url.d.ts"
+      ]
+    },
+    "diffStat": "17 files changed, 2546 insertions(+), 104 deletions(-)",
+    "trackedFileCount": 1283,
+    "repoSizeMB": 17.63
+  },
+  "deps": {
+    "version": "0.10.2",
+    "dependencies": {
+      "@astrojs/mdx": "^8.0.2",
+      "@astrojs/preact": "^6.0.5",
+      "@astrojs/sitemap": "^3.7.4",
+      "astro": "^7.3.5",
+      "bwip-js": "^4.11.4",
+      "decimal.js": "^10.6.0",
+      "dompurify": "^3.4.17",
+      "gpt-tokenizer": "^4.0.0",
+      "marked": "^18.1.0",
+      "pdf-lib": "^1.17.1",
+      "pdfjs-dist": "^6.5.438",
+      "preact": "^10.29.8",
+      "qrcode": "^1.5.4"
+    },
+    "devDependencies": {
+      "@astrojs/check": "^0.9.10",
+      "@tailwindcss/vite": "^4.3.3",
+      "daisyui": "^5.7.47",
+      "pinyin-pro": "^3.29.5",
+      "tailwindcss": "^4.3.3",
+      "typescript": "^6.0.3"
+    },
+    "depCount": 13,
+    "devDepCount": 6,
+    "scripts": [
+      "dev",
+      "build",
+      "preview",
+      "check",
+      "sprite:opt",
+      "seo:audit",
+      "check:units",
+      "check:icons",
+      "check:widgets",
+      "check:search",
+      "test:model-select",
+      "verify:subpages",
+      "changelog:check",
+      "check:campaigns",
+      "check:ads",
+      "check:version",
+      "test:pdf-engine",
+      "test:pdf-perf",
+      "release:patch",
+      "release:minor",
+      "release:major",
+      "push:api",
+      "check:all",
+      "astro",
+      "workbench",
+      "offline:desensitize",
+      "mcp",
+      "mcp:build",
+      "indexnow"
+    ],
+    "checkAllChain": [
+      "npm run check:widgets",
+      "npm run check:icons",
+      "npm run check:search",
+      "npm run changelog:check",
+      "npm run check:campaigns",
+      "npm run check:ads",
+      "npm run check:version"
+    ],
+    "testScriptsOutsideGate": [
+      "check:units",
+      "test:model-select",
+      "verify:subpages",
+      "test:pdf-engine",
+      "test:pdf-perf"
+    ],
+    "nodeModulesMB": 403
+  },
+  "changelog": {
+    "fileKB": 91.2,
+    "releases": 28,
+    "toolsMissing": [],
+    "missingCount": 0
+  },
+  "src": {
+    "ts": 383,
+    "tsx": 330,
+    "astro": 46,
+    "mdx": 306,
+    "scriptsMjs": 63,
+    "blogPosts": 14,
+    "tips": 16
+  }
+}

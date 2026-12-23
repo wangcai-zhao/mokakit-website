@@ -62,7 +62,7 @@ const groups = r.groups.map((g) => ({
       class="cursor-pointer list-none inline-flex items-center gap-1.5 text-xs font-medium px-2.5 py-1 rounded-lg bg-base-200/70 hover:bg-base-200 text-primary transition-colors [&::-webkit-details-marker]:hidden"
     >
       <Icon name="arrowRight" size={13} class="chev transition-transform duration-200" />
-      本批次 {r.toolCount} 个工具
+      {r.toolCount > 0 ? `本批次 ${r.toolCount} 个工具` : '本批次为内容与体验更新（无新增工具）'}
     </summary>
 
     <div>
