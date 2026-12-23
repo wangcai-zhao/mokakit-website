@@ -5,7 +5,7 @@
 
 ## 线上状态（2026-12-17 全量审计实测，取代旧口径）
 - **最新线上（2026-12-23 14:11 部署实测，取代 12-17 审计口径）**：`www.mokakit.com` = **v0.10.2**，729 个 index.html、sitemap **727 条**、顶级工具页 **329 个**（含 3DPrintMetric 复刻 23 个）；23 个新页公网 HTTPS 全部 200 且水合岛屿 ≥1；IndexNow 727 URL 推送成功；MCP `/opt/mokakit-mcp` 已同步 catalog（329 tools / 407 检索文档）并重启；旧版留 `/var/www/mokakit.old`、MCP 旧版留 `*.bak-20261223` 可回滚。HTTPS 证书 2027-01-20 到期。
-- 🔴 **git HEAD 329 工具 = 线上 329 工具**（`6f1b5a8` 已推送且已部署）；但**工作区仍有 PDF 10 / CSS 5 / 3D 打印 5 / 轻量 4 等历史未提交文件未进 GitHub**，仅线上 `/var/www/mokakit` 有最新副本，**备份双份缺失风险仍在**。
+- ✅ **git HEAD 329 工具 = 线上 329 工具 = MCP 329 工具**（2026-12-23：`6f1b5a8` + `2548372` 已推送并部署，112 文件历史积压全部入库，工作区仅剩 `deploy/__pycache__/` 临时产物，**双份备份缺失风险已解除**）。
 - （历史基线 2026-12-17：线上 sitemap 704 条 / 306 工具，以下源码审计数字多为该时点口径，未全量复测。）
 - 规模（源码实测）：306 工具 / **12 分类**（新增 pdf 类）；dist 710 HTML（706 index）/ 47.2MB；工具代码 46,292 行；mdx 正文 230,013 字；FAQ 1002 条。
 - 分类分布：calc 98 / dev 63 / convert 34 / text 24 / ai 20 / life 20 / security 13 / image 10 / pdf 10 / clock 5 / fun 5 / barcode 4（HHI 0.1766，均匀度 0.821，前二占 52.6%）。
@@ -15,7 +15,7 @@
 - 陈旧度：**69.9%（214 个）超 90 天未更新**，最陈旧全是 2026-08-04 首日建站核心工具（json-formatter / regex-tester / text-counter）；超 180 天为 0。
 - 性能：工具页 gzip 中位 18.2KB / 最大 29.1KB，**零页面超 100KB**；JS 6.18MB / 356 chunk 全懒加载，PDF 库首屏引用 0。
 - 类型错误 163 / warning 203 / 25 文件：其中 **103 个来自未入库的 game/match 54 + game/quiz 49**，存量工具仅 56（vat-calc 17 / bonus-tax-cn 11 / ratio 5 / timestamp 4）。
-- git：83 次提交，**12 月 0 提交**；工作区 59 项未提交（17 跟踪修改 + 42 未跟踪，+2546/-104）。
+- git：85 次提交（2026-12-23 新增 `6f1b5a8` / `2548372`）；工作区已清空（仅 `deploy/__pycache__/` 临时目录未跟踪）。
 - 分析报告：`scripts/_analytics-audit.mjs`（只读审计）→ `.workbuddy/analytics/report.json` → `scripts/_build-report.mjs` → `.workbuddy/analytics/mokakit-data-report-2026-12-17.html`（详见 `2026-12-17.md`）。
 
 ## 架构与真源
@@ -37,7 +37,7 @@
 - 上线前必跑 `npm run check:all`。`npm run build` = astro build → optimize-sprite → gen-sitemap。
 - 构建：`export NODE_OPTIONS="--require=D:/WorkBuddy/website/noop-shim.cjs"`（**只用于 website**，换项目前 `unset`，否则 MODULE_NOT_FOUND）；node 在 `~/.workbuddy/binaries/node/versions/22.22.2-6/`。
 - 版本基线（2026-10-06）：astro 7.3.5 / @astrojs/mdx 8.0.2 / @astrojs/preact 6.0.5 / daisyui 5.7.47 / ts 6.0.3 / @astrojs/check 0.9.10。**preact 锁 10.x、TS 别升 7**。
-- ⚠️ 存量 64 类型错误（33 文件）：vat-calc 17 / bonus-tax-cn 11 / ratio-calculator 5 / timestamp-converter 4，新代码别再加。
+- ⚠️ 存量 **60 类型错误 / 205 warnings**（2026-12-23 `astro check` 实测）：游戏页 103 个已清零；剩余主要是已跟踪老工具 Tool.tsx 50 个（vat-calc 17 / bonus-tax-cn 11 / ratio-calculator 5 / timestamp-converter 4），新代码别再加。
 - 测试脚本：`node --experimental-strip-types --no-warnings --import ./scripts/ts-resolve.mjs scripts/<x>.mjs`；算法回归统一入口 `scripts/test-new-calc.mjs`。
 - build 卡死 / 只产 1 个 html，或 dist/tools 只出 160 个且缺 a–l 段 → `mv .astro _astro_bak_xxx` 清缓存重建。
 - astro 入口各项目不同：website `node_modules/astro/bin/astro.mjs`；personal-site `node_modules/astro/astro.js`。
@@ -62,6 +62,7 @@ timeout 150 git -c credential.helper= -c "http.extraheader=Authorization: Basic 
 - 必须**前台 + dangerouslyDisableSandbox**（后台丢提权会挂死）；`credential.helper=` 置空否则卡 GUI selector。验证 `git ls-remote --heads origin master` == HEAD。勿走 SSH；GitHub MCP 只读。
 - 🔴 **保留环境代理 `$HTTPS_PROXY`**（端口动态，2026-11-04 两次实测分别是 59937 / 63795，**别写死**），显式 `-c http.proxy="$HTTPS_PROXY"`；清空代理走直连会 TCP 超时并误判「被墙」。
 - ⚠️ 抖动两种：直连超时 → 走代理；代理偶发 `CONNECT tunnel failed 502` → 间隔 8-12 秒重试，通常第 3 次通。
+- 🔧 **代理兜底（2026-12-23 实测）**：`$HTTPS_PROXY` 动态端口可能整段失效（当日 53058 连续报 Empty reply / 502 / schannel closed，curl 超时），而 git config 的 `http.proxy=http://127.0.0.1:7890` 正常（curl 200 / 0.7s）。排查顺序：先 `curl -x "$HTTPS_PROXY" https://github.com/` 与 `curl -x http://127.0.0.1:7890 https://github.com/` 对比，哪个通用 `-c http.proxy=<可用代理>`；IndexNow 补推同理用 `NODE_USE_ENV_PROXY=1 HTTPS_PROXY=http://127.0.0.1:7890 node scripts/indexnow.mjs`。
 - ⚠️ 本地/远端 SHA 分叉是常态（别的会话用 push:api 把多提交压成一条）。逐个 `git diff --quiet HEAD:<f> origin/master:<f>` 比文件，一致就 `git reset --soft origin/master` 摊平后重提。**别 `reset --hard`**，工作区可能有并行会话的活。
 - **personal-site 例外**：远端 SSH、分支 **main**、本机直通，`git push origin main` 即可，别套上面的 token 方案。
 - 🔴 提交用**显式路径** `git add`，绝不 `git add -A`（会卷进 `_cprof` / `dist_partial_*` 与早期会话残留）。
